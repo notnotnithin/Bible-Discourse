@@ -81,7 +81,7 @@
 
 <span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ನಿಮ್ಮಲ್ಲಿ ಇರೋ ಶಬ್ದಕೋಶದಲ್ಲಿ (Vocabulary) ಅದನ್ನ ಹೇಗೆ ವಿವರಿಸ್ತೀರಾ? ನೀವು ಆಗಿನ ಕಾಲದಲ್ಲಿ ನೋಡಿರೋದು ಬರಿ ರಥಗಳು, ಬಿಲ್ಲು ಬಾಣಗಳು, ಈಟಿಗಳು, ಭರ್ಜಿಗಳು ಮಾತ್ರ.</span>
 
-<span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಆದ್ರೆ ಈಗ ನೀವು Airplaneಗಳು, Helicopterಗಳು, Tankerಗಳು ಎಲ್ಲ modern warfare equipments ಬಗ್ಗೆ ಬರೀಬೇಕು ಮತ್ತೆ ಮುಂದೆ ಏನ್ ಆಗುತ್ತೆ ಅನ್ನೋದರ ಬಗ್ಗೆ ವಿವರಿಸಬೇಕು. ಈ ರೀತಿ ಆದಾಗ ಅವರು ಸಾಂಕೇತಿಕ ಭಾಷೆನ ಬಳಸ್ತಾರೆ.</span>
+<span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಆದ್ರೆ ಈಗ ನೀವು Airplaneಗಳು, Helicopterಗಳು, Tankerಗಳು ಎಲ್ಲ modern warfare equipments ಬಗ್ಗೆ ಬರೀಬೇಕು ಮತ್ತೆ ಮುಂದೆ ಏನ್ ಆಗುತ್ತೆ ಅನ್ನೋದರ ಬಗ್ಗೆ ವಿವರಿಸಬೇಕು. ಈ ರೀತಿ ಆದಾಗ ಅವರು ಸಾಂಕೇತಿಕ ಭಾಷೆನ ಬಳಸ್ತಾರೆ. ಆದರೆ ಈ ಸಂಕೇತಗಳು (symbols) ವಾಸ್ತವವಾಗಿ ಆಗಲಿರೋ ಘಟನೆಗಳನ್ನ represent ಮಾಡುತ್ತೆ.</span>
 
 <span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಒಂದು ಉದಾಹರಣೆ ಕೊಡ್ತೀನಿ. ಎರಡನೇ ತುತ್ತೂರಿ ಊದಿದಾಗ ಸಮುದ್ರದ ಮೂರನೇ ಒಂದು ಭಾಗ ರಕ್ತ ಆಗುತ್ತೆ ಅಂತ futuristಗಳು ನಂಬ್ತಾರೆ.</span>
 
