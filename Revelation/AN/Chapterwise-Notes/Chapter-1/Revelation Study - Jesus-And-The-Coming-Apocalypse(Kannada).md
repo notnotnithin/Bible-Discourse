@@ -37,7 +37,7 @@
 
 <span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಒಂದು ಕಾಲದಲ್ಲಿ ತುಂಬಾ ಜನರ ಅಭಿಪ್ರಾಯ ಇದೇ ಆಗಿತ್ತು ಕೂಡ. ಎರಡರಿಂದ ಐದು centuries ಹಿಂದೆ ಅಂದ್ರೆ 1500s ಅಲ್ಲಿ John Calvin ಅಥವಾ ಬೇರೆ ಯಾರ್ದಾದ್ರೂ ಪ್ರಕಟಣ ಗ್ರಂಥದ commentariesಗಳನ್ನ ಓದಿದ್ರೆ ಅವರ explanations ಕೂಡ Historicist ರೀತಿಯಲ್ಲೇ ಇರುತ್ತೆ.</span>
 
-<span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಅವರು ಏನು ಮಾಡ್ತಾರೆ ಅಂದ್ರೆ, ಪ್ರಕಟಣೆಯಲ್ಲಿರೋ ಎಲ್ಲಾ ಘಟನೆಗಳನ್ನ ತಗೊಂಡು, "ಇವು historyಲಿ ಆಗೋಗಿರೋದು ಅಥವಾ ಆಗಿರೋದು" ಅಂತಾರೆ. ಆದ್ರೆ most of the Protestants ಇದನ್ನ ನಂಬಲ್ಲ, ಆದ್ರೆ ಒಂದು denominationನ ಹೊರತುಪಡಿಸಿ, ಅವರೇ "Seventh-day Adventists".</span>
+<span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಅವರು ಏನು ಮಾಡ್ತಾರೆ ಅಂದ್ರೆ, ಪ್ರಕಟಣೆಯಲ್ಲಿರೋ ಎಲ್ಲಾ ಘಟನೆಗಳನ್ನ ತಗೊಂಡು, "ಇವು historyಲಿ ಆಗೋಗಿರೋದು" ಅಂತಾರೆ. ಆದ್ರೆ most of the Protestants ಇದನ್ನ ನಂಬಲ್ಲ, ಆದ್ರೆ ಒಂದು denominationನ ಹೊರತುಪಡಿಸಿ, ಅವರೇ "Seventh-day Adventists".</span>
 
 <span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">Seventh-day Adventists ಇವತ್ತಿಗೂ ಈ ಅಭಿಪ್ರಾಯನ ಇಟ್ಕೊಂಡಿದ್ದಾರೆ, ತಮ್ಮ Revelation Seminars ಗಳಲ್ಲೂ ಇದನ್ನೇ ಕಲಿಸ್ತಾರೆ.</span>
 
@@ -143,15 +143,7 @@
 
 <span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಇಲ್ಲೇನಾಗ್ತಿದೆ ಅಂದ್ರೆ ಪೌಲ ಥೆಸಲೋನಿಕದಲ್ಲಿರೋ ವಿಶ್ವಾಸಿಗಳನ್ನ ಹೊಗಳುತ್ತಿದ್ದಾನೆ ಯಾಕೆ ಅಂದ್ರೆ ಅವರು ವಿಗ್ರಹಗಳನ್ನ ಬಿಟ್ಟು ಜೀವಸ್ವರೂಪನಾದ ಸತ್ಯ ದೇವರನ್ನ ಸೇವೆ ಮಾಡೋಕೆ ತಿರುಗುತ್ತಾರೆ (ವಚನ 9). ಅಲ್ಲಿಂದ ಮುಂದುವರಿದು ಈ ವಚನಗಳು ಅವರು ಕ್ರಿಸ್ತನ ಬರುವಿಕೆಗೆ ಕಾಯ್ತಿದ್ದಾರೆ ಅಂತ ಹೇಳ್ತಿದೆ.</span>
 
-<span style="display:block; font-size:30px; line-height:2; margin-bottom:.4em;"><b>1 ಥೆಸಲೋನಿಕ 4:16-17</b></span>
-
-<pre style="white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere; font-size:26px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;"><code style="color:#000000; background:transparent;">"ಪ್ರಧಾನದೂತನ ಶಬ್ದದೊಡನೆಯೂ ದೇವರ ತುತೂರಿಧ್ವನಿಯೊಡನೆಯೂ ಆಕಾಶದಿಂದ ಇಳಿದು ಬರುವನು; ಆಗ ಕ್ರಿಸ್ತನಲ್ಲಿರುವ ಸತ್ತವರು ಮೊದಲು ಎದ್ದು ಬರುವರು." "ಆಮೇಲೆ ಜೀವದಿಂದುಳಿದಿರುವ ನಾವು ಅಂತರಿಕ್ಷದಲ್ಲಿ ಕರ್ತನನ್ನು ಎದುರುಗೊಳ್ಳುವದಕ್ಕಾಗಿ ಅವರ ಸಂಗಡಲೇ ಮೇಘವಾಹನರಾಗಿ ಫಕ್ಕನೆ ಒಯ್ಯಲ್ಪಡುವೆವು; ಹೀಗಾಗಿ ನಾವು ಸದಾಕಾಲವೂ ಕರ್ತನ ಜೊತೆಯಲ್ಲಿರುವೆವು."</code></pre>
-
-<span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಇಲ್ಲೂ ಅದನ್ನೇ ಹೇಳ್ತಿರೋದು ಕ್ರಿಸ್ತ ತಾನೇ ಪರಲೋಕದಿಂದ ಇಳಿದು ಬರ್ತಾರೆ. ಬಂದಾಗ ಮೊದಲು ಸತ್ತು ಹೋದ ಕ್ರೈಸ್ತರು ಎದ್ದೇಳ್ತಾರೆ, ಆಮೇಲೆ ಇನ್ನೂ ಬದುಕಿರೋ ನಾವು-ನೀವು ರೆಪ್ಪೆ ಬಡಿಯೋದ್ರಲ್ಲಿ ಮಾರ್ಪಾಡಾಗಿ ಎತ್ತಲ್ಪಡ್ತೀವಿ, ಕರ್ತನ ಜೊತೆ ಮೋಡಗಳಲ್ಲಿ ಎದುರುಗೊಳ್ತೀವಿ. ಇದು ತುಂಬಾ specific ಆಗಿದೆ.</span>
-
 <span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಹಾಗಾದ್ರೆ ಇವೆಲ್ಲ ವಚನಗಳು ನಮಗೆ ಏನು ಹೇಳ್ತಿದೆ ಅಂದ್ರೆ ಯೇಸು ಕ್ರಿಸ್ತ ವಾಪಸ್ ಬರ್ತಾರೆ, ಅವರು ಬರೋದನ್ನ ನಾವು ನಮ್ಮ ಕಣ್ಣಾರೆ ನೋಡ್ತೀವಿ ಅಂತ. ಯಾಕಂದ್ರೆ ಯೇಸು ಬರೋದು ಯಾವುದೋ ಆತ್ಮೀಕ (spiritual) ಹಾಗೆ ಆಗ್ಲಿ ಅಥವಾ ರೂಪಕ (allegorical) ಅರ್ಥದಲ್ಲಿ ಅಲ್ಲವೇ ಅಲ್ಲ. ಅವರು literal ಆಗಿ ಎಲ್ಲರಿಗೂ ಕಾಣೋ ಹಾಗೆ ಪರಲೋಕದಿಂದ ವಾಪಸ್ ಬರ್ತಾರೆ ಅನ್ನೋದನ್ನ ನಮಗೆ ಹೇಳ್ತಿವೆ.</span>
-
-<span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಅವರು ಶಿಷ್ಯರ ಹೃದಯಗಳಲ್ಲಿ ಮತ್ತೆ ಬರಲಿಲ್ಲ, ಇತಿಹಾಸದ ಇನ್ಯಾವುದೋ ಕಾಲದಲ್ಲಿ ಯಾವುದೋ ಗೂಢ ರೀತಿಯಲ್ಲಿ (mystical) ಬರಲಿಲ್ಲ. ನೋಡಿ, ಆತ್ಮೀಯ ರೀತಿಯನ್ನ ನಂಬೋರು, ಯೇಸು ಈಗಾಗಲೇ ವಾಪಸ್ ಬಂದಾಯ್ತು ಅಂತಾರೆ.</span>
 
 <span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಕ್ರಿಸ್ತ ಅವರ ಶಿಷ್ಯಂದಿರ ಹೃದಯಗಳಲ್ಲಿ ಮತ್ತೆ ಬರಲಿಲ್ಲ ಅಥವಾ ಇತಿಹಾಸದ ಬೇರೊಂದು ಕಾಲಘಟ್ಟದಲ್ಲಿ ನಿಗೂಢ ರೀತಿಯಲ್ಲಿ ಬರ್ಲಿಲ್ಲ. ಈ ಆಧ್ಯಾತ್ಮಿಕ ದೃಷ್ಟಿಕೋನಾನ (spiritual viepoint) ಇಟ್ಕೊಂಡಿರೋರು, ಯೇಸು ಈಗಾಗಲೇ ಹಿಂತಿರುಗಿ ಬಂದು ಬಿಟ್ಟಿದ್ದಾರೆ ಅಂತ ಹೇಳ್ತಾರೆ.</span>
 
