@@ -13,7 +13,7 @@
 
 <span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ತುಂಬಾ ಜನ "ಇದೆಲ್ಲ ಇನ್ನೂ ದೂರ ಇದೆ" ಅಂತ ಅಂದುಕೋತೀವಿ, ಆದ್ರೆ ಹಾಗಿಲ್ಲ. News channelಗಳಲ್ಲಿ ನೀವು ಈಗಾಗಲೇ ನೋಡಿರ್ತೀರ, ಅದನ್ನ ನೋಡಿದ್ರೆ ನಿಜವಾಗ್ಲೂ ಕ್ರಿಸ್ತ ವಾಪಸ್ ಬರೋ ಕಾಲದಲ್ಲಿ ನಾವೆಲ್ಲ ಬದುಕ್ತಿದ್ದೀವೇನೋ ಅನ್ಸುತ್ತೆ.</span>
 
-<span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಆ ಮಹಾಸಂಕಟದ ಕಾಲದಲ್ಲಿ (tribulation) ಒಂದೇ ಯುದ್ಧ ಇರೋದಲ್ಲ ಅಂತ ನಮ್ಮಲ್ಲಿ ಸಾಕಷ್ಟು ಜನ ಅಂದುಕೊಂಡಿರ್ತೀವಿ.</span>
+<span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">ಆ ಮಹಾಸಂಕಟದ ಕಾಲದಲ್ಲಿ (tribulation) ಒಂದೇ ಯುದ್ಧ ಆಗೋದು ಅಂತ ಸಾಕಷ್ಟು ಜನ ಅಂದುಕೊಂಡಿದ್ದೀವಿ.</span>
 
 <span style="display:block; font-size:30px; line-height:2; margin-bottom:1.2em;">Armageddon. ಆದ್ರೆ Bibleನ ಪ್ರಕಾರ ಬಹಳ ಯುದ್ಧಗಳು ಆಗುತ್ತೆ - ಒಂದು ಆ ಮಹಾಸಂಕಟ ಶುರು ಆಗ್ತಿದ್ದ ಹಾಗೇನೇ ಆಗೋ ಯುದ್ಧ. ಇನೊಂದು Apocalypseನ ಕುದುರೆ ಸವಾರರಲ್ಲಿ (horsemen) ಒಬ್ಬ ಹೊರಗೆ ಬಂದಾಗ ಆಗೋ ಯುದ್ಧ. ಅವನು ಯುದ್ಧಗಳನ್ನ ತರ್ತಾನೆ. ಆದ್ರೆ ಒಂದು ವಿಷಯ ಏನಂದ್ರೆ, ನಾವೆಲ್ಲಾ ಆ ಕಾಲದಲ್ಲಿ ಆಗ್ಲೇ ಬದುಕ್ತಿದ್ದೀವಿ ಅನ್ನೋದು ಮಾತ್ರ ನಿಜ.</span>
 
