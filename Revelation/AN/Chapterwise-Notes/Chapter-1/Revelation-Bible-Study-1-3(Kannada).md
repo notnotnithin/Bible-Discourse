@@ -149,11 +149,6 @@
 
 <span style="display:block; font-size:34px; line-height:2; margin-bottom:1.2em;">ಇಲ್ಲೇನಾಗ್ತಿದೆ ಅಂದ್ರೆ ಪೌಲ ಥೆಸಲೋನಿಕದಲ್ಲಿರೋ ವಿಶ್ವಾಸಿಗಳನ್ನ ಹೊಗಳುತ್ತಿದ್ದಾನೆ ಯಾಕೆ ಅಂದ್ರೆ ಅವರು ವಿಗ್ರಹಗಳನ್ನ ಬಿಟ್ಟು ಜೀವಸ್ವರೂಪನಾದ ಸತ್ಯ ದೇವರನ್ನ ಸೇವೆ ಮಾಡೋಕೆ ತಿರುಗುತ್ತಾರೆ (ವಚನ 9). ಅಲ್ಲಿಂದ ಮುಂದುವರಿದು ಈ ವಚನಗಳು ಅವರು ಕ್ರಿಸ್ತನ ಬರುವಿಕೆಗೆ ಕಾಯ್ತಿದ್ದಾರೆ ಅಂತ ಹೇಳ್ತಿದೆ.</span>
 
-<span style="display:block; font-size:34px; line-height:2; margin-bottom:1.2em;">1 ಥೆಸಲೋನಿಕ 4:16-17</span>
-
-<pre style="white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere; font-family:inherit; font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;"><code style="font-family:inherit; color:#000000; background:transparent;">"ಪ್ರಧಾನದೂತನ ಶಬ್ದದೊಡನೆಯೂ ದೇವರ ತುತೂರಿಧ್ವನಿಯೊಡನೆಯೂ ಆಕಾಶದಿಂದ ಇಳಿದು ಬರುವನು; ಆಗ ಕ್ರಿಸ್ತನಲ್ಲಿರುವ ಸತ್ತವರು ಮೊದಲು ಎದ್ದು ಬರುವರು." "ಆಮೇಲೆ ಜೀವದಿಂದುಳಿದಿರುವ ನಾವು ಅಂತರಿಕ್ಷದಲ್ಲಿ ಕರ್ತನನ್ನು ಎದುರುಗೊಳ್ಳುವದಕ್ಕಾಗಿ ಅವರ ಸಂಗಡಲೇ ಮೇಘವಾಹನರಾಗಿ ಫಕ್ಕನೆ ಒಯ್ಯಲ್ಪಡುವೆವು; ಹೀಗಾಗಿ ನಾವು ಸದಾಕಾಲವೂ ಕರ್ತನ ಜೊತೆಯಲ್ಲಿರುವೆವು."</code></pre>
-
-<span style="display:block; font-size:34px; line-height:2; margin-bottom:1.2em;">ಇಲ್ಲೂ ಅದನ್ನೇ ಹೇಳ್ತಿರೋದು ಕ್ರಿಸ್ತ ತಾನೇ ಪರಲೋಕದಿಂದ ಇಳಿದು ಬರ್ತಾರೆ. ಬಂದಾಗ ಮೊದಲು ಸತ್ತು ಹೋದ ಕ್ರೈಸ್ತರು ಎದ್ದೇಳ್ತಾರೆ, ಆಮೇಲೆ ಇನ್ನೂ ಬದುಕಿರೋ ನಾವು-ನೀವು ರೆಪ್ಪೆ ಬಡಿಯೋದ್ರಲ್ಲಿ ಮಾರ್ಪಾಡಾಗಿ ಎತ್ತಲ್ಪಡ್ತೀವಿ, ಕರ್ತನ ಜೊತೆ ಮೋಡಗಳಲ್ಲಿ ಎದುರುಗೊಳ್ತೀವಿ. ಇದು ತುಂಬಾ specific ಆಗಿದೆ.</span>
 
 <span style="display:block; font-size:34px; line-height:2; margin-bottom:1.2em;">ಹಾಗಾದ್ರೆ ಇವೆಲ್ಲ ವಚನಗಳು ನಮಗೆ ಏನು ಹೇಳ್ತಿದೆ ಅಂದ್ರೆ ಯೇಸು ಕ್ರಿಸ್ತ ವಾಪಸ್ ಬರ್ತಾರೆ, ಅವರು ಬರೋದನ್ನ ನಾವು ನಮ್ಮ ಕಣ್ಣಾರೆ ನೋಡ್ತೀವಿ ಅಂತ. ಯಾಕಂದ್ರೆ ಯೇಸು ಬರೋದು ಯಾವುದೋ ಆತ್ಮೀಕ (spiritual) ಹಾಗೆ ಆಗ್ಲಿ ಅಥವಾ ರೂಪಕ (allegorical) ಅರ್ಥದಲ್ಲಿ ಅಲ್ಲವೇ ಅಲ್ಲ. ಅವರು literal ಆಗಿ ಎಲ್ಲರಿಗೂ ಕಾಣೋ ಹಾಗೆ ಪರಲೋಕದಿಂದ ವಾಪಸ್ ಬರ್ತಾರೆ ಅನ್ನೋದನ್ನ ನಮಗೆ ಹೇಳ್ತಿವೆ.</span>
 
@@ -283,9 +278,9 @@
 
 <span style="display:block; font-size:34px; line-height:2; margin-bottom:1.2em;">ಮೋಶೆ ಮತ್ತು ಕುರಿಮರಿಯ ಹಾಡು (ಪ್ರಕಟಣೆ 15:3): ಆ ಮೃಗನ ಜಯಿಸಿದ ಜನರು ಈ ಹಾಡನ್ನ ಹಾಡ್ತಾರೆ.</span>
 
-<span style="display:block; font-size:34px; line-height:2; margin-bottom:1.2em;">ನಾನು ಹೇಳೋಕೆ ಹೊರ್ಟಿರೋದು ಏನು ಅಂದ್ರೆ: ಪ್ರಕಟಣ ಗ್ರಂಥಾನ ಓದುತ್ತ ಹೋದ್ರೆ ನಮಗೆ ಅರಿವಾಗೋದು ಏನಂದ್ರೆ ಯೇಸು ಬಂದು ನಮ್ಮಣ್ಣ ಅವರೊಡನೆ ಕರ್ದುಕೊಂಡು ಹೋಗೋಕೆ ಎಲ್ಲಾನು ಸಿದ್ಧವಾಗದಿಯೇ ಅನ್ನೋದು.</span>
+<span style="display:block; font-size:34px; line-height:2; margin-bottom:1.2em;">ನಾನು ಹೇಳೋಕೆ ಹೊರ್ಟಿರೋದು ಏನು ಅಂದ್ರೆ: ಪ್ರಕಟಣ ಗ್ರಂಥಾನ ಓದುತ್ತ ಹೋದ್ರೆ ನಮಗೆ ಅರಿವಾಗೋದು ಏನಂದ್ರೆ ಯೇಸು ಬಂದು ನಮ್ಮನ್ನ ಅವರೊಡನೆ ಕರ್ದುಕೊಂಡು ಹೋಗೋಕೆ ಎಲ್ಲಾನು ಸಿದ್ಧವಾಗದಿಯೇ ಅನ್ನೋದು.</span>
 
-<span style="display:block; font-size:34px; line-height:2; margin-bottom:1.2em;">ನಾವು ನೋಡೋ ಪ್ರಕಟಣೆ 1:1 ಅದು "The Revelation of Saint John" ಅಲ್ಲ, ಅದು "The Revelation Of Jesus Christ".</span>
+<span style="display:block; font-size:34px; line-height:2; margin-bottom:1.2em;">ನಾವು ನೋಡೋ ಪ್ರಕಟಣೆ 1:1 ಅದು "The Revelation of John" ಅಲ್ಲ, ಅದು "The Revelation Of Jesus Christ".</span>
 
 <hr style="border:0; border-top:2px solid #D8D2C8; margin:28px 0;">
 
