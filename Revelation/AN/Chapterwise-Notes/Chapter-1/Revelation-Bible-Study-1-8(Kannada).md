@@ -309,7 +309,7 @@
 
 <span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಏಳು ಸಭೆಗಳಲ್ಲಿ almost ಎಲ್ಲ ಸಭೆಗಳು ಆಗಿನ ಕಾಲಕ್ಕೆ ಕಷ್ಟ ಅನುಭವಿಸ್ತಿದ್ದರು, ಹಿಂಸೆ (persecution) ಅನುಭವಿಸ್ತಿದ್ದವು. ಯೋಹಾನ ಬರೆಯೋ ಹೊತ್ತಿಗೆ ಕ್ರಿ.ಶ. 96 ಆಗಿತ್ತು, ಕ್ರಿಸ್ತನನ್ನ ಶಿಲುಬೆಗೆ ಹಾಕಿ 60 ವರ್ಷಗಳಿಗಿಂತ ಜಾಸ್ತಿ ಆಗಿತ್ತು. ಆಗ ಕ್ರೈಸ್ತ ಧರ್ಮನೇ ಯಾರು ಸಹಿಸ್ಕೊತಿರ್ಲಿಲ್ಲ. ಯೋಹಾನಾನೇ ಕ್ರಿಸ್ತನ ಸುವಾರ್ತೆ ಸಾರಿದ್ದಕ್ಕೆ ಪತ್ಮೋಸ್ ದ್ವೀಪದಲ್ಲಿ ಗಡಿಪಾರಾಗಿದ್ದ. Believers ಎಲ್ಲ ಪ್ರಾಣ ಕಳ್ಕೋತಿದ್ರು. ಸುಮಾರು ಕ್ರಿ.ಶ. 81ರಲ್ಲಿ ಶುರು ಆಗಿದ್ದ Roman Emperor Domitianನ ಭಯದ ಆಳ್ವಿಕೆ ಯೋಹಾನನ ಗಡಿಪಾರಿಗೂ, ಅನೇಕ ಕ್ರೈಸ್ತರ ಪ್ರಾಣ ಹೋಗೋದಕ್ಕೂ ಕಾರಣ ಆಯ್ತು ಕೂಡ.</span>
 
-<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಹಾಗಾಗಿ ಈ ಪುಸ್ತಕ, ಆರಂಭದ ಸಭೆಗಳಿಗೆ ಹೇಗೋ ಹಾಗೇ ನಮಗೂ ಕೂಡ ಅನ್ವಯಿಸುತ್ತೆ.</span>
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಹಾಗಾಗಿ ಈ ಪುಸ್ತಕ, ಆರಂಭದ ಸಭೆಗಳಿಗೆ ಹೇಗೆ ಅನ್ವಯಿಸುತ್ತೋ ಹಾಗೇ ನಮಗೂ ಕೂಡ ಅನ್ವಯಿಸುತ್ತೆ.</span>
 
 <h3 style="text-align: center; color: #7A3E65; font-size: 36px; font-weight: bold;">ಪ್ರಕಟಣೆ 1:1-3</h3>
 
@@ -418,8 +418,7 @@
 
 <span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ನಮಗೆ ಆಗ್ಲೇ ಗೊತ್ತು ಅದು ಯಾವ ಏಳು ಸಭೆಗಳಂತ: ಎಫೆಸೀಸ್, ಸ್ಮುರ್ನಾ, ಪೇರ್ಗಮ, ಥುವತೈರ, ಸಾರ್ದಿಸ್,  ಫಿಲಡೆಲ್ಫಿಯಾ, ಲವೋದಿಕಿಯ. ಮತ್ತೆ ಇವನ್ನ ಎರಡನೇ ಅಧ್ಯಾಯದಲ್ಲಿ ನೋಡ್ತೀವಿ. ಯೋಹಾನ ಆ ಕಾಲದಲ್ಲಿ ಕೊಡ್ತಿದ್ದ ಸಾಂಪ್ರದಾಯಿಕ ಆಶೀರ್ವಾದನ (customary greetings) ಕೊಡ್ತಿದ್ದಾನೆ: ನಿಮಗೆ ಕೃಪೆ ಮತ್ತೆ ಸಮಾಧಾನ ಅಂತ ಹೇಳ್ತಿದ್ದಾನೆ. ಈಗ ಕೃಪೆ ಮತ್ತೆ ಸಮಾಧಾನ ಅನ್ನೋದು ಹೊಸ ಒಡಂಬಡಿಕೆಯಲ್ಲಿ ಏರಡು ಪದಗಳನ್ನ ಒಟ್ಟಿಗೆ ಬಳಸ್ತಾರೆ.</span>
 
-<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಇದಕ್ಕೆ ಒಂದೆರಡು ಉದಾಹರಣೆ ಕೊಡೋದಾದ್ರೆ: ರೋಮಾಪುರ 1:7 English Bible ಇಂದ ಓದಿ
-</span>
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಇದಕ್ಕೆ ಒಂದೆರಡು ಉದಾಹರಣೆ ಕೊಡೋದಾದ್ರೆ: ರೋಮಾಪುರ 1:7 English Bible ಇಂದ ಓದಿ</span>
 
 <pre style="white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere; font-family:inherit; font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;"><code style="font-family:inherit; color:#000000; background:transparent;">"to all that be in Rome, beloved of God, called to be saints: Grace (ಕೃಪೆ) to you and peace (ಸಮಾಧಾನ) from God our Father, and the Lord Jesus Christ."</code></pre>
 
@@ -478,4 +477,92 @@
 <pre style="white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere; font-family:inherit; font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;"><code style="font-family:inherit; color:#000000; background:transparent;">"20. ಆದರೆ ಕ್ರಿಸ್ತನು ಸತ್ತವರೊಳಗಿಂದ ಎದ್ದು ಬಂದೇ ಇದ್ದಾನೆ; ನಿದ್ರೆಹೋದವರಲ್ಲಿ ಪ್ರಥಮಫಲವಾದನು."</code></pre>
 
 <span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಪ್ರಕಟಣೆ 1:5 ರಲ್ಲಿ ಹೇಳಿರೋ "ಮೊದಲು" ಅನ್ನೋ ಪದ Greek ಅಲ್ಲಿ ಇರೋ Prōtotokos ಇಂದ translate ಆಗಿದೆ. Prōtotokos ಅಂದ್ರೆ ಮುಖ್ಯಸ್ಥ, ಪ್ರಮುಖ, ಹಕ್ಕುದಾರ (heir) ಅಂತ ಅರ್ಥ. ಸತ್ತು ಎದ್ದವರಲ್ಲಿ ಅವರೇ ಪ್ರಮುಖರು (preeminent) ಅಂತ ಅರ್ಥ. He is the One who receives the full inheritance of God.</span>
+
+### ಭೂರಾಜರ ಒಡೆಯ (The ruler of the kings of the earth)
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಯೋಹಾನ ಕ್ರಿಸ್ತನಿಗೆ ಕೊಡೊ ಮೂರನೇ ಬಿರುದು: "ಭೂರಾಜರ ಒಡೆಯ" "ಒಡೆಯ" (ruler) ಅನ್ನೋ ಪದ Greekನ ಆರ್ಖೋನ್ (archōn) ಪದದಿಂದ translate ಆಗಿದೆ. ಅದರ ಅರ್ಥ "ಆಳುವವನು" ಅನ್ನೋ ಅರ್ಥ ಕೊಡುತ್ತೆ. ಕೆಲವು ಅನುವಾದಗಳಲ್ಲಿ "ಪ್ರಭು" (prince) ಅಂತ ಕೂಡ ಇದೆ. ಆದ್ರೆ ನಮಗೆ ನೋಡೋಕೆ ಸಿಗೋ "ಅಧಿಪತಿ," ಅನ್ನೋ ಪದ very common. ಪ್ರಕಟಣೆ 19:16</span>
+
+<pre style="white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere; font-family:inherit; font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;"><code style="font-family:inherit; color:#000000; background:transparent;">"16. ಆತನ ತೊಡೆಯ ಮೇಲಣ ವಸ್ತ್ರದಲ್ಲಿ - ರಾಜಾಧಿರಾಜನೂ ಕರ್ತರ ಕರ್ತನೂ ಎಂಬ ಹೆಸರು ಬರೆದದೆ."</code></pre>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಆತನು ರಾಜಾಧಿರಾಜನೂ ಕರ್ತಾಧಿಕರ್ತನೂ ಆಗಿರ್ತಾನೆ ಅನ್ನೋ title ಅವರ ಬಹಿರಂಗ ಬರೋಣದ ಸಮಯದಲ್ಲಿ ಅವರ ವಸ್ತ್ರದ ಮೇಲೆ ಬರದಿರುತ್ತೆ ಅಂತ ಹೇಳುತ್ತೆ.</span>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಅದಲ್ಲದೆ ಮತ್ತಾಯ 2:2</span>
+
+<pre style="white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere; font-family:inherit; font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;"><code style="font-family:inherit; color:#000000; background:transparent;">"2. ಯೆಹೂದ್ಯರ ಅರಸನಾಗಿ ಹುಟ್ಟಿದವನು ಎಲ್ಲಿದ್ದಾನೆ? ಆತನನ್ನು ಸೂಚಿಸುವ ನಕ್ಷತ್ರವನ್ನು ನಾವು ಮೂಡಣದೇಶದಲ್ಲಿ ಕಂಡು ಆತನಿಗೆ ಅಡ್ಡಬೀಳುವದಕ್ಕೆ ಬಂದೆವು ಅಂದರು."</code></pre>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಅದರಲ್ಲಿ ಅವರನ್ನ ಯೆಹೂದ್ಯರ ರಾಜ ಅಂತ ಕರೀತಾರೆ.</span>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಮತ್ತೆ ಯೋಹಾನ 1:49ರಲ್ಲಿ</span>
+
+<pre style="white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere; font-family:inherit; font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;"><code style="font-family:inherit; color:#000000; background:transparent;">"49. ಅದಕ್ಕೆ ನತಾನಯೇಲನು - ಗುರುವೇ, ನೀನು ದೇವಕುಮಾರನು ಸರಿ; ನೀನೇ Israelನ ಅರಸನು ಅಂದನು"</code></pre>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">Bottom line ಏನಂದ್ರೆ ಅವರನ್ನ Israelನ ರಾಜ ಅಂತ ಕರೀತಾರೆ. In general, ಯೋಹಾನ ಕ್ರಿಸ್ತನನ್ನು ಭೂಲೋಕದ ಎಲ್ಲಾ ರಾಜರಿಗಿಂತ ಮಿಗಿಲಾಗಿ ಪರಮಾಧಿಕಾರಿ (Sovereign) ಅಂತ ವರ್ಣಿಸುತ್ತಾರೆ.</span>
+
+### ಆತನು ನಮ್ಮನ್ನ ಪ್ರೀತಿಸ್ತಾನೆ (He loves us)
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಈಗ ವಚನ 5ನ್ನ ಮುಂದೆ ನೋಡಿದ್ರೆ:</span>
+
+<pre style="white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere; font-family:inherit; font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;"><code style="font-family:inherit; color:#000000; background:transparent;">"ನಮ್ಮನ್ನು ಪ್ರೀತಿಸುವವನೂ ತನ್ನ ರಕ್ತದ ಮೂಲಕ ನಮ್ಮನ್ನು ಪಾಪಗಳಿಂದ ಬಿಡಿಸಿದವನೂ ನಮ್ಮನ್ನು ರಾಜ್ಯವನ್ನಾಗಿಯೂ 6. ತನ್ನ ತಂದೆಯಾದ ದೇವರಿಗೆ ಯಾಜಕರನ್ನಾಗಿಯೂ ಮಾಡಿದವನೂ ಆಗಿರುವಾತನಿಗೆ ಯುಗಯುಗಾಂತರಗಳಲ್ಲಿಯೂ ಘನ ಮಹತ್ವಗಳಿರಲಿ. ಆಮೆನ್."</code></pre>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಇಲ್ಲಿ ಹೇಳ್ತಾರೆ "ನಮ್ಮನ್ನ ಪ್ರೀತಿಸುವಾತನು", ಇದು ವರ್ತಮಾನ ಕಾಲದಲ್ಲಿದೆ (present tense), Greekನಲ್ಲೂ ಕೂಡ ವರ್ತಮಾನ ಕಾಲದಲ್ಲಿದೆ. ಯೋಹಾನ 15:9</span>
+
+<pre style="white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere; font-family:inherit; font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;"><code style="font-family:inherit; color:#000000; background:transparent;">"9. ತಂದೆ ನನ್ನನ್ನು ಪ್ರೀತಿಸಿದ ಹಾಗೆಯೇ ನಾನೂ ನಿಮ್ಮನ್ನು ಪ್ರೀತಿಸಿದ್ದೇನೆ; ನನ್ನ ಪ್ರೀತಿಯಲ್ಲಿ ನೆಲೆಗೊಂಡಿರ್ರಿ."</code></pre>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಇಲ್ಲಿ ಹೇಳ್ತಿರೋದು ಅರ್ಥ ಮಾಡ್ಕೊಳ್ಳೋದು ತುಂಬಾ ಸುಲಭವಾಗಿದೆ. ಹೇಗೆ ತಂದೆಯಾದ ದೇವರು ಕ್ರಿಸ್ತನನ್ನ ಪ್ರೀತಿಸ್ತಾರೋ ಹಾಗೆ ಕ್ರಿಸ್ತ ಕೂಡ ಈ ಲೋಕನ ಅಷ್ಟೇ ಹೆಚ್ಚಾಗಿ ಪ್ರೀತಿಸ್ತಾರೆ. ಈ ಪ್ರೀತಿನ ನಾವು constant love ಅಂತ ಹೇಳ್ಬಹುದು. ಅದಿಕ್ಕೆ ಇಲ್ಲಿ ಭೂತಕಾಲ ಅಥವಾ ಭವಿಷ್ಯತ್ಕಾಲದ ಬದಲಾಗಿ ವರ್ತಮಾನ ಕಾಲನ ಬಳಸ್ತಾರೆ.</span>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಎಫೆಸದವರಿಗೆ ಬರೆದ ಪತ್ರಿಕೆ 5:25-26</span>
+
+<pre style="white-space:pre-wrap; word-break:break-word; overflow-wrap:anywhere; font-family:inherit; font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;"><code style="font-family:inherit; color:#000000; background:transparent;">"25. ಪುರುಷರೇ, ಕ್ರಿಸ್ತನು ಸಭೆಯನ್ನು ಪ್ರೀತಿಸಿದ ಪ್ರಕಾರವೇ ನಿಮ್ಮ ನಿಮ್ಮ ಹೆಂಡತಿಯರನ್ನು ಪ್ರೀತಿಸಿರಿ. 26. ಆತನು ಅದನ್ನು ಪ್ರತಿಷ್ಠೆಪಡಿಸುವದಕ್ಕಾಗಿ ತನ್ನನ್ನು ಒಪ್ಪಿಸಿಕೊಟ್ಟನು."</code></pre>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಇಲ್ಲಿ ಕ್ರಿಸ್ತ ಮತ್ತೆ ಸಭೆಯ ಜೊತೆಗಿನ ಸಂಬಂಧ ಹೇಗೆ ಇದೆ ಅನ್ನೋದನ್ನ ಹೇಳುತ್ತೆ. ಈ ವಚನಗಳು ಹಿಂಸೆಗೆ ಒಳಗಾಗಿರೋ ಸಭೆಗಳಿಗೆ ಧೈರ್ಯ ಕೊಟ್ಟಂಗೆ. ಕ್ರಿಸ್ತ ಹೇಗೆ ತನ್ನ ಮದುಮಗಳನ್ನ (ಅಂದ್ರೆ ಸಭೆನ) ಮರೆತಿಲ್ಲವೋ ಹಾಗೇನೇ ತಮ್ಮ ತಮ್ಮ ಮನೆಗಳಲ್ಲೂ ಕೂಡ ಗಂಡ ಹೆಂಡತಿರು ಕೂಡ ಪ್ರೀತಿಯಿಂದ ಇರ್ಬೇಕು ಅನ್ನುತ್ತೆ.</span>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಹೇಗೆ ಕ್ರಿಸ್ತ ತನ್ನ ಸಭೆನ ಪ್ರೀತ್ಸಿದ್ರೋ ಹಾಗೆ ಗಂಡ ಹೆಂಡತಿರು ಕೂಡ ಪ್ರೀತಿಸ್ಬೇಕು. ಗಂಡ ಅನ್ನಿಸ್ಕೊಳ್ಳೋನು ಮನೇಲಿ ಬರಿ ಅಧಿಕಾರ ಚಲಾಯಿಸೋದಲ್ಲ, instead ಅವನು ಆ relationshipನಲ್ಲಿ serious ಆಗಿ invest ಆಗ್ಬೇಕು. ಹೆಂಡತಿಯ ಒಳಿತನ್ನ ಬಯಸೋನು ಒಬ್ಬ ಒಳ್ಳೆ ಗಂಡ ಆಗ್ತಾನೆ. ಈ ವಚನ ಹೇಳ್ತಿರೋದು ಕೂಡ ಅದೇ - ಗಂಡ ಆದವನು ತನ್ನ ಹೆಂಡತಿ ಬಗ್ಗೆ ಎಷ್ಟು care ಮಾಡ್ಬೇಕು ಅಂದ್ರೆ ತನ್ನ ಬದುಕನ್ನೇ ಅವಳಿಗೋಸ್ಕರ ಕೊಡೋಕೆ ತಯಾರಾಗಿರಬೇಕು.</span>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಇದು ಹೇಗೆ ಪ್ರಕಟಣೆ 1:5 ರ ಜೊತೆ ಸಂಬಂಧ ಪಟ್ಟಿದೆ ಅಂದ್ರೆ ಕ್ರಿಸ್ತನ ಪ್ರೀತಿಗೂ ಕೂಡ ಮೂರು ಕಾಲಗಳಿದೆ:</span>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">
+ಭೂತಕಾಲ: ಕ್ರಿಸ್ತ ಪ್ರೀತಿಸಿ ತನ್ನನ್ನ ತಾವೇ ಕೊಟ್ಟರು ಅಂತಾರೆ. ಅದನ್ನ ನಾವು ವಚನ 5:25ರಲ್ಲಿ ನೋಡ್ತೀವಿ.
+ವರ್ತಮಾನಕಾಲ : ಶುದ್ಧಮಾಡ್ತಾನೆ, ಮತ್ತೆ ಪೋಷಿಸ್ತಾನೆ ಅಂತಾರೆ. ಅದನ್ನ ನಾವು ವಚನ 5:26 ಮತ್ತೆ  5:29ರಲ್ಲಿ ನೋಡ್ತೀವಿ.
+ಭವಿಷ್ಯತ್ಕಾಲ: ನಮ್ಮಣ್ಣ ಮಹಿಮೆಯಲ್ಲಿ ತನ್ನ ಮುಂದೆ ನಿಲ್ಲಿಸ್ತಾನೆ ಅಂತಾರೆ. ಅದನ್ನ ನಾವು ವಚನ 5:27ರಲ್ಲಿ ನೋಡ್ತೀವಿ.
+</span>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಅದಕ್ಕೇ ಪ್ರಕಟಣೆ 1:5 "ನಮ್ಮನ್ನ ಪ್ರೀತಿಸುವಾತನು" ಅಂತ ವರ್ತಮಾನ ಕಾಲದಲ್ಲಿ ಹೇಳ್ತಿದೆ.</span>
+
+### ಆತನು ತನ್ನ ರಕ್ತದಿಂದ ನಮ್ಮನ್ನ ಪಾಪಗಳಿಂದ ಬಿಡಿಸಿದನು
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಯೋಹಾನ ಇಲ್ಲಿ ಯೇಸುವಿನ ಬಗ್ಗೆ ಎರಡು ವಿಷಯಗಳನ್ನ ಜೊತೆಯಾಗಿ ಹೇಳ್ತಾನೆ: ಆತನು ನಮ್ಮನ್ನ ಪ್ರೀತಿಸ್ತಾನೆ, ಮತ್ತೆ ತನ್ನ ರಕ್ತದಿಂದ ನಮ್ಮ ಪಾಪಗಳಿಂದ ನಮ್ಮನ್ನ ಬಿಡಿಸಿದ ಅಂತ. ಈ ಎರಡೂ ಒಂದಕ್ಕೊಂದು ಸೇರಿಕೊಂಡಿದೆ, ಯಾಕಂದ್ರೆ ಆತನ ಪ್ರೀತಿಗೆ ದೊಡ್ಡ ಸಾಕ್ಷಿ ಅಂದ್ರೆನೇ ನಮ್ಮ ಬಿಡುಗಡೆ.</span>
+
+"ಬಿಡಿಸಿದನು" ಅನ್ನೋ ಪದ ಕೇಳಿದ ತಕ್ಷಣ, ನಾವು ಮುಂಚೆ ಬಂಧನದಲ್ಲಿದ್ದೆವು ಅಂತ ಅರ್ಥ ಆಗುತ್ತೆ. ಪಾಪ ಮಾಡೋನು ಪಾಪಕ್ಕೆ ದಾಸನಾಗಿದ್ದಾನೆ ಅಂತ ಕ್ರಿಸ್ತಾನೆ ಹೇಳ್ತಾರೆ 
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಕೀರ್ತನೆಗಳು 51:5</span>
+
+"5. ಹುಟ್ಟಿದಂದಿನಿಂದ ನಾನು ಪಾಪಿಯೇ; ಮಾತೃಗರ್ಭವನ್ನು ಹೊಂದಿದ ದಿನದಿಂದ ದ್ರೋಹಿಯೇ."
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಯೋಹಾನ 8:34</span>
+
+"34. ಅದಕ್ಕೆ ಯೇಸು - ನಿಮಗೆ ನಿಜನಿಜವಾಗಿ ಹೇಳುತ್ತೇನೆ, ಪಾಪಮಾಡುವವರೆಲ್ಲರು ಪಾಪಕ್ಕೆ ದಾಸರಾಗಿದ್ದಾರೆ."
+ 
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಇಲ್ಲಿ ಹೇಳಿರೋ ಪ್ರಕಾರ ಬಂಧನದಿಂದ ನಮ್ಮ ಒಳ್ಳೇ ಕೆಲಸಗಳ ಮೂಲಕ ನಮ್ಮನ್ನ ನಾವೇ ಬಿಡಿಸ್ಕೊಳ್ಳೋಕೆ ಸಧ್ಯ ಇರ್ಲಿಲ್ಲ. ಅದು ದೇವರಿಂದ ಮಾತ್ರ ಸಧ್ಯ.</span>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಎಫೆಸ 2:8-9</span>
+
+"8. ನಂಬಿಕೆಯ ಮೂಲಕ ಕೃಪೆಯಿಂದಲೇ ರಕ್ಷಣೆ ಹೊಂದಿದವರಾಗಿದ್ದೀರಿ. ಆ ರಕ್ಷಣೆಯು ನಿಮ್ಮಿಂದುಂಟಾದದ್ದಲ್ಲ, ಅದು ದೇವರ ವರವೇ. 9. ಅದು ಪುಣ್ಯಕ್ರಿಯೆಗಳಿಂದ ಉಂಟಾದದ್ದಲ್ಲ; ಆದದರಿಂದ ಹೊಗಳಿಕೊಳ್ಳುವದಕ್ಕೆ ಯಾರಿಗೂ ಆಸ್ಪದವಿಲ್ಲ."
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಹಾಗಾಗಿ ಕ್ರಿಸ್ತಾನೆ ಈಡುಬಲಿ (Sacrificial Offering in exchange for a life) ಕೊಟ್ಟು ಆದಾಮನ ಮೂಲಕ ಬಂದ ಪಾಪದ ಬಂಧನದಿಂದ ನಮ್ಮನ್ನೆಲ್ಲ ಬಿಡ್ಸಿದ್ರು. ಅದಕ್ಕೆ ಆತನು ಕೊಟ್ಟ ಬೆಲೆ ಅವನ ರಕ್ತ. ಮತ್ತೆ ರಕ್ತ ಅಂದ್ರೆ ಆತನ ಮರಣ. ಬೆಳ್ಳಿ ಬಂಗಾರದಿಂದ ಅಲ್ಲ, ಕ್ರಿಸ್ತನ ಅಮೂಲ್ಯವಾದ ರಕ್ತದಿಂದ ನಮ್ಮನ್ನ ಬಿಡಿಸಲಾಯ್ತು ಅಂತ ಪೇತ್ರ ಹೇಳ್ತಾನೆ.</span>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">1 ಪೇತ್ರ 1:18-19</span>
+
+"18. ನಿಮ್ಮ ಹಿರಿಯರು ಕಲಿಸಿಕೊಟ್ಟ ವ್ಯರ್ಥವಾದ ನಡವಳಿಕೆಯಿಂದ ನಿಮಗೆ ಬಿಡುಗಡೆಯಾದದ್ದು ಬೆಳ್ಳಿಬಂಗಾರ ಮೊದಲಾದ ನಶಿಸಿಹೋಗುವ ವಸ್ತುಗಳಿಂದಲ್ಲ, 19. ಪೂರ್ಣಾಂಗವಾದ ನಿಷ್ಕಳಂಕ ಯಜ್ಞದ ಕುರಿಯ ರಕ್ತದಿಂದಲೋ ಎಂಬಂತೆ ಕ್ರಿಸ್ತನ ಅಮೂಲ್ಯವಾದ ರಕ್ತದಿಂದಲೇ ಎಂದು ಬಲ್ಲಿರಲ್ಲವೇ."
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಯೆಶಾಯ 53:5-6</span>
+
+"5. ನಮ್ಮ ದ್ರೋಹಗಳ ದೆಸೆಯಿಂದ ಅವನಿಗೆ ಗಾಯವಾಯಿತು, ನಮ್ಮ ಅಪರಾಧಗಳ ನಿವಿುತ್ತ ಅವನು ಜಜ್ಜಲ್ಪಟ್ಟನು; ನಮಗೆ ಸುಕ್ಷೇಮವನ್ನುಂಟುಮಾಡುವ ದಂಡನೆಯನ್ನು ಅವನು ಅನುಭವಿಸಿದನು; ಅವನ ಬಾಸುಂಡೆಗಳಿಂದ ನಮಗೆ ಗುಣವಾಯಿತು. 6. ನಾವೆಲ್ಲರೂ ಕುರಿಗಳಂತೆ ದಾರಿತಪ್ಪಿ ತೊಳಲುತ್ತಿದ್ದೆವು, ಪ್ರತಿಯೊಬ್ಬನೂ ತನ್ನ ತನ್ನ ದಾರಿಯನ್ನು ಹಿಡಿಯುತ್ತಿದ್ದನು; ನಮ್ಮೆಲ್ಲರ ದೋಷಫಲವನ್ನೂ ಯೆಹೋವನು ಅವನ ಮೇಲೆ ಹಾಕಿದನು."
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ನಾವು ಸಾಯಬೇಕಾದ ಜಾಗದಲ್ಲಿ ಆತನು ಸತ್ತನು, ನಮ್ಮೆಲ್ಲರ ಅಪರಾಧನ ಅವನ ಮೇಲೆ ಹೊರಿಸಲಾಯಿತು. ಶಿಲುಬೆ ಮೇಲೆ ಅವರು "ಎಲ್ಲವು ತೀರಿತು" ಅಂದಾಗ ಆ ಕೆಲಸ ಪೂರ್ತಿ ಆಯಿತು.</span>
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಯೋಹಾನ 19:30</span>
+
+"30. ಯೇಸು ಆ ಹುಳಿರಸವನ್ನು ತಕ್ಕೊಂಡ ಮೇಲೆ - ತೀರಿತು ಎಂದು ಹೇಳಿ ತಲೇಬಾಗಿಸಿ ಆತ್ಮವನ್ನು ಒಪ್ಪಿಸಿಕೊಟ್ಟನು."
+
+<span style="display:block; font-size:30px; line-height:1.5; margin-bottom:1.2em;">ಇದಕ್ಕೆ ನಾವು ಇನ್ನೇನೂ ಸೇರಿಸಬೇಕಾಗಿಲ್ಲ. ಇದನ್ನ ಅರ್ಥ ಮಾಡ್ಕೊಳ್ಳೋಕೆ ನಮಗೆ ಹಳೇ ಒಡಂಬಡಿಕೆ ಛಾಯೆ ನೋಡೋಕೆ ಸಿಗುತ್ತೆ. Israelರು ಐಗುಪ್ತದಲ್ಲಿ ದಾಸರಾಗಿದ್ದರು, ಮತ್ತೆ ಪಸ್ಕದ ಕುರಿಮರಿಯ ರಕ್ತದ ಮೂಲಕ ಅವರಿಗೆ ಬಿಡುಗಡೆ ಆಯಿತು. ಇದನ್ನ ನಾವು ವಿಮೋಚನಕಾಂಡ 12:13 ಅಲ್ಲಿ ನೋಡ್ತೀವಿ. ಆಮೇಲೆ ದೇವರು ಅವರನ್ನ ಯಾಜಕರ ರಾಜ್ಯ ಅಂತ ಕರೀತಾರೆ. ಅದನ್ನ ನಾವು ವಿಮೋಚನಕಾಂಡ 19:6ರಲ್ಲಿ ನೋಡ್ತೀವಿ. ಈಗ ನೋಡ್ತಿರೋ ಪ್ರಕಟಣೆ 1:5-6 ರಲ್ಲೂ ಕೂಡ ನಾವು ಅದೇ ನೋಡ್ತಿದ್ದೀವಿ. ನಮ್ಮ ಪಸ್ಕದ ಕುರಿಮರಿ ಕ್ರಿಸ್ತನೇ ಅನ್ನೋದನ್ನ ನಾವು ಮತ್ತೆ 1 ಕೊರಿಂಥ 5:7ರಲ್ಲಿ ನೋಡ್ತೀವಿ. ಕ್ರಿಸ್ತ ತನ್ನ ರಕ್ತದಿಂದ ನಮ್ಮನ್ನ ಬಿಡಿಸಿದರು, ಅಷ್ಟಕ್ಕೇ ಬಿಡದೆ, ನಮ್ಮನ್ನ ಒಂದು ರಾಜ್ಯವಾಗಿ, ದೇವರಿಗೆ ಯಾಜಕರಾಗಿ ಮಾಡ್ತಾರೆ ಅಂತ ಬರೀತಾರೆ. ಈ ಪ್ರೀತಿ ಮತ್ತೆ ಬಿಡುಗಡೆನ ನೆನೆಸ್ಕೊಂಡು ಯೋಹಾನ, "ಆತನಿಗೆ ಯುಗಯುಗಾಂತರಕ್ಕೂ ಮಹಿಮೆ ಮತ್ತೆ ಆಧಿಪತ್ಯ ಇರಲಿ" ಅಂತ ಬರೀತಾನೆ. ಇಲ್ಲಿಗೆ 6ನೇ ವಚನ ಕೊನೆ ಆಗುತ್ತೆ.</span>
 </div>
