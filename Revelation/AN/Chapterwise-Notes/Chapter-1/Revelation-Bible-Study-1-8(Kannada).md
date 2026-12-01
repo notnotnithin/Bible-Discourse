@@ -741,7 +741,9 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈಗ ನಾವು ಮೊದಲನೇ ಅಧ್ಯಾಯದ 7 ಮತ್ತೆ 8ನೇ ವಚನಗಳನ್ನ ನೋಡೋಣ. ಈ ಎರಡು ವಚನಗಳಲ್ಲಿ ಹೇಳೋದು ಇಷ್ಟು: "ಇಗೋ, ಆತನು ಮೋಡಗಳೊಂದಿಗೆ ಬರ್ತಿದ್ದಾನೆ. ಪ್ರತಿಯೊಂದು ಕಣ್ಣೂ ಆತನನ್ನ ನೋಡುತ್ತೆ, ಆತನನ್ನ ಇರಿದವರೂ ನೋಡ್ತಾರೆ. ಭೂಮಿಯ ಎಲ್ಲಾ ಕುಲಗಳೂ ಆತನ ನಿಮಿತ್ತ ಎದೆ ಬಡ್ಕೊಂಡು ಗೋಳಾಡ್ತಾರೆ. ಹೌದು, ಆಮೆನ್." ಆಮೇಲೆ 8ನೇ ವಚನದಲ್ಲಿ, "ನಾನೇ ಆಲ್ಫಾ ಮತ್ತೆ ಒಮೇಗ, ಇದ್ದವನು, ಇರುವವನು, ಬರುವಾತನು ಆದ ಸರ್ವಶಕ್ತನಾದ ಕರ್ತನಾದ ದೇವರು" ಅಂತ ಹೇಳ್ತಾರೆ.</p>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ಪ್ರಕಟನೆ 1:7-8 – 7. ಇಗೋ ನೋಡು, ಮೇಘಾರೂಢನಾಗಿ ಬರುತಿಹನು
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟನೆ 1:7-8</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">7. ಇಗೋ ನೋಡು, ಮೇಘಾರೂಢನಾಗಿ ಬರುತಿಹನು
 ಪ್ರತಿಯೊಂದು ಕಣ್ಣೂ ಕಾಣುವುದು ಆತನನು, ಆತನನ್ನು ಇರಿದವರೂ ವೀಕ್ಷಿಸುವರು, ಗೋಳಾಡುವರಾತನನ್ನು ಕಂಡು ಲೋಕದ ಜನರೆಲ್ಲರು. ಹೌದು, ಅದರಂತೆಯೇ ಆಗುವುದು, ಆಮೆನ್. 8. 'ಅ'ಕಾರವೂ 'ಳ'ಕಾರವೂ ನಾನೇ. ವರ್ತಮಾನಕಾಲದಲ್ಲಿ 'ಇರುವಾತನೂ,' ಭೂತಕಾಲದಲ್ಲಿ 'ಇದ್ದಾತನೂ," ಭವಿಷ್ಯತ್ಕಾಲದಲ್ಲಿ 'ಬರುವಾತನೂ' ಸರ್ವಶಕ್ತನೂ ನಾನೇ” ಎಂದು ಪ್ರಭು ದೇವರು ನುಡಿಯುತ್ತಾರೆ."</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದೆಲ್ಲ ಬರ್ತಿರೋ ಆ ಒಬ್ಬನ ಬಗ್ಗೆನೇ ಇರೋದು. The One Who Is To Come. ಈ ಪುಸ್ತಕ ಎರಡನೇ ಬಹಿರಂಗ ಬರೋಣದ (second coming) ಬಗ್ಗೆ ಮಾತಾಡ್ತಿರೋದು. ಈ ಇಡೀ ಪುಸ್ತಕದ central theme ಅಥವಾ heart of the book ಅಂತ ಏನ್ ಹೇಳ್ತಾರೆ ಅದು ಈ 7ನೇ ವಚನದಲ್ಲಿದೆ: <b>ಕ್ರಿಸ್ತ ವಾಪಸ್ಸು ಬರ್ತಾರೆ</b> ಅನ್ನೋ ಒಂದು statement. ಈ ಒಂದೇ statement ಇಡೀ ಪ್ರಕಟಣೆ ಗ್ರಂಥದ complete ಸಾರಾಂಶ ನಮಗೆ ತಿಳಿಸುತ್ತೆ. ಮತ್ತೆ ಇದನ್ನ ಯೋಹಾನ ಕೂಡ ವಿವರಿಸೋಕೆ ಪ್ರಕಟಣೆ 21ನೇ ಅಧ್ಯಾಯನ complete ಆಗಿ ತಗೊಳ್ತಾನೆ, ಮತ್ತೆ 22ನೇ ಅಧ್ಯಾಯದಲ್ಲಿ ನಮ್ಮನ್ನ ಕ್ರಿಸ್ತ ಹೇಗೆ ದೇವರ ಮಹಿಮೆಯೊಳಗೆ ಸೇರಿಸ್ತಾರೆ ಅನ್ನೋದನ್ನ ಹೇಳ್ತಾನೆ.</p>
@@ -755,16 +757,72 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈ "ಆತನು ಬರುತಿಹನು" ಅನ್ನೋ ಮಾತನ್ನ ದಾನಿಯೇಲ 7:13ರಿಂದ ತಗೊಂಡಿದ್ದಾರೆ. ಅಲ್ಲಿ ದಾನಿಯೇಲ, "ನಾನು ರಾತ್ರಿ ದರ್ಶನಗಳಲ್ಲಿ ನೋಡ್ತಾ ಇದ್ದೆ, ಆಕಾಶದ ಮೋಡಗಳೊಂದಿಗೆ ಮನುಷ್ಯಕುಮಾರನ ಹಾಗಿದ್ದವನು ಬರ್ತಾ ಇದ್ದ" ಅಂತ ಹೇಳ್ತಾರೇ. ಮತ್ತೆ 7:14ರಲ್ಲಿ "ಆತನಿಗೆ ಆಧಿಪತ್ಯ ಕೊಡಲ್ಪಟ್ಟಿತು" ಅಂತ ಹೇಳ್ತಾರೇ. ಹಾಗಾಗಿ ಯೋಹಾನನಿಗೆ ಇಲ್ಲಿ ಸಿಗ್ತಿರೋ ಪ್ರವಾದನೆ, ದಾನಿಯೇಲ 7:13ರ ಆ ವಾಗ್ದಾನದ repetition ಆಗಿದೆ.</p>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ದಾನಿಯೇಲ 7:13-14 – 13. ನಾನು ಕಂಡ ರಾತ್ರಿಯ ಕನಸಿನಲ್ಲಿ ಇಗೋ, ಮನುಷ್ಯಕುಮಾರನಂತಿರುವವನು ಆಕಾಶದ ಮೇಘಗಳೊಂದಿಗೆ ಬಂದು ಆ ಮಹಾವೃದ್ಧನನ್ನು ಸಮೀಪಿಸಿದನು, ಅವನನ್ನು ಆತನ ಸನ್ನಿಧಿಗೆ ತಂದರು. 14. ಸಕಲಜನಾಂಗ ಕುಲಭಾಷೆಗಳವರು ಅವನನ್ನು ಸೇವಿಸಲೆಂದು ಅವನಿಗೆ ದೊರೆತನವೂ ಘನತೆಯೂ ರಾಜ್ಯವೂ ಕೊಡೋಣವಾದವು; ಅವನ ಆಳಿಕೆಯು ಅಂತ್ಯವಿಲ್ಲದ್ದು, ಶಾಶ್ವತವಾದದ್ದು; ಅವನ ರಾಜ್ಯವು ಎಂದಿಗೂ ಅಳಿಯದು.</blockquote>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ದಾನಿಯೇಲ 7:13-14</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">13. ನಾನು ಕಂಡ ರಾತ್ರಿಯ ಕನಸಿನಲ್ಲಿ ಇಗೋ, ಮನುಷ್ಯಕುಮಾರನಂತಿರುವವನು ಆಕಾಶದ ಮೇಘಗಳೊಂದಿಗೆ ಬಂದು ಆ ಮಹಾವೃದ್ಧನನ್ನು ಸಮೀಪಿಸಿದನು, ಅವನನ್ನು ಆತನ ಸನ್ನಿಧಿಗೆ ತಂದರು. 14. ಸಕಲಜನಾಂಗ ಕುಲಭಾಷೆಗಳವರು ಅವನನ್ನು ಸೇವಿಸಲೆಂದು ಅವನಿಗೆ ದೊರೆತನವೂ ಘನತೆಯೂ ರಾಜ್ಯವೂ ಕೊಡೋಣವಾದವು; ಅವನ ಆಳಿಕೆಯು ಅಂತ್ಯವಿಲ್ಲದ್ದು, ಶಾಶ್ವತವಾದದ್ದು; ಅವನ ರಾಜ್ಯವು ಎಂದಿಗೂ ಅಳಿಯದು.</blockquote>
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 89</span></p>
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">"ಬರ್ತಿರೋ ಆತನು" (The Coming One) ಅನ್ನೋದು ಮೆಶ್ಶಾಯನಿಗೆ ಇದ್ದ ಒಂದು title, ಒಂದು ವಿಶೇಷ ಹೆಸರು. ಮತ್ತಾಯದಲ್ಲಿ ಇದರ ಬಗ್ಗೆ ಒಂದು interesting reference ಇದೆ. ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಸೆರೆಮನೇಲಿ ಇದ್ದಾಗ ತನ್ನ ಶಿಷ್ಯರ ಮೂಲಕ ಯೇಸುಗೆ ಸುದ್ದಿ ಕಳಿಸ್ತಾನೆ: "ನೀನೇ ಬರಬೇಕಾದವನಾ (Are You the Coming One)?" ಅಂತ ಕೇಳ್ತಾನೆ. ಯಹೂದ್ಯರಿಗೆಲ್ಲ ಆ "Coming One" ಅಂದ್ರೆ ಮೆಶ್ಶಾಯನ title ಅಂತ ಗೊತ್ತಿತ್ತು. ಯೇಸುವೇ ಆ Coming One.</p>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">"ಬರ್ತಿರೋ ಆತನು" (The Coming One) ಅನ್ನೋದು ಮೆಶ್ಶಾಯನಿಗೆ ಇದ್ದ ಒಂದು title, ಒಂದು ವಿಶೇಷ ಹೆಸರು. ಮತ್ತಾಯದಲ್ಲಿ ಇದರ ಬಗ್ಗೆ ಒಂದು interesting reference ಇದೆ. ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಸೆರೆಮನೇಲಿ ಇದ್ದಾಗ ತನ್ನ ಶಿಷ್ಯರ ಮೂಲಕ ಯೇಸುಗೆ ಸುದ್ದಿ ಕಳಿಸ್ತಾನೆ: "ನೀನೇ ಬರಬೇಕಾದವನಾ (Are You the Coming One)?" ಅಂತ ಕೇಳ್ತಾನೆ. ಯಹೂದ್ಯರಿಗೆಲ್ಲ ಆ "Coming One" ಅಂದ್ರೆ ಮೆಶ್ಶಾಯನ title ಅಂತ ಗೊತ್ತಿತ್ತು. ಕ್ರಿಸ್ತಾನೆ ಬರಬೇಕಾಗಿರೋನು. The Coming One.</p>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ಮತ್ತಾಯ 11:2-3 – </blockquote>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಮತ್ತಾಯ 11:2-3</p>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">"ಬರೋದು" ಅನ್ನೋ ಅದೇ Greek ಕ್ರಿಯಾಪದ erchomai, ಪ್ರಕಟಣೆ ಗ್ರಂಥದಲ್ಲಿ ಕ್ರಿಸ್ತನ ಬಗ್ಗೆ ನೇರವಾಗಿ ಅಥವಾ ಪರೋಕ್ಷವಾಗಿ ಒಂಬತ್ತು ಸಲ ಬಂದಿದೆ. ಆ ಒಂಬತ್ತರಲ್ಲಿ ಏಳು ಸಲ ಯೇಸು ತನ್ನ ಬಗ್ಗೆ ತಾನೇ "Coming One" ಅಂತ ಹೇಳಿರೋ ಮಾತುಗಳು.</p>
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">2. ಯೋಹಾನನು ಕ್ರಿಸ್ತನ ಕಾರ್ಯಗಳ ಸುದ್ದಿಯನ್ನು ಸೆರೆಮನೆಯಲ್ಲಿ ಕೇಳಿ ಆತನ ಬಳಿಗೆ ಶಿಷ್ಯರನ್ನು ಕಳುಹಿಸಿ - 3. ಬರಬೇಕಾದವನು ನೀನೋ, ನಾವು ಬೇರೊಬ್ಬನ ದಾರಿಯನ್ನು ನೋಡಬೇಕೋ ಎಂದು ಕೇಳಿಸಿದನು.</blockquote>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಹಾಗಾಗಿ ಈ ಗ್ರಂಥ Coming Oneನ ಬರೋಣದ ಬಗ್ಗೆ. ವರ್ತಮಾನ ಕಾಲ ನಮಗೆ ಹೇಳೋದು ಏನಂದ್ರೆ, ಆತನು ಆಗ್ಲೇ ಬರ್ತಿದ್ದಾನೆ. ಹಾಗಾಗಿ ನಮ್ಮಲ್ಲಿ ಒಂದು expectation ಇರ್ಬೇಕು. ಅದಕ್ಕೇ ಯೋಹಾನ "ನೋಡಿ, ಆತನು ಬರ್ತಿದ್ದಾನೆ" ಅಂತಿದ್ದಾನೆ, ನಾವು ತುಂಬಾ ಆಸಕ್ತಿಯಿಂದ ಕಾಯ್ತಾ ಬದುಕ್ಬೇಕು ಅನ್ನೋ ಹಾಗೆ. ಇದೇ ಈ ಗ್ರಂಥದ ದೊಡ್ಡ ಹೃದಯ.</p>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದು ಯಾವ ಸಂದರ್ಭದಲ್ಲಿ ಹೇಳ್ತಿರೋದು ಅಂದ್ರೆ ಹೆರೋದ ಯೋಹಾನನ್ನ ಸೆರೆಮನೆಗೆ ಹಾಕ್ಸಿರ್ತಾನೆ. ಅಲ್ಲಿ ಕೂತು ಕ್ರಿಸ್ತನ ಕಾರ್ಯಗಳ ಬಗ್ಗೆ ಕೇಳಿ, ಅವನ ಶಿಷ್ಯರ ಕೈಯಲ್ಲಿ, "ಬರಬೇಕಾದವನು (the Coming One) ನೀನೇನಾ, ಇಲ್ಲಾ ನಾವು ಇನ್ನೊಬ್ಬನಿಗಾಗಿ ಕಾಯ್ಬೇಕಾ?" ಅಂತ ಕೇಳೋಕೆ ಕಳಿಸಿದ. ಈ "ಬರಬೇಕಾದವನು" ಅನ್ನೋದು ಮೆಶ್ಶಾಯನಿಗೆ ಇದ್ದ title ಅಥವಾ ಬಿರುದು ಅನ್ನೋದು ನಮ್ಮ ಪಾಠದಲ್ಲೇ ನೋಡಿದ್ವಿ. ಆದ್ರೆ ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಈ ರೀತಿ ಮಾತಾಡಿದ್ದು ಯಾಕೆ ಅಂದ್ರೆ</p>
+
+<h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಕಾರಣ 1: ನಿರೀಕ್ಷೆ (expectation) ಮತ್ತೆ ವಾಸ್ತವದ (reality) ನಡುವೆ ಇದ್ದ ಗೊಂದಲ (confusion)</h4>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೋಹಾನ ಮೊದಲು ಮೆಶ್ಶಾಯನ ಬಗ್ಗೆ ಹೇಳಿದ್ದೇ ಬೇರೆ. "ಕೊಡಲಿ ಮರದ ಬುಡದಲ್ಲಿ ಇಟ್ಟಿದೆ, ಆತನು ಕಣದ ಧಾನ್ಯ ತೂರಿ, ಹೊಟ್ಟನ್ನ ಆರದ ಬೆಂಕಿಯಲ್ಲಿ ಸುಡ್ತಾನೆ" ಅಂತ ತೀರ್ಪಿನ ಮೆಶ್ಶಾಯನ (The Messiah Of Judgement) ಚಿತ್ರ ಕೊಟ್ಟಿರ್ತಾನೆ. ಆದ್ರೆ ಈಗ ಅವನು ಸೆರೆಮನೆಲಿ ಕೂತಿರ್ತಾನೆ ಯಾಕಂದ್ರೆ ಇದಕ್ಕೂ ಮುಂಚೆ ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಹೆರೋದ ಅಂತಿಪನ (Herod Antipas) ಅನೈತಿಕ ಮದುವೆನ ಖಂಡಿಸಿರ್ತಾನೆ ಅಂತ ಅವನನ್ನ ಸೆರೆಮನೆಗೆ ಹೆರೋದ ಹಾಕ್ತಾನೆ. ಸೆರೆಮನೆಲಿ ಇದ್ದಾಗ ಕ್ರಿಸ್ತ ಜನರನ್ನ ವಾಸಿ ಮಾಡ್ತಿದ್ದಾರೆ, ಸುವಾರ್ತೆ ಸಾರ್ತಿದ್ದಾರೆ, ಆದ್ರೆ ದುಷ್ಟರಿಗೆ ತೀರ್ಪು ಕೊಡ್ತಿಲ್ಲ, ದೇವರ ರಾಜ್ಯನ ಸ್ಥಾಪಿಸ್ತಿಲ್ಲ, ಹೆರೋದ ಇನ್ನೂ ಆಳ್ತಿದ್ದಾನೆ ಅನ್ನೋದನ್ನ ಕೆಲಬಿಟ್ಟು ಯೋಹಾನನ ಮನಸ್ಸಲ್ಲಿ, "ನಾನು ನಿರೀಕ್ಷಿಸಿದ ಹಾಗೇ ಇದು ನಡೀತಿಲ್ಲವಲ್ಲ, ಇವರೇ ಆ ಮೆಶ್ಶಾಯನಾ?" ಅನ್ನೋ ಗೊಂದಲ ಬಂದಿರಬಹುದು. ಇದು ಅಪನಂಬಿಕೆ ಅಂತ ಹೇಳೋಕಾಗಲ್ಲ, ಇದನ್ನ ನಾವು ಕಷ್ಟದಲ್ಲಿರೋ ನಂಬಿಕೆಯ ಪ್ರಶ್ನೆ ಅಂತ ಹೇಳ್ಬೇಕು. ಇದು ಒಂದು ಕಾರಣ.</p>
+
+<h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಕಾರಣ 2: ಸ್ನಾನಿಕನಾದ ಯೋಹಾನನ ಶಿಷ್ಯರಿಗೋಸ್ಕರ</h4>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೋಹಾನನ ಶಿಷ್ಯರಲ್ಲಿ ಕೆಲವರು ಯೇಸು ಮಾಡ್ತಿರೋದನ್ನ ನೋಡಿ ಅವರನ್ನ ನಂಬೋಕೆ ಸಾಧ್ಯವಾಗದೆ ಹಿಂಜರೀತಿದ್ರು. ಅವರು ಸ್ವತಃ ಕ್ರಿಸ್ತನ ಹತ್ತಿರ ಹೋಗಿ ಉತ್ತರ ಕೆಲಬಿಟ್ಟು ನಂಬಲಿ ಅಂತ ಯೋಹಾನ ಅವರನ್ನ ಕಳಿಸಿರಬಹುದು. ಈ ರೀತಿ ಒಂದು ಅಭಿಪ್ರಾಯ ಕೂಡ ಇದೆ.</p>
+
+<h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಕಾರಣ 3: ಖುದ್ದು ಯೋಹಾನನ ನಂಬಿಕೆಗೆ ಖಾತರಿ ಬೇಕಾಗಿರಬೇಕು</h4>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ತಾನು ಕ್ರಿಸ್ತನ ಬಗ್ಗೆ ಹೇಳಿದ್ದು ಸರಿ ಅಂತ ಸ್ವತಃ ಕ್ರಿಸ್ತನ ಬಾಯಿಂದಲೇ ಕೇಳಿ ಧೈರ್ಯ ತಗೊಳ್ಳೋಕೆ ಅವನು ಆ ರೀತಿ ಕೇಳಿರಬಹುದು.</p>
+
+<h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಇದಕ್ಕೆ ಕ್ರಿಸ್ತ ಏನಂತ ಉತ್ತರ ಕೊಟ್ಟ್ರು?</h4>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕ್ರಿಸ್ತ "ಹೌದು" ಅಂತ ನೇರವಾಗಿ ಹೇಳೋದಿಲ್ಲ. ಯೋಹಾನನ ಶಿಷ್ಯರಿಗೆ, "ನೀವು ಕೇಳ್ತಿರೋದು, ನೋಡ್ತಿರೋದು ಹೋಗಿ ಯೋಹಾನನಿಗೆ ಹೇಳಿ" ಅಂದ್ರು. ಕುರುಡರಿಗೆ ದೃಷ್ಟಿ ಬರ್ತಿದೆ, ಕುಂಟರು ನಡೀತಿದ್ದಾರೆ, ಕುಷ್ಠರೋಗಿಗಳು ಶುದ್ಧರಾಗ್ತಿದ್ದಾರೆ, ಕಿವುಡರಿಗೆ ಕೇಳ್ತಿದೆ, ಸತ್ತವರು ಎದ್ದೇಳ್ತಿದ್ದಾರೆ, ಬಡವರಿಗೆ ಸುವಾರ್ತೆ ಸಾರಲ್ಪಡ್ತಿದೆ. ಇವೆಲ್ಲ ಯೆಶಾಯ 35:4-8 ಮತ್ತೆ 61ರಲ್ಲಿ ಮೆಶ್ಶಾಯನ ಬಗ್ಗೆ ಹೇಳಿರೋ ಗುರುತುಗಳು. ಆಮೇಲೆ ಕ್ರಿಸ್ತ, "ನನ್ನ ವಿಷಯದಲ್ಲಿ ಎಡವದೇ ಇರೋನು ಧನ್ಯ" ಅಂತ ಹೇಳ್ತಾರೆ.
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಮತ್ತಾಯ 11:6</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">6. ನನ್ನ ವಿಷಯದಲ್ಲಿ ಸಂಶಯಪಡದವನೇ ಧನ್ಯನು ಎಂದು ಹೇಳಿದನು.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅಂದ್ರೆ, ನಿಮ್ಮ ನಿರೀಕ್ಷೆಗಳಿಗೆ ತಕ್ಕಂಗೆ ನಾನು ಬಂದಿಲ್ಲ ಅನ್ನೋ ಕಾರಣಕ್ಕೆ ನನ್ನನ್ನ ತಿರಸ್ಕರಿಸಬೇಡಿ ಅನ್ನೋದು ಕ್ರಿಸ್ತನ ಎಚ್ಚರಿಕೆ.</p>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈಗ "ಬರೋದು" ಅಥವಾ "ಬರ್ತಿದ್ದಾನೆ" ಅನ್ನೋ ಪದ Greekನ ಕ್ರಿಯಾಪದ erchomai (ἔρχομαι) ಪದದಿಂದ translate ಆಗಿದೆ. ಇದು ಪ್ರಕಟಣೆ ಗ್ರಂಥದಲ್ಲಿ ಕ್ರಿಸ್ತನ ಬಗ್ಗೆ ನೇರವಾಗಿ ಅಥವಾ ಪರೋಕ್ಷವಾಗಿ ಒಂಬತ್ತು ಸಲ ಬಂದಿದೆ. ಆ ಒಂಬತ್ತರಲ್ಲಿ ಏಳು ಸಲ ಕ್ರಿಸ್ತ ತಾನೇ ಏಳು ಬಾರಿ "ನಾನು ಬರುತ್ತಿದ್ದೇನೆ" ಅಂತ ಹೇಳ್ತಾರೆ. ಎಲ್ಲಿ ಅನ್ನೋದನ್ನ ನೋಡಣ.</p>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟಣೆ 2:5</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">5. ಆದುದರಿಂದ ನೀನು ಹೇಗೆ ಪತನಹೊಂದಿದೆ ಎಂಬುದನ್ನು ಜ್ಞಾಪಿಸಿಕೋ. ಪಶ್ಚಾತ್ತಾಪಪಟ್ಟು ಪಾಪಕ್ಕೆ ವಿಮುಖನಾಗು. ನೀನು ಮೊದಲು ಮಾಡಿದ ಸುಕೃತ್ಯಗಳನ್ನು ಸಾಧಿಸು. ನೀನು ಪಾಪಕ್ಕೆ ವಿಮುಖನಾಗದೆಹೋದರೆ, ನಾನು ನಿನ್ನ ಬಳಿಗೆ ಬಂದು ನಿನ್ನ ದೀಪಸ್ತಂಭವನ್ನು ಅದರ ಸ್ಥಳದಿಂದ ತೆಗೆದುಹಾಕುತ್ತೇನೆ.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟಣೆ 2:16</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">16. ಆದುದರಿಂದ ಪಶ್ಚಾತ್ತಾಪಪಟ್ಟು ಪಾಪಕ್ಕೆ ವಿಮುಖನಾಗು. ಇಲ್ಲದಿದ್ದರೆ, ಬೇಗನೆ ನಿನ್ನ ಬಳಿಗೆ ಬರುತ್ತೇನೆ. ಬಂದು ನನ್ನ ಬಾಯಲ್ಲಿರುವ ಖಡ್ಗದಿಂದ ಅವರೊಡನೆ ಕಾದಾಡುತ್ತೇನೆ.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟಣೆ 3:11</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">11. ನಾನು ಬೇಗನೆ ಬರುತ್ತೇನೆ. ನಿನ್ನ ಜಯಮಾಲೆಯನ್ನು ಯಾರೂ ಕಸಿದುಕೊಳ್ಳದಂತೆ ನೀನು ಅವಲಂಬಿಸಿರುವುದನ್ನೇ ಆಶ್ರಯಿಸಿಕೊಂಡಿರು.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟಣೆ 16:15</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">15. “ಇಗೋ, ಕಳ್ಳನು ಬರುವಂತೆ ನಾನು ಬರುತ್ತೇನೆ. ಬೆತ್ತಲೆಯಾಗಿ ಎಲ್ಲರ ಮುಂದೆ ಕಾಣಿಸಿಕೊಂಡು ನಾಚಿಕೆಗೀಡಾಗದಂತೆ ಎಚ್ಚರವಾಗಿದ್ದು ತನ್ನ ವಸ್ತ್ರಗಳನ್ನು ಧರಿಸಿಕೊಂಡಿರುವವನು ಭಾಗ್ಯವಂತನು!”</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟಣೆ 22:7</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">6. ನನ್ನ ವಿಷಯದಲ್ಲಿ ಸಂಶಯಪಡದವನೇ ಧನ್ಯನು ಎಂದು ಹೇಳಿದನು.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟಣೆ 22:12</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">12. "ಯೇಸುಸ್ವಾಮಿ ನುಡಿಯುವುದನ್ನು ಕೇಳು: 'ಇಗೋ, ನಾನು ಬೇಗನೆ ಬರುತ್ತೇನೆ. ಪ್ರತಿಯೊಬ್ಬನಿಗೂ ಅವನವನ ಕೃತ್ಯಗಳಿಗೆ ತಕ್ಕಂತೆ ಕೊಡಲಾಗುವ ಪ್ರತಿಫಲವು ನನ್ನ ಕೈಯಲ್ಲೇ ಇದೆ.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟಣೆ 22:20</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">20. ಇದಕ್ಕೆಲ್ಲಾ ಸಾಕ್ಷಿಯಾಗಿರುವಾತನು, "ಹೌದು, ನಾನು ಬೇಗನೆ ಬರುತ್ತೇನೆ," ಎಂದು ಹೇಳುತ್ತಾನೆ. ಆಮೆನ್, ಪ್ರಭು ಯೇಸುವೇ, ಬನ್ನಿ.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಹಾಗಾಗಿ ಈ ಗ್ರಂಥ The Coming Oneನ ಎರಡನೇ ಬಹಿರಂಗ ಬರೋಣದ ಬಗ್ಗೆ ಮಾತಾಡುತ್ತೆ. Greek grammarನ ಪ್ರಕಾರ ವರ್ತಮಾನ ಕಾಲನ ಮುಂದೆ ನಡೆಯೋ ಘಟನೆಗೂ ಬಳಸ್ತಾರೆ ಅನ್ನೋದನ್ನ ಆಗ್ಲೇ ಹೇಳಿದ್ದೆ. ಹಾಗೆ ಇಲ್ಲಿ ವರ್ತಮಾನ ಕಾಲದ ಪದ ಬಳಸಿ ಅವರು ಇನ್ನು ಬಂದಿಲ್ದೇ ಹೋದ್ರು ಕೂಡ ನಮಗೆ ಅವರು ಆಗ್ಲೇ ಬರ್ತಿದ್ದಾರೇ ಅನ್ನೋ ರೀತಿಲಿ ಹೇಳ್ತಾರೆ. ಅದಕ್ಕೇ ಯೋಹಾನ "ನೋಡಿ, ಆತನು ಬರ್ತಿದ್ದಾನೆ" ಅಂತಾನೆ, ಹಾಗೆ ನಾವು ಕೂಡ ತುಂಬಾ ಆಸಕ್ತಿಯಿಂದ ಅವರ ಪುನರಾಗಮನವನ್ನ ಕಾಯ್ತಾ ಬದುಕ್ಬೇಕು ಅನ್ನೋದು ಕೂಡ ಸತ್ಯ.</p>
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 90</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಕ್ರಿಸ್ತ ಯಾಕೆ ವಾಪಸ್ ಬರ್ಲೇಬೇಕು? (Why Christ must return)</h4>
