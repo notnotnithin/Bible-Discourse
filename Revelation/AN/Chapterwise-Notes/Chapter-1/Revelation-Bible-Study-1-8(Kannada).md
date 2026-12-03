@@ -55,7 +55,7 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎರಡು ವರ್ಷಕ್ಕೊಂದು ಸಾರಿ post ಕೂಡ ಕಳ್ಸ್ತಾರೆ. "Revelation Seminarsಗೆ ಬನ್ನಿ, Apocalypseನ ನಾಲ್ಕು ಕುದುರೆ ಸವಾರರ ಬಗ್ಗೆ ತಿಳ್ಕೊಳ್ಳಿ". "ಏಳು ಮುದ್ರೆಗಳು (seals), ಏಳು ತುತ್ತೂರಿಗಳು (trumpets), ಏಳು ಉಪದ್ರವದ ಪಾತ್ರೆಗಳ (bowls) ಬಗ್ಗೆ ತಿಳ್ಕೊಳ್ಳಿ" ಅಂತ.</p>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅದೆಲ್ಲ ಓದ್ತಾ ಹೋದ್ರೆ ಕೊನೆಯಲ್ಲಿ ಗೊತ್ತಾಗೋದು ಅವರೆಲ್ಲ ನಂಬೋದು Historicist Approachನ ಅಂತ. ಆದ್ರೆ ಅದು ತಪ್ಪು.</p>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅದೆಲ್ಲ ಓದ್ತಾ ಹೋದ್ರೆ ಕೊನೇಲಿ ಗೊತ್ತಾಗೋದು ಅವರೆಲ್ಲ ನಂಬೋದು Historicist Approachನ ಅಂತ. ಆದ್ರೆ ಅದು ತಪ್ಪು.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅದು West Roman Empire ಮೇಲೆ ಆದಂತ Barbarians Invasion ಅಲ್ಲ ಅಥವಾ East Roman Empire ಮೇಲೆ ಆದಂತ Arab Groupsನ ದಾಳಿ ಅಲ್ಲ. Instead ಅದು ಭವಿಷ್ಯದ 7 ವರ್ಷದ ಒಂದು ಅವಧಿಯಲ್ಲಿ ಆಗೋ ವಿಷಯಗಳ ಬಗ್ಗೆ ಹೇಳ್ತಿರೋ ಪ್ರವಾದನೆ.</p>
 
@@ -1081,7 +1081,7 @@
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 106</span></p>
 <h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">ಅವಮಾನದಿಂದ ಮಹಿಮೆಗೆ</h3>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕೊನೆಯಲ್ಲಿ ಒಂದು ವ್ಯತ್ಯಾಸ ನೋಡೋಣ. ಕ್ರಿಸ್ತ ಮೊದಲನೇ ಸಲ ಬಂದಾಗ ತಮ್ಮನ್ನ ತಾವೇ ಬಲಿ ಅರ್ಪಿಸಿಕೊಳ್ಳೋಕೆ ಬಂದ್ರು, ಆದ್ರೆ ಎರಡನೇ ಸಲ ಸಂಹಾರ ಮಾಡೋಕೆ ಬರ್ತಾರೆ. ಮೊದಲ ಸಲ ಸೇವೆ ಮಾಡೋಕೆ ಬಂದ್ರು, ಈ ಸಲ ಸೇವೆ ಮಾಡಿಸ್ಕೊಳ್ಳೋಕೆ ಬರ್ತಾರೆ. ಮೊದಲ ಸಲ ಕೃಪೆ ತಂದ್ರು, ಈ ಸಲ ನ್ಯಾಯ ತರ್ತಾರೆ. ಮೊದಲ ಸಲ ತಪ್ಪಿಹೋದವರನ್ನ ಹುಡುಕಿ ರಕ್ಷಿಸೋಕೆ ಬಂದ್ರು, ಈ ಸಲ ತಮ್ಮ ಶತ್ರುಗಳನ್ನ ಹುಡುಕಿ ನಾಶ ಮಾಡೋಕೆ ಬರ್ತಾರೆ.</p>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕೊನೇಲಿ ಒಂದು ವ್ಯತ್ಯಾಸ ನೋಡೋಣ. ಕ್ರಿಸ್ತ ಮೊದಲನೇ ಸಲ ಬಂದಾಗ ತಮ್ಮನ್ನ ತಾವೇ ಬಲಿ ಅರ್ಪಿಸಿಕೊಳ್ಳೋಕೆ ಬಂದ್ರು, ಆದ್ರೆ ಎರಡನೇ ಸಲ ಸಂಹಾರ ಮಾಡೋಕೆ ಬರ್ತಾರೆ. ಮೊದಲ ಸಲ ಸೇವೆ ಮಾಡೋಕೆ ಬಂದ್ರು, ಈ ಸಲ ಸೇವೆ ಮಾಡಿಸ್ಕೊಳ್ಳೋಕೆ ಬರ್ತಾರೆ. ಮೊದಲ ಸಲ ಕೃಪೆ ತಂದ್ರು, ಈ ಸಲ ನ್ಯಾಯ ತರ್ತಾರೆ. ಮೊದಲ ಸಲ ತಪ್ಪಿಹೋದವರನ್ನ ಹುಡುಕಿ ರಕ್ಷಿಸೋಕೆ ಬಂದ್ರು, ಈ ಸಲ ತಮ್ಮ ಶತ್ರುಗಳನ್ನ ಹುಡುಕಿ ನಾಶ ಮಾಡೋಕೆ ಬರ್ತಾರೆ.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈ ಲೋಕದ ರಾಜ ಸೈತಾನ ಈ ಲೋಕದ ಸಿಂಹಾಸನದ ಮೇಲೆ ಕೂತ್ಕೊಂಡು ರಾಜ್ಯಭಾರ ನಡಿಸ್ತಾ ಇದ್ದಾನೆ, ಆದ್ರೆ ನಿಜವಾದ ರಾಜ ವಾಪಸ್ ಬರ್ತಾರೆ. ಆ ರಾಜ್ಯದಲ್ಲಿ ಪಾಲು ಸಿಗೋದು ಅವರನ್ನ ಪ್ರೀತಿಸೋರಿಗೆ, ಆತನ ಸಾರ್ವಭೌಮತ್ವಕ್ಕೆ (Sovereignty) ತಲೆ ಬಾಗಿದವರಿಗೆ ಮಾತ್ರ.</p>
 
@@ -1097,6 +1097,8 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈ ಗ್ರಂಥದ ಸಾರಾಂಶದಲ್ಲಿ ಅಥವಾ gist ಅಲ್ಲಿ, ಕ್ರಿಸ್ತ ಭೂಮಿಗೆ ವಾಪಸ್ ಬರೋದರ ಬಗ್ಗೆ ಹೇಳೋ ಕೊನೆಯ ವಿಷಯ ಅದರ ಖಚಿತತೆ (certainty). 8ನೇ ವಚನದಲ್ಲಿ, "ಇದ್ದಾತನೂ, ಇರುವಾತನು, ಬರುವಾತನು ಆಗಿರೋ ಕ್ರಿಸ್ತೇಸು ಹೀಗೆ ಹೇಳ್ತಾರೆ: ನಾನೇ ಆಲ್ಫಾ ಮತ್ತೆ ಓಮೆಗಾ" ಅಂತ ಇದೆ.</p>
 
+<hr style="border:0; border-top:2px solid #190be1; margin:28px 0;" />
+
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 108</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಈ ವಚನ ಇಲ್ಲಿ ಯಾಕಿದೆ?</h4>
 
@@ -1109,6 +1111,8 @@
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">13. ನಾನೇ ಆದಿಯೂ ಅಂತವೂ ಮೊದಲನೆಯವನೂ ಕಡೆಯವನೂ ಪ್ರಾರಂಭವೂ ಸಮಾಪ್ತಿಯೂ ಆಗಿದ್ದೇನೆ.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">"ಆಲ್ಫಾ" ಅಂದ್ರೆ ಗ್ರೀಕ್ ವರ್ಣಮಾಲೆಯ ಮೊದಲ ಅಕ್ಷರ, "ಓಮೆಗಾ" ಕೊನೆಯ ಅಕ್ಷರ. ನಮ್ಮ ಕನ್ನಡದಲ್ಲಿ ಹೇಳೋದಾದ್ರೆ "ಅ ದಿಂದ ಳ ವರೆಗೆ" ಅಂತ ಹೇಳಿದ ಹಾಗೆ. ಇದರ ಅರ್ಥ ಆದಿಯೂ ಅಂತ್ಯವೂ, ಎಲ್ಲಾ ಸಂಗತಿಗಳ ಶುರು ಮತ್ತೆ ಮುಕ್ತಾಯ ಆತನ ಕೈಯಲ್ಲೇ ಇದೆ ಅನ್ನೋ ಅರ್ಥ. ಇದನ್ನ ಇನ್ನೂ ಸ್ಪಷ್ಟಪಡಿಸೋಕೆ ಮೂರು ಗುಣಗಳನ್ನ ಒಂದೊಂದಾಗಿ ನೋಡೋಣ.</p>
+
+<hr style="border:0; border-top:2px solid #190be1; margin:28px 0;" />
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 109</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಗುಣ 1: ಸರ್ವಜ್ಞತ್ವ (Omniscience) - "ಆಲ್ಫಾ ಮತ್ತೆ ಓಮೆಗಾ"</h4>
@@ -1133,7 +1137,7 @@
 
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಗುಣ 3: ಸರ್ವಶಕ್ತಿ - "ಸರ್ವಶಕ್ತನು" (The Almighty)</h4>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಮೂರನೇ ಗುಣ ದೇವರ ಶಕ್ತಿ. ವಚನದ ಕೊನೆಯಲ್ಲಿ "ಸರ್ವಶಕ್ತನು" ಅಂತ ಹೇಳುತ್ತೆ. Greekನಲ್ಲಿ ಇದು pantokratōr (παντοκράτωρ), ಅಂದ್ರೆ ಎಲ್ಲದರ ಮೇಲೆ ಅಧಿಕಾರ ಇರೋನು.</p> 
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಮೂರನೇ ಗುಣ ದೇವರ ಶಕ್ತಿ. ವಚನದ ಕೊನೇಲಿ "ಸರ್ವಶಕ್ತನು" ಅಂತ ಹೇಳುತ್ತೆ. Greekನಲ್ಲಿ ಇದು pantokratōr (παντοκράτωρ), ಅಂದ್ರೆ ಎಲ್ಲದರ ಮೇಲೆ ಅಧಿಕಾರ ಇರೋನು.</p> 
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎಲ್ಲಾ ಗೊತ್ತಿದ್ದು, ಎಲ್ಲಾ ಕಡೆ ಇದ್ದೂ, ಶಕ್ತೀನೇ ಇಲ್ಲ ಅಂದ್ರೆ ಏನು ಪ್ರಯೋಜನ? ತನಗೆ ತಿಳಿದಿರೋದ ಮೇಲೆ control ಮಾಡೋ ಶಕ್ತಿ ಇರಬೇಕಲ್ವಾ. ಯಾರಾದ್ರೂ, "ಆತನಿಗಿಂತ ಬಲವಾದವನು ಯಾರಾದ್ರೂ ಬಂದು ಈ ಯೋಜನೆನ ಕೆಡವಬಹುದು" ಅಂತೇನಾದ್ರೂ ಹೇಳಿದ್ರೆ, ಆತನಿಗಿಂತ ಶಕ್ತಿಶಾಲಿ ಯಾರೂ ಇಲ್ಲ ಅಂತ ಹೇಳ್ಬೇಕು.</p>
 
