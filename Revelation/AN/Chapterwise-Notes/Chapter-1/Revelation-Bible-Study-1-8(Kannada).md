@@ -574,9 +574,9 @@
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">"25. ಪುರುಷರೇ, ಕ್ರಿಸ್ತನು ಸಭೆಯನ್ನು ಪ್ರೀತಿಸಿದ ಪ್ರಕಾರವೇ ನಿಮ್ಮ ನಿಮ್ಮ ಹೆಂಡತಿಯರನ್ನು ಪ್ರೀತಿಸಿರಿ. 26. ಆತನು ಅದನ್ನು ಪ್ರತಿಷ್ಠೆಪಡಿಸುವದಕ್ಕಾಗಿ ತನ್ನನ್ನು ಒಪ್ಪಿಸಿಕೊಟ್ಟನು."</blockquote>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲಿ ಕ್ರಿಸ್ತನಿಗೂ ಸಭೆಗೂ ಇರೋ ಸಂಬಂಧ ಹೇಗಿದೆ ಅನ್ನೋದನ್ನ ಹೇಳ್ತಿದೆ. ಈ ವಚನಗಳು ಹಿಂಸೆ ಅನುಭವಿಸ್ತಿರೋ ಸಭೆಗಳಿಗೆ ಧೈರ್ಯ ಕೊಟ್ಟ ಹಾಗಿದೆ. ಕ್ರಿಸ್ತ ತಮ್ಮ ಮದುಮಗಳನ್ನ (ಅಂದ್ರೆ ಸಭೆನ) ಹೇಗೆ ಮರೆತಿಲ್ವೋ, ಹಾಗೇನೇ ಗಂಡ ಹೆಂಡತಿಯರೂ ತಮ್ಮ ತಮ್ಮ ಮನೆಗಳಲ್ಲಿ ಪ್ರೀತಿಯಿಂದ ಇರ್ಬೇಕು ಅಂತ ಹೇಳ್ತಿದ್ದಾರೆ.</p>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲಿ ಕ್ರಿಸ್ತನಿಗೂ ಸಭೆಗೂ ಇರೋ ಸಂಬಂಧ ಹೇಗಿದೆ ಅನ್ನೋದನ್ನ ಹೇಳ್ತಿದೆ. ಈ ವಚನಗಳು ಹಿಂಸೆ ಅನುಭವಿಸ್ತಿರೋ ಸಭೆಗಳಿಗೆ ಧೈರ್ಯ ಕೊಟ್ಟ ಹಾಗಿದೆ. ಕ್ರಿಸ್ತ ತಮ್ಮ ಮದುಮಗಳನ್ನ (ಅಂದ್ರೆ ಸಭೆನ) ಹೇಗೆ ಮರೆತಿಲ್ವೋ, ಹಾಗೇನೇ ಪತಿ ಪತ್ನಿಯರೂ ತಮ್ಮ ತಮ್ಮ ಮನೆಗಳಲ್ಲಿ ಪ್ರೀತಿಯಿಂದ ಇರ್ಬೇಕು ಅಂತ ಹೇಳ್ತಿದ್ದಾರೆ.</p>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕ್ರಿಸ್ತ ತಮ್ಮ ಸಭೆನ ಹೇಗೆ ಪ್ರೀತಿಸಿದ್ರೋ, ಹಾಗೇನೇ ಗಂಡ ಹೆಂಡತಿಯರೂ ಕೂಡ ಪ್ರೀತಿಸ್ಬೇಕು. ಅಷ್ಟು ಅನ್ಯೂನ್ಯತೆ ಇರ್ಬೇಕು ಅಂತ ಹೇಳ್ತಿದ್ದಾರೆ. ಗಂಡ ಅನ್ನಿಸ್ಕೊಂಡೋನು ಮನೇಲಿ ಬರೀ ಅಧಿಕಾರ ಚಲಾಯಿಸೋದಲ್ಲ, instead ಅವನು ಆ relationshipನಲ್ಲಿ serious ಆಗಿ invest ಆಗ್ಬೇಕು. ಹೆಂಡತಿಯ ಒಳಿತನ್ನ ಬಯಸಬೇಕು. ಹಾಗೆ ಬಯಸೋನೇ ಒಳ್ಳೆ ಗಂಡ ಅಂತ ಅನ್ನಿಸ್ಕೊಳ್ಳೋದು. ಈ ವಚನ ಹೇಳ್ತಿರೋದೂ ಅದನ್ನೇ - ಗಂಡ ಆದವನು ತನ್ನ ಹೆಂಡತಿ ಬಗ್ಗೆ ಎಷ್ಟು care ಮಾಡ್ಬೇಕು ಅಂದ್ರೆ, ತನ್ನ ಬದುಕನ್ನೇ ಅವಳಿಗೋಸ್ಕರ ಕೊಡೋಕೆ ತಯಾರಾಗಿರ್ಬೇಕು. ಹಾಗೆ ಕ್ರಿಸ್ತ ಕೂಡ ತನ್ನ ಸಭೆನ ಪ್ರೀತಿಸ್ತಾರೆ ಅನ್ನೋದನ್ನ ಹೇಳೋಕೋಸ್ಕರ ಈ parallellism ಕೊಟ್ಟಿದ್ದಾರೆ.</p>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕ್ರಿಸ್ತ ತಮ್ಮ ಸಭೆನ ಹೇಗೆ ಪ್ರೀತಿಸಿದ್ರೋ, ಹಾಗೇನೇ ಪತಿ ಪತ್ನಿಯರೂ ಕೂಡ ಪ್ರೀತಿಸ್ಬೇಕು. ಅಷ್ಟು ಅನ್ಯೂನ್ಯತೆ ಇರ್ಬೇಕು ಅಂತ ಹೇಳ್ತಿದ್ದಾರೆ. ಪತಿ ಅನ್ನಿಸ್ಕೊಂಡೋನು ಮನೇಲಿ ಬರೀ ಅಧಿಕಾರ ಚಲಾಯಿಸೋದಲ್ಲ, instead ಅವನು ಆ relationshipನಲ್ಲಿ serious ಆಗಿ invest ಆಗ್ಬೇಕು. ಪತ್ನಿಯ ಒಳಿತನ್ನ ಬಯಸಬೇಕು. ಹಾಗೆ ಬಯಸೋನೇ ಒಳ್ಳೆ ಪತಿ ಅಂತ ಅನ್ನಿಸ್ಕೊಳ್ಳೋದು. ಈ ವಚನ ಹೇಳ್ತಿರೋದೂ ಅದನ್ನೇ - ಪತಿ ಆದವನು ತನ್ನ ಪತ್ನಿ ಬಗ್ಗೆ ಎಷ್ಟು care ಮಾಡ್ಬೇಕು ಅಂದ್ರೆ, ತನ್ನ ಬದುಕನ್ನೇ ಅವಳಿಗೋಸ್ಕರ ಕೊಡೋಕೆ ತಯಾರಾಗಿರ್ಬೇಕು. ಹಾಗೆ ಕ್ರಿಸ್ತ ಕೂಡ ತನ್ನ ಸಭೆನ ಪ್ರೀತಿಸ್ತಾರೆ ಅನ್ನೋದನ್ನ ಹೇಳೋಕೋಸ್ಕರ ಈ parallellism ಕೊಟ್ಟಿದ್ದಾರೆ.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದು ಪ್ರಕಟಣೆ 1:5ರ ಜೊತೆ ಹೇಗೆ ಸಂಬಂಧ ಪಟ್ಟಿದೆ ಅನ್ನೋದನ್ನ ನೋಡಣ.</p>
 
@@ -741,40 +741,63 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈಗ ನಾವು ಮೊದಲನೇ ಅಧ್ಯಾಯದ 7 ಮತ್ತೆ 8ನೇ ವಚನಗಳನ್ನ ನೋಡೋಣ. ಈ ಎರಡು ವಚನಗಳಲ್ಲಿ ಹೇಳೋದು ಇಷ್ಟು: "ಇಗೋ, ಆತನು ಮೋಡಗಳೊಂದಿಗೆ ಬರ್ತಿದ್ದಾನೆ. ಪ್ರತಿಯೊಂದು ಕಣ್ಣೂ ಆತನನ್ನ ನೋಡುತ್ತೆ, ಆತನನ್ನ ಇರಿದವರೂ ನೋಡ್ತಾರೆ. ಭೂಮಿಯ ಎಲ್ಲಾ ಕುಲಗಳೂ ಆತನ ನಿಮಿತ್ತ ಎದೆ ಬಡ್ಕೊಂಡು ಗೋಳಾಡ್ತಾರೆ. ಹೌದು, ಆಮೆನ್." ಆಮೇಲೆ 8ನೇ ವಚನದಲ್ಲಿ, "ನಾನೇ ಆಲ್ಫಾ ಮತ್ತೆ ಒಮೇಗ, ಇದ್ದವನು, ಇರುವವನು, ಬರುವಾತನು ಆದ ಸರ್ವಶಕ್ತನಾದ ಕರ್ತನಾದ ದೇವರು" ಅಂತ ಹೇಳ್ತಾರೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 88</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟನೆ 1:7-8</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">7. ಇಗೋ ನೋಡು, ಮೇಘಾರೂಢನಾಗಿ ಬರುತಿಹನು
 ಪ್ರತಿಯೊಂದು ಕಣ್ಣೂ ಕಾಣುವುದು ಆತನನು, ಆತನನ್ನು ಇರಿದವರೂ ವೀಕ್ಷಿಸುವರು, ಗೋಳಾಡುವರಾತನನ್ನು ಕಂಡು ಲೋಕದ ಜನರೆಲ್ಲರು. ಹೌದು, ಅದರಂತೆಯೇ ಆಗುವುದು, ಆಮೆನ್. 8. 'ಅ'ಕಾರವೂ 'ಳ'ಕಾರವೂ ನಾನೇ. ವರ್ತಮಾನಕಾಲದಲ್ಲಿ 'ಇರುವಾತನೂ,' ಭೂತಕಾಲದಲ್ಲಿ 'ಇದ್ದಾತನೂ," ಭವಿಷ್ಯತ್ಕಾಲದಲ್ಲಿ 'ಬರುವಾತನೂ' ಸರ್ವಶಕ್ತನೂ ನಾನೇ" ಅಂತ ಪ್ರಭು ದೇವರು ನುಡಿಯುತ್ತಾರೆ."</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 89</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದೆಲ್ಲ ಮುಂದೆ ಬರೋ ಆ ಒಬ್ಬನ ಬಗ್ಗೆ ಬರ್ದಿರೋದು. The One Who Is To Come. ಈ ಪುಸ್ತಕ ಎರಡನೇ ಬಹಿರಂಗ ಬರೋಣದ (second coming) ಬಗ್ಗೆ ಮಾತಾಡ್ತಿರೋದು. ಈ ಇಡೀ ಪುಸ್ತಕದ central theme ಅಥವಾ heart of the book ಅಂತ ಏನ್ ಹೇಳ್ತಾರೆ ಅದು ಈ 7ನೇ ವಚನದಲ್ಲಿದೆ: <b>ಕ್ರಿಸ್ತ ವಾಪಸ್ಸು ಬರ್ತಾರೆ</b> ಅನ್ನೋ ಒಂದು statement. ಈ ಒಂದೇ statement ಇಡೀ ಪ್ರಕಟಣೆ ಗ್ರಂಥದ complete ಸಾರಾಂಶ ನಮಗೆ ಹೇಳುತ್ತೆ. ಮತ್ತೆ ಇದನ್ನ ಯೋಹಾನ ಕೂಡ ವಿವರಿಸೋಕೆ ಪ್ರಕಟಣೆ 21ನೇ ಅಧ್ಯಾಯನ complete ಆಗಿ ತಗೊಳ್ತಾನೆ, ಮತ್ತೆ 22ನೇ ಅಧ್ಯಾಯದಲ್ಲಿ ನಮ್ಮನ್ನ ಕ್ರಿಸ್ತ ಹೇಗೆ ದೇವರ ಮಹಿಮೆಯೊಳಗೆ ಸೇರಿಸ್ತಾರೆ ಅನ್ನೋದನ್ನ ಹೇಳ್ತಾನೆ.</p>
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 88</span></p>
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 90</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">"ಇಗೋ ನೋಡು, ಮೇಘಾರೂಢನಾಗಿ ಬರುತಿಹನು" (Behold, he is coming with the clouds)</h4>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">7ನೇ ವಚನ ಈ ಪುಸ್ತಕದ ಮೊದಲನೇ prophetic oracle (ಪ್ರವಾದನೆ). ಆರಂಭದ ವಂದನೆ (customary greetings) ಆದ್ಮೇಲೆ ಬರೋ ಮೊದಲ ಪ್ರವಾದನೆ ಇದು. ಅದು ಏನಂದ್ರೆ "ಇಗೋ, ಮೇಘಾರೂಢನಾಗಿ ಬರುತಿಹನು". ಅಂದ್ರೆ ಯೋಹಾನ ಇದೇ ಮೊದಲ ಸಾರಿ "ನೋಡಿ, ಗಮನ ಕೊಡಿ" ಅಂತ ಹೇಳ್ತಿದ್ದಾನೆ. ಯಾಕಂದ್ರೆ "ಆತನು ಬರ್ತಿದ್ದಾನೆ" ಅಂತ. ಈ "Behold" ಅಂದ್ರೆ ಕನ್ನಡದಲ್ಲಿ "ಇಗೋ", "ಗಮನಿಸಿ", "ನಿರೀಕ್ಷಿಸು" ಅನ್ನೋ ಅರ್ಥ ಬರುತ್ತೆ.</p>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲಿ ಒಂದು ವಿಷಯ ನಾವು ಗಮನಿಸಿದರೆ, "ಬರುತಿಹನು" ಅನ್ನೋದು ವರ್ತಮಾನ ಕಾಲ (present tense) ದಲ್ಲಿದೆ. "ಆತನು ಬರ್ತಾನೆ" ಅಂತಾನೂ ಹೇಳ್ಲಿಲ್ಲ, "ಆತನು ಮುಂದೆ ಬರ್ತಾನೆ" ಅಂತಾನೂ ಹೇಳ್ಲಿಲ್ಲ. "ಆತನು ಮೇಘಾರೂಢನಾಗಿ ಬರುತಿಹನು" ಅಂತ ಹೇಳ್ತಾನೆ. Greek grammarನ ಪ್ರಕಾರ Present Tense ಅನ್ನ ಮುಂದೆ ನಡೆಯೋ ಘಟನೆಗೂ ಬಳಸ್ತಾರೆ. ಅಂದ್ರೆ Greek Grammarನ ಪ್ರಕಾರ ಇದನ್ನ "Futuristic Present" ಅಂತ ಕರೀತಾರೆ. ಈ ಘಟನೆ ಮುಂದೊಂದಿನ ನಡಿಯೋದು ಅಂತ ಗೊತ್ತು ಆದ್ರೂ ಕೂಡ ಅದು ಆಗಲೇ ಶುರು ಆಗೋಗಿದೆ ಅನ್ನೋ ರೀತಿಲಿ ಅದನ್ನ Greek ಭಾಷೆನಲ್ಲಿ ಬರೀತಾರೆ. ಅಂದ್ರೆ ಆತ ಆಗ್ಲೇ ದಾರೀಲಿ ಬರ್ತಿದ್ದಾನೆ, ಆತನ ಬರೋಣದ ಪ್ರಕ್ರಿಯೆ ಆಗ್ಲೇ ಶುರು ಆಗೋಗಿದೆ ಅನ್ನೋ ರೀತಿಲಿ ಬರೀತಾರೆ. ಅದು Futuristic Present ಅಲ್ಲಿದೆ, ಅದು ಇನ್ನು ನಡೆದಿಲ್ಲ, but ಅದನ್ನ ಆಗ್ಲೇ ನಡೀತಿದೆ ಅನ್ನೋ ರೀತಿಲಿ Greek ಭಾಷೆನಲ್ಲಿ ಬರೀತಾರೆ.</p>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕನ್ನಡ Bible ನಲ್ಲಿ ಬರುವನು ಅಂತ ಹೇಳಿದ್ದಾರೆ ಆದ್ರೆ ಮೂಲ Bible Greekನಲ್ಲಿ ಬರುತಿಹನು ಅಂತ ಇದೆ. ಮತ್ತೆ ಇಲ್ಲಿ ಒಂದು ವಿಷಯ ನಾವು ಗಮನಿಸಿದರೆ, "ಬರುತಿಹನು" ಅನ್ನೋದು ವರ್ತಮಾನ ಕಾಲ (present tense) ದಲ್ಲಿದೆ. "ಆತನು ಬರ್ತಾನೆ" ಅಂತಾನೂ ಹೇಳ್ಲಿಲ್ಲ, "ಆತನು ಮುಂದೆ ಬರ್ತಾನೆ" ಅಂತಾನೂ ಹೇಳ್ಲಿಲ್ಲ. "ಆತನು ಮೇಘಾರೂಢನಾಗಿ ಬರುತಿಹನು" ಅಂತ ಹೇಳ್ತಾನೆ. Greek grammarನ ಪ್ರಕಾರ Present Tense ಅನ್ನ ಮುಂದೆ ನಡೆಯೋ ಘಟನೆಗೂ ಬಳಸ್ತಾರೆ. ಅಂದ್ರೆ Greek Grammarನ ಪ್ರಕಾರ ಇದನ್ನ "Futuristic Present" ಅಂತ ಕರೀತಾರೆ. ಈ ಘಟನೆ ಮುಂದೊಂದಿನ ನಡಿಯೋದು ಅಂತ ಗೊತ್ತು ಆದ್ರೂ ಕೂಡ ಅದು ಆಗಲೇ ಶುರು ಆಗೋಗಿದೆ ಅನ್ನೋ ರೀತಿಲಿ ಅದನ್ನ Greek ಭಾಷೆನಲ್ಲಿ ಬರೀತಾರೆ. ಅಂದ್ರೆ ಆತ ಆಗ್ಲೇ ದಾರೀಲಿ ಬರ್ತಿದ್ದಾನೆ, ಆತನ ಬರೋಣದ ಪ್ರಕ್ರಿಯೆ ಆಗ್ಲೇ ಶುರು ಆಗೋಗಿದೆ ಅನ್ನೋ ರೀತಿಲಿ ಬರೀತಾರೆ. ಅದು Futuristic Present ಅಲ್ಲಿದೆ, ಅದು ಇನ್ನು ನಡೆದಿಲ್ಲ, but ಅದನ್ನ ಆಗ್ಲೇ ನಡೀತಿದೆ ಅನ್ನೋ ರೀತಿಲಿ Greek ಭಾಷೆನಲ್ಲಿ ಬರೀತಾರೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 91</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈ "ಆತನು ಬರುತಿಹನು" ಅನ್ನೋ ಮಾತನ್ನ ದಾನಿಯೇಲ 7:13ರಿಂದ ತಗೊಂಡಿದ್ದಾರೆ. ಅಲ್ಲಿ ದಾನಿಯೇಲ, "ನಾನು ರಾತ್ರಿ ದರ್ಶನಗಳಲ್ಲಿ ನೋಡ್ತಾ ಇದ್ದೆ, ಆಕಾಶದ ಮೋಡಗಳೊಂದಿಗೆ ಮನುಷ್ಯಕುಮಾರನ ಹಾಗಿದ್ದವನು ಬರ್ತಾ ಇದ್ದ" ಅಂತ ಹೇಳ್ತಾರೇ. ಮತ್ತೆ 7:14ರಲ್ಲಿ "ಆತನಿಗೆ ಆಧಿಪತ್ಯ ಕೊಡಲ್ಪಟ್ಟಿತು" ಅಂತ ಹೇಳ್ತಾರೇ. ಹಾಗಾಗಿ ಯೋಹಾನನಿಗೆ ಇಲ್ಲಿ ಸಿಗ್ತಿರೋ ಪ್ರವಾದನೆ, ದಾನಿಯೇಲ 7:13ರ ಆ ವಾಗ್ದಾನದ repetition ಅನ್ನಬಹುದು.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ದಾನಿಯೇಲ 7:13-14</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">13. ನಾನು ಕಂಡ ರಾತ್ರಿಯ ಕನಸಿನಲ್ಲಿ ಇಗೋ, ಮನುಷ್ಯಕುಮಾರನಂತಿರುವವನು ಆಕಾಶದ ಮೇಘಗಳೊಂದಿಗೆ ಬಂದು ಆ ಮಹಾವೃದ್ಧನನ್ನು ಸಮೀಪಿಸಿದನು, ಅವನನ್ನು ಆತನ ಸನ್ನಿಧಿಗೆ ತಂದರು. 14. ಸಕಲಜನಾಂಗ ಕುಲಭಾಷೆಗಳವರು ಅವನನ್ನು ಸೇವಿಸಲೆಂದು ಅವನಿಗೆ ದೊರೆತನವೂ ಘನತೆಯೂ ರಾಜ್ಯವೂ ಕೊಡೋಣವಾದವು; ಅವನ ಆಳಿಕೆಯು ಅಂತ್ಯವಿಲ್ಲದ್ದು, ಶಾಶ್ವತವಾದದ್ದು; ಅವನ ರಾಜ್ಯವು ಎಂದಿಗೂ ಅಳಿಯದು.</blockquote>
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 89</span></p>
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 92</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">"ಬರ್ತಿರೋ ಆತನು" (The Coming One) ಅನ್ನೋದು ಮೆಶ್ಶಾಯನಿಗೆ ಇದ್ದ ಒಂದು title, ಒಂದು ವಿಶೇಷ ಹೆಸರು. ಮತ್ತಾಯದಲ್ಲಿ ಇದರ ಬಗ್ಗೆ ಒಂದು interesting reference ಇದೆ. ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಸೆರೆಮನೇಲಿ ಇದ್ದಾಗ ತನ್ನ ಶಿಷ್ಯರ ಮೂಲಕ ಯೇಸುಗೆ ಸುದ್ದಿ ಕಳಿಸ್ತಾನೆ: "ನೀನೇ ಬರಬೇಕಾದವನಾ (Are You the Coming One)?" ಅಂತ ಕೇಳ್ತಾನೆ. ಯಹೂದ್ಯರಿಗೆಲ್ಲ ಆ "Coming One" ಅಂದ್ರೆ ಮೆಶ್ಶಾಯನ title ಅಂತ ಗೊತ್ತಿತ್ತು. ಕ್ರಿಸ್ತಾನೆ ಬರಬೇಕಾಗಿರೋನು. The Coming One.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಮತ್ತಾಯ 11:2-3</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">2. ಯೋಹಾನನು ಕ್ರಿಸ್ತನ ಕಾರ್ಯಗಳ ಸುದ್ದಿಯನ್ನು ಸೆರೆಮನೆಯಲ್ಲಿ ಕೇಳಿ ಆತನ ಬಳಿಗೆ ಶಿಷ್ಯರನ್ನು ಕಳುಹಿಸಿ - 3. ಬರಬೇಕಾದವನು ನೀನೋ, ನಾವು ಬೇರೊಬ್ಬನ ದಾರಿಯನ್ನು ನೋಡಬೇಕೋ ಎಂದು ಕೇಳಿಸಿದನು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 93</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದು ಯಾವ ಸಂದರ್ಭದಲ್ಲಿ ಹೇಳ್ತಿರೋದು ಅಂದ್ರೆ ಹೆರೋದ ಯೋಹಾನನ್ನ ಸೆರೆಮನೆಗೆ ಹಾಕ್ಸಿರ್ತಾನೆ. ಅಲ್ಲಿ ಕೂತು ಕ್ರಿಸ್ತನ ಕಾರ್ಯಗಳ ಬಗ್ಗೆ ಕೇಳಿ, ಅವನ ಶಿಷ್ಯರ ಕೈಯಲ್ಲಿ, "ಬರಬೇಕಾದವನು (the Coming One) ನೀನೇನಾ, ಇಲ್ಲಾ ನಾವು ಇನ್ನೊಬ್ಬನಿಗಾಗಿ ಕಾಯ್ಬೇಕಾ?" ಅಂತ ಕೇಳೋಕೆ ಕಳಿಸಿದ. ಈ "ಬರಬೇಕಾದವನು" ಅನ್ನೋದು ಮೆಶ್ಶಾಯನಿಗೆ ಇದ್ದ title ಅಥವಾ ಬಿರುದು ಅನ್ನೋದು ನಮ್ಮ ಪಾಠದಲ್ಲೇ ನೋಡಿದ್ವಿ. ಆದ್ರೆ ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಈ ರೀತಿ ಮಾತಾಡಿದ್ದು ಯಾಕೆ ಅಂದ್ರೆ</p>
 
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಕಾರಣ 1: ನಿರೀಕ್ಷೆ (expectation) ಮತ್ತೆ ವಾಸ್ತವದ (reality) ನಡುವೆ ಇದ್ದ ಗೊಂದಲ (confusion)</h4>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೋಹಾನ ಮೊದಲು ಮೆಶ್ಶಾಯನ ಬಗ್ಗೆ ಹೇಳಿದ್ದೇ ಬೇರೆ. "ಕೊಡಲಿ ಮರದ ಬುಡದಲ್ಲಿ ಇಟ್ಟಿದೆ, ಆತನು ಕಣದ ಧಾನ್ಯ ತೂರಿ, ಹೊಟ್ಟನ್ನ ಆರದ ಬೆಂಕಿಯಲ್ಲಿ ಸುಡ್ತಾನೆ" ಅಂತ ತೀರ್ಪಿನ ಮೆಶ್ಶಾಯನ (The Messiah Of Judgement) ಚಿತ್ರ ಕೊಟ್ಟಿರ್ತಾನೆ. ಆದ್ರೆ ಈಗ ಅವನು ಸೆರೆಮನೆಲಿ ಕೂತಿರ್ತಾನೆ ಯಾಕಂದ್ರೆ ಇದಕ್ಕೂ ಮುಂಚೆ ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಹೆರೋದ ಅಂತಿಪನ (Herod Antipas) ಅನೈತಿಕ ಮದುವೆನ ಖಂಡಿಸಿರ್ತಾನೆ ಅಂತ ಅವನನ್ನ ಸೆರೆಮನೆಗೆ ಹೆರೋದ ಹಾಕ್ತಾನೆ. ಸೆರೆಮನೆಲಿ ಇದ್ದಾಗ ಕ್ರಿಸ್ತ ಜನರನ್ನ ವಾಸಿ ಮಾಡ್ತಿದ್ದಾರೆ, ಸುವಾರ್ತೆ ಸಾರ್ತಿದ್ದಾರೆ, ಆದ್ರೆ ದುಷ್ಟರಿಗೆ ತೀರ್ಪು ಕೊಡ್ತಿಲ್ಲ, ದೇವರ ರಾಜ್ಯನ ಸ್ಥಾಪಿಸ್ತಿಲ್ಲ, ಹೆರೋದ ಇನ್ನೂ ಆಳ್ತಿದ್ದಾನೆ ಅನ್ನೋದನ್ನ ಕೆಲಬಿಟ್ಟು ಯೋಹಾನನ ಮನಸ್ಸಲ್ಲಿ, "ನಾನು ನಿರೀಕ್ಷಿಸಿದ ಹಾಗೇ ಇದು ನಡೀತಿಲ್ಲವಲ್ಲ, ಇವರೇ ಆ ಮೆಶ್ಶಾಯನಾ?" ಅನ್ನೋ ಗೊಂದಲ ಬಂದಿರಬಹುದು. ಇದು ಅಪನಂಬಿಕೆ ಅಂತ ಹೇಳೋಕಾಗಲ್ಲ, ಇದನ್ನ ನಾವು ಕಷ್ಟದಲ್ಲಿರೋ ನಂಬಿಕೆಯ ಪ್ರಶ್ನೆ ಅಂತ ಹೇಳ್ಬೇಕು. ಇದು ಒಂದು ಕಾರಣ.</p>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಮೊದಲು ಮೆಶ್ಶಾಯನ ಬಗ್ಗೆ ಹೇಳಿದ್ದೇ ಬೇರೆ. "ಕೊಡಲಿ ಮರದ ಬುಡದಲ್ಲಿ ಇಟ್ಟಿದೆ, ಆತನು ಕಣದ ಧಾನ್ಯ ತೂರಿ, ಹೊಟ್ಟನ್ನ ಆರದ ಬೆಂಕಿಯಲ್ಲಿ ಸುಡ್ತಾನೆ" ಅಂತ ತೀರ್ಪಿನ ಮೆಶ್ಶಾಯನ (The Messiah Of Judgement) ಚಿತ್ರಣ ಕೊಟ್ಟಿರ್ತಾನೆ. ಏನು ಹೀಗಂದ್ರೆ?</p>
 
-<h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಕಾರಣ 2: ಸ್ನಾನಿಕನಾದ ಯೋಹಾನನ ಶಿಷ್ಯರಿಗೋಸ್ಕರ</h4>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಇದನ್ನ ಯಾರಿಗೆ ಹೇಳ್ತಿದ್ದಾನೆ?
+ಮತ್ತಾಯ 3:7ರ ಪ್ರಕಾರ, ದೀಕ್ಷಾಸ್ನಾನ ತಗೊಳ್ಳೋಕೆ ಫರಿಸಾಯರು ಮತ್ತೆ ಸದ್ದುಕಾಯರು ಬರ್ತಾರಲ್ಲ ಅವರಿಗೆ ಹೇಳ್ತಿರೋದು. ಅವರೆಲ್ಲ ಆಗಿನ ಕಾಲದ ಧಾರ್ಮಿಕ ನಾಯಕರು ಆಗಿರ್ತಾರೆ. ಅವರ ಮನಸ್ಸಲ್ಲಿ ಇದ್ದಿದ್ದು ಏನಂದ್ರೆ, "ನಾವು Abrahamನ ಮಕ್ಕಳು, ದೇವರು ಆಯ್ಕೆ ಮಾಡಿರೋ ಜನ, ನಮಗೆ ತೀರ್ಪು ಬರಲ್ಲ" ಅಂತ.</p>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅದಿಕ್ಕೆ ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಅವರನ್ನ "ಹಾವಿನ ಮರಿಗಳೇ" ಅಂತ ಕರೆದು ಎರಡು ವಿಷಯ ಹೇಳ್ತಾನೆ:</p>
+<br/>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪಶ್ಚಾತ್ತಾಪಕ್ಕೆ ತಕ್ಕ ಫಲ ಕೊಡಿ - ಅಂದ್ರೆ ನಿಮ್ಮ ಬದುಕಲ್ಲಿ ನಿಜವಾದ ಬದಲಾವಣೆನ ಒಳ್ಳೆ ಬದುಕು ಬದುಕೋದರ ಮೂಲಕ ತೋರಿಸಿ ಅಂತ ಹೇಳಿ. "Abraham ನಮ್ಮ ತಂದೆ" ಅಂತ ಹೇಳ್ಕೊಂಡು ಸುಮ್ಮನಾಗಬೇಡಿ. ದೇವರು Abrahamನಿಗೆ ಕಲ್ಲುಗಳಿಂದಾನೂ ಕೂಡ ಮಕ್ಕಳನ್ನ ಹುಟ್ಟಿಸಬಲ್ಲ ಅಂತ ಹೇಳ್ತಿರೋದು.</p>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅಂದ್ರೆ ವಂಶದ ಹೆಸರಿಂದ ಯಾರಿಗೂ ರಕ್ಷಣೆ ಸಿಗಲ್ಲ, ನಿಮ್ಮ ಹೃದಯದಲ್ಲಿ ಪಶ್ಚಾತ್ತಾಪ ಪಡಿ ಮತ್ತೆ ನಂಬಿಕೆ ಇಟ್ಕೊಳ್ಳಿ ಅನ್ನೋದು ಅವನ ಈ ಮಾತಿನ ಅರ್ಥ.</p>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈ ಮಾತು ಹೇಳಿದ್ಮೇಲೆ ಮತ್ತಾಯ 3:10ರಲ್ಲಿ ಇರೋ "ಕೊಡಲಿ ಮರದ ಬುಡದಲ್ಲಿ ಇಟ್ಟಿದೆ" ಅನ್ನೋ ಮಾತು ಬರುತ್ತೆ. ಅಂದ್ರೆ Abrahamನ ವಂಶದ ಮೇಲೆ ಭರವಸೆ ಇಟ್ಟು, ಫಲಾನೇ ಕೊಡದೆ ಇರೋರಿಗೆ ತೀರ್ಪು ಬಹಳ ಹತ್ತಿರದಲ್ಲಿದೆ ಅಂತ ಎಚ್ಚರಿಕೆ ಮಾತು ಹೇಳ್ತಿರೋದು.</p>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎರಡನೇದಾಗಿ "ಕಣದ ಧಾನ್ಯ ತೂರಿ, ಹೊಟ್ಟನ್ನ ಆರದ ಬೆಂಕಿಯಲ್ಲಿ ಸುಡ್ತಾನೆ" - ಅಂದ್ರೆ ರೈತರು ಕಣದಲ್ಲಿ ಧಾನ್ಯ ತೋರ್ತಾರೆ. ಕಾಳು ಮತ್ತೆ ಹೊಟ್ಟು ಎರಡನ್ನೂ ಕೂಡ ಮೊರದಲ್ಲಿ ತಗೊಂಡು ಗಾಳಿಯಲ್ಲಿ ತೂರಿದಾಗ, ಭಾರವಾದ ಕಾಳು ಕೆಳಗೆ ಬೀಳುತ್ತೆ, ಹಗುರವಾಗಿರೋ ಹೊಟ್ಟು ಗಾಳಿಗೆ ಹಾರಿ ಹೋಗುತ್ತೆ. ಆಮೇಲೆ ಕಾಳನ್ನ ಕಣಜದಲ್ಲಿ ತುಂಬ್ತಾರೆ, ಹೊಟ್ಟನ್ನ ಸುಟ್ಟುಹಾಕ್ತಾರೆ ಅಂತ.</p>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">Biblical context ನಲ್ಲಿ ಇದರ ಅರ್ಥ ಏನು ಅಂದ್ರೆ - ಕಾಳು ಅಂದ್ರೆ ಪಶ್ಚಾತ್ತಾಪ ಪಟ್ಟು ದೇವರನ್ನ ನಿಜವಾಗಿ ನಂಬೋರು. ಅವರನ್ನ ಆತನು ತನ್ನ ಬಳಿ ಸುರಕ್ಷಿತವಾಗಿ ಇಟ್ಕೊಳ್ತಾನೆ. ಹೊಟ್ಟು ಅಂದ್ರೆ ನಿಜವಾದ ನಂಬಿಕೆ ಮತ್ತೆ ಪಶ್ಚಾತ್ತಾಪ ಇಲ್ಲದೆ ಇರುವವರು. ಅವರಿಗೆ ತೀರ್ಪು ಬಂದೆ ಬರುತ್ತೆ.</p>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಆರದ ಬೆಂಕಿ ಅಂದ್ರೆ ಮುಗಿಯದ ಅಥವಾ ಆರಿಸೋಕೆ ಆಗದೆ ಇರುವಂತ ತೀರ್ಪು. ಅದು ಮುಗಿದುಹೋಗೋ temporary ಶಿಕ್ಷೆ ಅಲ್ಲ ಅಂತ ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಹೇಳ್ತಿರೋದು.</p>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈಗ ನಮ್ಮ ಪಾಠಕ್ಕೆ ವಾಪಸ್ಸು ಬರೋಣ. ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಸೆರೆಮನೆಲಿ ಕೂತಿರ್ತಾನೆ ಯಾಕಂದ್ರೆ ಇದಕ್ಕೂ ಮುಂಚೆ ಸ್ನಾನಿಕನಾದ ಯೋಹಾನ ಹೆರೋದ ಅಂತಿಪನ (Herod Antipasನ) ಅನೈತಿಕ ಮದುವೆನ ಖಂಡಿಸಿರ್ತಾನೆ ಅಂತ ಅವನನ್ನ ಸೆರೆಮನೆಗೆ ಹೆರೋದ ಹಾಕ್ತಾನೆ. ಹೆರೋದ್ ಅವನ ತಮ್ಮನ ಹೆಂಡತಿಯಾದ ಹೆರೋಡಿಯಳನ್ನು (Herodias) ಕಾನೂನುಬಾಹಿರವಾಗಿ (illegal) ಮಾಡುವೆ ಆಗಿರ್ತಾನೆ. ಅವನು ಸೆರೆಮನೆಲಿ ಇದ್ದಾಗ ಕ್ರಿಸ್ತ ಜನರನ್ನ ವಾಸಿ ಮಾಡ್ತಿದ್ದಾರೆ, ಸುವಾರ್ತೆ ಸಾರ್ತಿದ್ದಾರೆ, ಆದ್ರೆ ದುಷ್ಟರಿಗೆ ಮಾತ್ರ ತೀರ್ಪು ಕೊಡ್ತಿಲ್ಲ, ದೇವರ ರಾಜ್ಯನ ಸ್ಥಾಪಿಸ್ತಿಲ್ಲ, ಹೆರೋದ ಇನ್ನೂ ಆಳ್ತಿದ್ದಾನೆ ಅನ್ನೋದನ್ನ ಕೇಳಿಬಿಟ್ಟು ಯೋಹಾನನ ಮನಸ್ಸಲ್ಲಿ, "ನಾನು ನಿರೀಕ್ಷಿಸಿದ ಹಾಗೇ ಇದು ನಡೀತಿಲ್ಲವಲ್ಲ, ಇವರೇ ಆ ಮೆಶ್ಶಾಯನಾ?" ಅನ್ನೋ ಗೊಂದಲ ಬಂದಿರಬಹುದು. ಇದು ಅಪನಂಬಿಕೆ ಅಂತ ಹೇಳೋಕಾಗಲ್ಲ, ಇದನ್ನ ನಾವು ಕಷ್ಟದಲ್ಲಿರೋ ಸೇವಕನ ನಂಬಿಕೆಯ ಪ್ರಶ್ನೆ ಅಂತ ಹೇಳ್ಬೇಕು. ಇದು ಒಂದು ಕಾರಣ.</p>
+
+<h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಕಾರಣ 2: ಸ್ನಾನಿಕನಾದ ಯೋಹಾನನ ಶಿಷ್ಯರಿಗೋಸ್ಕರ ಈ ರೀತಿ ಮಾಡ್ತಾನೆ</h4>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೋಹಾನನ ಶಿಷ್ಯರಲ್ಲಿ ಕೆಲವರು ಯೇಸು ಮಾಡ್ತಿರೋದನ್ನ ನೋಡಿ ಅವರನ್ನ ನಂಬೋಕೆ ಸಾಧ್ಯವಾಗದೆ ಹಿಂಜರೀತಿದ್ರು. ಅವರು ಸ್ವತಃ ಕ್ರಿಸ್ತನ ಹತ್ತಿರ ಹೋಗಿ ಉತ್ತರ ಕೆಲಬಿಟ್ಟು ನಂಬಲಿ ಅಂತ ಯೋಹಾನ ಅವರನ್ನ ಕಳಿಸಿರಬಹುದು. ಈ ರೀತಿ ಒಂದು ಅಭಿಪ್ರಾಯ ಕೂಡ ಇದೆ.</p>
 
@@ -782,6 +805,7 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ತಾನು ಕ್ರಿಸ್ತನ ಬಗ್ಗೆ ಹೇಳಿದ್ದು ಸರಿ ಅಂತ ಸ್ವತಃ ಕ್ರಿಸ್ತನ ಬಾಯಿಂದಲೇ ಕೇಳಿ ಧೈರ್ಯ ತಗೊಳ್ಳೋಕೆ ಅವನು ಆ ರೀತಿ ಕೇಳಿರಬಹುದು.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 94</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಇದಕ್ಕೆ ಕ್ರಿಸ್ತ ಏನಂತ ಉತ್ತರ ಕೊಟ್ಟ್ರು?</h4>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕ್ರಿಸ್ತ "ಹೌದು" ಅಂತ ನೇರವಾಗಿ ಹೇಳೋದಿಲ್ಲ. ಯೋಹಾನನ ಶಿಷ್ಯರಿಗೆ, "ನೀವು ಕೇಳ್ತಿರೋದು, ನೋಡ್ತಿರೋದು ಹೋಗಿ ಯೋಹಾನನಿಗೆ ಹೇಳಿ" ಅಂದ್ರು. ಕುರುಡರಿಗೆ ದೃಷ್ಟಿ ಬರ್ತಿದೆ, ಕುಂಟರು ನಡೀತಿದ್ದಾರೆ, ಕುಷ್ಠರೋಗಿಗಳು ಶುದ್ಧರಾಗ್ತಿದ್ದಾರೆ, ಕಿವುಡರಿಗೆ ಕೇಳ್ತಿದೆ, ಸತ್ತವರು ಎದ್ದೇಳ್ತಿದ್ದಾರೆ, ಬಡವರಿಗೆ ಸುವಾರ್ತೆ ಸಾರಲ್ಪಡ್ತಿದೆ. ಇವೆಲ್ಲ ಯೆಶಾಯ 35:4-8 ಮತ್ತೆ 61ರಲ್ಲಿ ಮೆಶ್ಶಾಯನ ಬಗ್ಗೆ ಹೇಳಿರೋ ಗುರುತುಗಳು. ಆಮೇಲೆ ಕ್ರಿಸ್ತ, "ನನ್ನ ವಿಷಯದಲ್ಲಿ ಎಡವದೇ ಇರೋನು ಧನ್ಯ" ಅಂತ ಹೇಳ್ತಾರೆ.
@@ -792,8 +816,10 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅಂದ್ರೆ, ನಿಮ್ಮ ನಿರೀಕ್ಷೆಗಳಿಗೆ ತಕ್ಕಂಗೆ ನಾನು ಬಂದಿಲ್ಲ ಅನ್ನೋ ಕಾರಣಕ್ಕೆ ನನ್ನನ್ನ ತಿರಸ್ಕರಿಸಬೇಡಿ ಅನ್ನೋದು ಕ್ರಿಸ್ತನ ಎಚ್ಚರಿಕೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 95</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈಗ "ಬರೋದು" ಅಥವಾ "ಬರ್ತಿದ್ದಾನೆ" ಅನ್ನೋ ಪದ Greekನ ಕ್ರಿಯಾಪದ erchomai (ἔρχομαι) ಪದದಿಂದ translate ಆಗಿದೆ. ಇದು ಪ್ರಕಟಣೆ ಗ್ರಂಥದಲ್ಲಿ ಕ್ರಿಸ್ತನ ಬಗ್ಗೆ ನೇರವಾಗಿ ಅಥವಾ ಪರೋಕ್ಷವಾಗಿ ಒಂಬತ್ತು ಸಲ ಬಂದಿದೆ. ಆ ಒಂಬತ್ತರಲ್ಲಿ ಏಳು ಸಲ ಕ್ರಿಸ್ತ ತಾನೇ ಏಳು ಬಾರಿ "ನಾನು ಬರುತ್ತಿದ್ದೇನೆ" ಅಂತ ಹೇಳ್ತಾರೆ. ಎಲ್ಲಿ ಅನ್ನೋದನ್ನ ನೋಡಣ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 96</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟಣೆ 2:5</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">5. ಆದುದರಿಂದ ನೀನು ಹೇಗೆ ಪತನಹೊಂದಿದೆ ಎಂಬುದನ್ನು ಜ್ಞಾಪಿಸಿಕೋ. ಪಶ್ಚಾತ್ತಾಪಪಟ್ಟು ಪಾಪಕ್ಕೆ ವಿಮುಖನಾಗು. ನೀನು ಮೊದಲು ಮಾಡಿದ ಸುಕೃತ್ಯಗಳನ್ನು ಸಾಧಿಸು. ನೀನು ಪಾಪಕ್ಕೆ ವಿಮುಖನಾಗದೆಹೋದರೆ, ನಾನು ನಿನ್ನ ಬಳಿಗೆ ಬಂದು ನಿನ್ನ ದೀಪಸ್ತಂಭವನ್ನು ಅದರ ಸ್ಥಳದಿಂದ ತೆಗೆದುಹಾಕುತ್ತೇನೆ.</blockquote>
@@ -802,6 +828,7 @@
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">16. ಆದುದರಿಂದ ಪಶ್ಚಾತ್ತಾಪಪಟ್ಟು ಪಾಪಕ್ಕೆ ವಿಮುಖನಾಗು. ಇಲ್ಲದಿದ್ದರೆ, ಬೇಗನೆ ನಿನ್ನ ಬಳಿಗೆ ಬರುತ್ತೇನೆ. ಬಂದು ನನ್ನ ಬಾಯಲ್ಲಿರುವ ಖಡ್ಗದಿಂದ ಅವರೊಡನೆ ಕಾದಾಡುತ್ತೇನೆ.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 97</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟಣೆ 3:11</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">11. ನಾನು ಬೇಗನೆ ಬರುತ್ತೇನೆ. ನಿನ್ನ ಜಯಮಾಲೆಯನ್ನು ಯಾರೂ ಕಸಿದುಕೊಳ್ಳದಂತೆ ನೀನು ಅವಲಂಬಿಸಿರುವುದನ್ನೇ ಆಶ್ರಯಿಸಿಕೊಂಡಿರು.</blockquote>
@@ -810,6 +837,7 @@
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">15. "ಇಗೋ, ಕಳ್ಳನು ಬರುವಂತೆ ನಾನು ಬರುತ್ತೇನೆ. ಬೆತ್ತಲೆಯಾಗಿ ಎಲ್ಲರ ಮುಂದೆ ಕಾಣಿಸಿಕೊಂಡು ನಾಚಿಕೆಗೀಡಾಗದಂತೆ ಎಚ್ಚರವಾಗಿದ್ದು ತನ್ನ ವಸ್ತ್ರಗಳನ್ನು ಧರಿಸಿಕೊಂಡಿರುವವನು ಭಾಗ್ಯವಂತನು!"</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 98</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟಣೆ 22:7</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">6. ನನ್ನ ವಿಷಯದಲ್ಲಿ ಸಂಶಯಪಡದವನೇ ಧನ್ಯನು ಎಂದು ಹೇಳಿದನು.</blockquote>
@@ -818,23 +846,27 @@
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">12. "ಯೇಸುಸ್ವಾಮಿ ನುಡಿಯುವುದನ್ನು ಕೇಳು: 'ಇಗೋ, ನಾನು ಬೇಗನೆ ಬರುತ್ತೇನೆ. ಪ್ರತಿಯೊಬ್ಬನಿಗೂ ಅವನವನ ಕೃತ್ಯಗಳಿಗೆ ತಕ್ಕಂತೆ ಕೊಡಲಾಗುವ ಪ್ರತಿಫಲವು ನನ್ನ ಕೈಯಲ್ಲೇ ಇದೆ.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 99</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟಣೆ 22:20</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">20. ಇದಕ್ಕೆಲ್ಲಾ ಸಾಕ್ಷಿಯಾಗಿರುವಾತನು, "ಹೌದು, ನಾನು ಬೇಗನೆ ಬರುತ್ತೇನೆ," ಎಂದು ಹೇಳುತ್ತಾನೆ. ಆಮೆನ್, ಪ್ರಭು ಯೇಸುವೇ, ಬನ್ನಿ.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 100</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಹಾಗಾಗಿ ಈ ಗ್ರಂಥ The Coming Oneನ ಎರಡನೇ ಬಹಿರಂಗ ಬರೋಣದ ಬಗ್ಗೆ ಮಾತಾಡುತ್ತೆ ಅನ್ನೋದನ್ನ ನಾವು prove ಮಾಡೋದು ಬೇಕಿಲ್ಲ. Greek grammarನ ಪ್ರಕಾರ ವರ್ತಮಾನ ಕಾಲನ ಮುಂದೆ ನಡೆಯೋ ಘಟನೆಗೂ ಬಳಸ್ತಾರೆ ಅನ್ನೋದನ್ನ ನಾನು ಆಗ್ಲೇ ಹೇಳಿದ್ದೆ. ಹಾಗೆ ಇಲ್ಲಿ ವರ್ತಮಾನ ಕಾಲದ ಪದ ಬಳಸಿ ಅವರು ಇನ್ನು ಬಂದಿಲ್ದೇ ಹೋದ್ರು ಕೂಡ ನಮಗೆ ಅವರು ಆಗ್ಲೇ ಬರ್ತಿದ್ದಾರೇ ಅನ್ನೋ ರೀತಿಲಿ ಹೇಳ್ತಾರೆ. ಅದಕ್ಕೇ ಯೋಹಾನ "ನೋಡಿ, ಆತನು ಬರ್ತಿದ್ದಾನೆ" ಅಂತಾನೆ, ಹಾಗೆ ನಾವು ಕೂಡ ತುಂಬಾ ಆಸಕ್ತಿಯಿಂದ ಅವರ ಪುನರಾಗಮನವನ್ನ ಕಾಯ್ತಾ ಬದುಕ್ಬೇಕು ಅನ್ನೋದು ಕೂಡ ಸತ್ಯ.</p>
 
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 90</span></p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 101</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಕ್ರಿಸ್ತ ಯಾಕೆ ವಾಪಸ್ ಬರ್ಲೇಬೇಕು? (Why Christ must return)</h4>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಒಂದು ಘಟನೆ ಎಷ್ಟು ದೊಡ್ಡದು ಅನ್ನೋದನ್ನ ಅರ್ಥ ಮಾಡ್ಕೊಳ್ಳೋಕೆ, Bibleನಲ್ಲಿ ಆ ಒಂದು ವಿಷಯಕ್ಕೆ ಎಷ್ಟು ಜಾಗ ಕೊಟ್ಟಿದ್ದಾರೆ ಅನ್ನೋದು ಆ ವಿಷಯ ದೇವರಿಗೆ ಎಷ್ಟು ಮುಖ್ಯ ಅನ್ನೋದನ್ನ ನಮಗೆ ತೋರ್ಸುತ್ತೆ. ಆದ್ರೆ ಅದಕ್ಕೂ ಮುಂಚೆ clear ಮಾಡ್ಕೋಬೇಕಾಗಿರೋದು "Prophecy" ಅಂದ್ರೆ ದೇವರು ಮುಂದೆ ಏನಾಗುತ್ತೆ ಅಂತ ಮೊದಲೇ ಹೇಳಿರೋ ಮಾತು ಅನ್ನೋದು. ಮೊದಲನೇ ಬರೋಣದಲ್ಲಿ ಕ್ರಿಸ್ತ Bethlehamನಲ್ಲಿ ಹುಟ್ಟಿ, ನಮ್ಮ ಪಾಪಕ್ಕೋಸ್ಕರ ಶಿಲುಬೆ ಮೇಲೆ ಸತ್ತು, ಮತ್ತೆ ಎದ್ದರು. ಅದು ಒಂದು ಸಮಯ. ಎರಡನೇದು ಬಹಿರಂಗ ಬರೋಣ, ಅಂದ್ರೆ ಕ್ರಿಸ್ತ ದೇವರ ಮಹಿಮೆಯಿಂದ ಭೂಮಿಗೆ ವಾಪಸ್ ಬರೋ ಇನ್ನೊಂದು ಸಮಯ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 102</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">Prophecy ಅಥವಾ ಭವಿಷ್ಯ ಹೇಳೋ ಭಾಗಗಳನ್ನ ನೋಡಿದ್ರೆ Scriptureನಲ್ಲಿ ಐದರಲ್ಲಿ ಒಂದು ಭಾಗ ಇದ್ಯಂತೆ. ಅಂದ್ರೆ Bible ತೆಗೆದ್ರೆ ಪ್ರತಿ ಐದು ವಚನಗಳಿಗೆ ಒಂದು ವಚನ on an average ಭವಿಷ್ಯದ ಬಗ್ಗೆ ಮಾತಾಡುತ್ತೆ ಅಂತ ಆಯಿತು. ಆ ಭವಿಷ್ಯದ ಭಾಗದಲ್ಲಿ ಮತ್ತೆ ಮೂರರಲ್ಲಿ ಒಂದು ಭಾಗ ಕ್ರಿಸ್ತನ ಎರಡನೇ ಬರೋಣದ ಬಗ್ಗೆ. ಅಂದ್ರೆ ಕ್ರಿಸ್ತನ ಎರಡನೇ ಬರೋಣದ ಬಗ್ಗೆ ಇರೋ ವಚನಗಳು ಒಂದು ದೊಡ್ಡ ಪಾಲು ಇದೆ ಅಂದ ಹಾಗೆ ಆಯಿತು.</p>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕೆಲವರು ಇದನ್ನ ಲೆಕ್ಕ ಹಾಕ್ತಾರೆ. ಲೆಕ್ಕ ಹಾಕ್ದಾಗ ನಮಗೆ ಸಿಗೋದು ಒಟ್ಟು 660ಕ್ಕಿಂತ ಹೆಚ್ಚು common ಪ್ರವಾದನೆಗಳು. ಅದ್ರಲ್ಲಿ 333 ಕ್ರಿಸ್ತನ ಬಗ್ಗೆ ಇರೋದು. ಆ 333ರಲ್ಲಿ 109 ಮೊದಲನೇ ಬರೋಣದಲ್ಲಿ ನೆರವೇರಿದೆ ಅನ್ನೋದು, ಮತ್ತೆ ಉಳಿದಿರೋ 224 ಎರಡನೇ ಬರೋಣದಲ್ಲಿ ನೆರವೇರಬೇಕು ಅನ್ನೋದು. ಅಂದ್ರೆ ಬೈಬಲ್ ಆತನ ಎರಡನೇ ಬರೋಣದ ಬಗ್ಗೆ ತುಂಬಾ ಒಟ್ಟು ಕೊಟ್ಟು ಮಾತಾಡುತ್ತೆ ಅಂತ ಆಯಿತು. ಇದನ್ನ ಹೀಗೆ ಅರ್ಥ ಮಾಡ್ಕೋಬಹುದು: ಕ್ರಿಸ್ತನ ಬಗ್ಗೆ ಇರೋ ಪ್ರತಿ 3 ಪ್ರವಾದನೆಗಳಲ್ಲಿ ಹೆಚ್ಚುಕಮ್ಮಿ 2 ಪ್ರವಾದನೆ ಇನ್ನೂ ನೆರವೇರೋದು ಬಾಕಿ ಇದೆ. ಮೊದಲನೇ ಬರೋಣದಲ್ಲಿ ನೆರವೇರಿದ ಪ್ರವಾದನೆಗಳು ನಿಮಗೆ ಗೊತ್ತಿರೋದೇನೆ: <b>ಕನ್ಯೆಯಿಂದ ಹುಟ್ಟೋದು, ಬೆತ್ಲೆಹೇಮಿನಲ್ಲಿ ಜನಿಸೋದು, ಕತ್ತೆಯ ಮೇಲೆ Jerusalemಗೆ ಬರೋದು, ನಮ್ಮ ಪಾಪಕ್ಕಾಗಿ ಬಳಲಿ ಮರಣ ಹೊಂದೋದು</b>. ಒಟ್ಟು ಈ ರೀತಿ 109 ಪ್ರವಾದನೆಗಳು ಇದೆ. ಇನ್ನು ಉಳಿದಿರೋ 224 ಪ್ರವಾದನೆಗಳಲ್ಲಿ ಅವರು <b>ರಾಜನಾಗಿ ಆಳೋದು, ಜನಾಂಗಗಳಿಗೆ ತೀರ್ಪು ಕೊಡೋದು, Israelನ ಮತ್ತೆ ಎತ್ತೋದು, ಲೋಕದಲ್ಲಿ ಶಾಂತಿ ತರೋದು</b> ಇಂತವಿದೆ. ಇವೆಲ್ಲ ಇನ್ನೂ ಆಗಿಲ್ಲ.</p>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕೆಲವರು ಇದನ್ನ ಲೆಕ್ಕ ಹಾಕ್ತಾರೆ. ಲೆಕ್ಕ ಹಾಕ್ದಾಗ ನಮಗೆ ಸಿಗೋದು ಒಟ್ಟು 660ಕ್ಕಿಂತ ಹೆಚ್ಚು common ಪ್ರವಾದನೆಗಳು. ಅದ್ರಲ್ಲಿ 333 ಕ್ರಿಸ್ತನ ಬಗ್ಗೆ ಇರೋದು. ಆ 333ರಲ್ಲಿ 109 ಮೊದಲನೇ ಬರೋಣದಲ್ಲಿ ನೆರವೇರಿದೆ ಅನ್ನೋದು, ಮತ್ತೆ ಉಳಿದಿರೋ 224 ಎರಡನೇ ಬರೋಣದಲ್ಲಿ ನೆರವೇರಬೇಕು ಅನ್ನೋದು. ಅಂದ್ರೆ ಬೈಬಲ್ ಆತನ ಎರಡನೇ ಬರೋಣದ ಬಗ್ಗೆ ತುಂಬಾ ಒತ್ತು ಕೊಟ್ಟು ಮಾತಾಡುತ್ತೆ ಅಂತ ಆಯಿತು. ಇದನ್ನ ಹೀಗೆ ಅರ್ಥ ಮಾಡ್ಕೋಬಹುದು: ಕ್ರಿಸ್ತನ ಬಗ್ಗೆ ಇರೋ ಪ್ರತಿ 3 ಪ್ರವಾದನೆಗಳಲ್ಲಿ ಹೆಚ್ಚುಕಮ್ಮಿ 2 ಪ್ರವಾದನೆ ಇನ್ನೂ ನೆರವೇರೋದು ಬಾಕಿ ಇದೆ. ಮೊದಲನೇ ಬರೋಣದಲ್ಲಿ ನೆರವೇರಿದ ಪ್ರವಾದನೆಗಳು ನಿಮಗೆ ಗೊತ್ತಿರೋದೇನೆ: <b>ಕನ್ಯೆಯಿಂದ ಹುಟ್ಟೋದು, ಬೆತ್ಲೆಹೇಮಿನಲ್ಲಿ ಜನಿಸೋದು, ಕತ್ತೆಯ ಮೇಲೆ Jerusalemಗೆ ಬರೋದು, ನಮ್ಮ ಪಾಪಕ್ಕಾಗಿ ಬಳಲಿ ಮರಣ ಹೊಂದೋದು</b>. ಒಟ್ಟು ಈ ರೀತಿ 109 ಪ್ರವಾದನೆಗಳು ಇದೆ. ಇನ್ನು ಉಳಿದಿರೋ 224 ಪ್ರವಾದನೆಗಳಲ್ಲಿ ಅವರು <b>ರಾಜನಾಗಿ ಆಳೋದು, ಜನಾಂಗಗಳಿಗೆ ತೀರ್ಪು ಕೊಡೋದು, Israelನ ಮತ್ತೆ ಎತ್ತೋದು, ಲೋಕದಲ್ಲಿ ಶಾಂತಿ ತರೋದು</b> ಇಂತವಿದೆ. ಇವೆಲ್ಲ ಇನ್ನೂ ಆಗಿಲ್ಲ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 103</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೆಶಾಯ 7:14</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">14. ಇದರಿಂದ ಕರ್ತನು ತಾನೇ ನಿಮಗೆ ಒಂದು ಗುರುತನ್ನು ಕೊಡುವನು. ಇಗೋ, ಒಬ್ಬ ಕನ್ನಿಕೆಯು ಗರ್ಭಿಣಿಯಾಗಿ ಮಗನನ್ನು ಹಡೆದು ಅವನಿಗೆ ಇಮ್ಮಾನುವೇಲ್ ಎಂದು ಹೆಸರಿಡುವಳು.</blockquote>
@@ -843,6 +875,7 @@
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">2. ಎಫ್ರಾತದ ಬೇತ್ಲೆಹೇಮೇ, ನೀನು ಯೆಹೂದದ ಗ್ರಾಮಗಳಲ್ಲಿ ಚಿಕ್ಕದ್ದಾಗಿದ್ದರೂ ಇಸ್ರಾಯೇಲನ್ನು ಆಳತಕ್ಕವನು ನಿನ್ನೊಳಗಿಂದ ನನಗಾಗಿ ಹೊರಡುವನು; ಆತನ ಹೊರಡೋಣದ ಮೂಲವು ಪುರಾತನವೂ ಅನಾದಿಯೂ ಆದದ್ದು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 104</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಜೆಕರ್ಯ 9:9</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">9. ಚೀಯೋನ್ ನಗರಿಯೇ, ಬಹು ಸಂತೋಷಪಡು; ಯೆರೂಸಲೇಮ್ ಪುರಿಯೇ, ಹರ್ಷಧ್ವನಿಗೈ! ನೋಡು, ನಿನ್ನ ಅರಸು ನಿನ್ನ ಬಳಿಗೆ ಬರುತ್ತಾನೆ; ಆತನು ನ್ಯಾಯವಂತನು, ಸುರಕ್ಷಿತನು; ಶಾಂತಗುಣವುಳ್ಳವನಾಗಿಯೂ ಕತ್ತೆಯನ್ನು, ಹೌದು, ಪ್ರಾಯದ ಕತ್ತೆಮರಿಯನ್ನು ಹತ್ತಿದವನಾಗಿಯೂ ಬರುತ್ತಾನೆ.</blockquote>
@@ -851,20 +884,25 @@
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">5. ನಮ್ಮ ದ್ರೋಹಗಳ ದೆಸೆಯಿಂದ ಅವನಿಗೆ ಗಾಯವಾಯಿತು, ನಮ್ಮ ಅಪರಾಧಗಳ ನಿವಿುತ್ತ ಅವನು ಜಜ್ಜಲ್ಪಟ್ಟನು; ನಮಗೆ ಸುಕ್ಷೇಮವನ್ನುಂಟುಮಾಡುವ ದಂಡನೆಯನ್ನು ಅವನು ಅನುಭವಿಸಿದನು; ಅವನ ಬಾಸುಂಡೆಗಳಿಂದ ನಮಗೆ ಗುಣವಾಯಿತು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 105</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಜೆಕರ್ಯ 14:4</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">4. ಯೆರೂಸಲೇವಿುಗೆ ಮೂಡಲಲ್ಲಿ ಎದುರಾಗಿರುವ ಎಣ್ಣೆಯ ಮರಗಳ ಗುಡ್ಡದ ಮೇಲೆ ಆತನ ಪಾದಗಳು ನಿಂತಿರಲು ಆ ಗುಡ್ಡವು ಮೂಡಲಿಂದ ಪಡುವಲಿಗೆ ಉದ್ದಕ್ಕೂ ಸೀಳಿಹೋಗಿ ಮಧ್ಯದಲ್ಲಿ ದೊಡ್ಡ ಡೊಂಗರವಾಗುವದು; ಗುಡ್ಡದ ಅರ್ಧಭಾಗವು ಬಡಗಲಿಗೆ, ಅರ್ಧಭಾಗವು ತೆಂಕಲಿಗೆ ಸರಿದುಕೊಳ್ಳುವದು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 106</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೆಶಾಯ 11:4-6</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">4. ಬಡವರಿಗೋಸ್ಕರ ನ್ಯಾಯವಾಗಿ ತೀರ್ಪುಮಾಡುವನು, ಲೋಕದ ದೀನರಿಗೋಸ್ಕರ ಧರ್ಮವಾಗಿ ನಿರ್ಣಯಿಸುವನು; ಲೋಕವನ್ನು ತನ್ನ ಬಾಯ ದಂಡದಿಂದ ದಂಡಿಸುವನು, ದುಷ್ಟರನ್ನು ತನ್ನ ಬಾಯುಸುರಿನಿಂದ ಕೊಲ್ಲುವನು. 5. ಧರ್ಮವೇ ಅವನಿಗೆ ನಡುಕಟ್ಟು, ಪ್ರಾಮಾಣಿಕತೆಯೇ ಸೊಂಟಪಟ್ಟಿ. 6. ತೋಳವು ಕುರಿಯ ಸಂಗಡ ವಾಸಿಸುವದು, ಚಿರತೆಯು ಮೇಕೆಮರಿಯೊಂದಿಗೆ ಮಲಗುವದು; ಕರುವೂ ಪ್ರಾಯದ ಸಿಂಹವೂ ಪುಷ್ಟಪಶುವೂ ಒಟ್ಟಿಗಿರುವವು; ಇವುಗಳನ್ನು ಚಿಕ್ಕ ಮಗುವು ನಡಿಸುವದು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 107</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಹಳೆ ಒಡಂಬಡಿಕೆಲಿ 46 ಪ್ರವಾದಿಗಳಿದ್ರು ಅದ್ರಲ್ಲಿ 10ಕ್ಕಿಂತ ಕಡಿಮೆ ಜನ ಮೊದಲನೇ ಬರೋಣದ ಬಗ್ಗೆ ಮಾತಾಡ್ತಾರೆ, ಹಾಗೆನೇ 36 ಜನ ಎರಡನೇ ಬರೋಣದ ಬಗ್ಗೆ ಮಾತಾಡಿದ್ದಾರೆ. ಅಂದ್ರೆ ಬಹುತೇಕ ಪ್ರವಾದಿಗಳು - ದಾನಿಯೇಲ, ಯೆಶಾಯ, ಯೆರೆಮೀಯ, ಯೆಹೆಜ್ಕೇಲ, ಯೋವೇಲ, ಜೆಕರ್ಯ ಹೀಗೆ ಹೆಚ್ಚಿನವರ ಮಾತಾಡಿದ್ದು ಕ್ರಿಸ್ತ ರಾಜಾಧಿರಾಜನಾಗಿ ಬರೋದರ ಬಗ್ಗೆ. ಹಳೆ ಒಡಂಬಡಿಕೆಲಿ 1500ಕ್ಕಿಂತ ಹೆಚ್ಚು ಭಾಗಗಳು ಒಂದಲ್ಲ ಒಂದು ರೀತಿಲಿ ಎರಡನೇ ಬರೋಣದ ಬಗ್ಗೆ ಉಲ್ಲೇಖ ಆಗಿದೆ. ಅಂದ್ರೆ ಹಳೆ ಒಡಂಬಡಿಕೆನ ಎಲ್ಲಿ ತೆರೆದ್ರೂ ಎರಡನೇ ಬರೋಣದ ವಿಷಯ ಕಾಣಿಸ್ತಾ ಇರುತ್ತೆ. ಹೊಸ ಒಡಂಬಡಿಕೆಲಿ ಪ್ರತಿ 25 ವಚನಗಳಲ್ಲಿ ಒಂದು ವಚನ ನೇರವಾಗಿ ಎರಡನೇ ಬರೋಣದ ಬಗ್ಗೆ ಹೇಳುತ್ತೆ. ಹೊಸ ಒಡಂಬಡಿಕೆಲಿ ಸುಮಾರು 8000 ವಚನಗಳಿದೆ, ಮತ್ತೆ ಸುಮಾರು 300ಕ್ಕೂ ಹೆಚ್ಚು ವಚನಗಳು ಎರಡನೇ ಬಹಿರಂಗ ಬರೋಣದ ವಿಷಯದ ಬಗ್ಗೆ ಮಾತಾಡುತ್ತೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 108</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೂದ 1:14-15</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">14. ಇಂಥವರ ವಿಷಯದಲ್ಲೇ ಆದಾಮನಿಗೆ ಏಳನೆಯ ತಲೆಯವನಾದ ಹನೋಕನು - ಇಗೋ ಕರ್ತನು ಲಕ್ಷಾಂತರ ಪರಿಶುದ್ಧದೂತರನ್ನು ಕೂಡಿಕೊಂಡು 15. ಎಲ್ಲರಿಗೆ ನ್ಯಾಯತೀರಿಸುವದಕ್ಕೂ ಭಕ್ತಿಹೀನರೆಲ್ಲರು ಮಾಡಿದ ಭಕ್ತಿಯಿಲ್ಲದ ಎಲ್ಲಾ ಕೃತ್ಯಗಳ ವಿಷಯವಾಗಿ ಮತ್ತು ಭಕ್ತಿಯಿಲ್ಲದ ಪಾಪಿಷ್ಠರು ತನ್ನ ಮೇಲೆ ಹೇಳಿದ ಎಲ್ಲಾ ಕಠಿನವಾದ ಮಾತುಗಳ ವಿಷಯವಾಗಿ ಅವರನ್ನು ಖಂಡಿಸುವದಕ್ಕೂ ಬಂದನು ಎಂಬದಾಗಿ ಪ್ರವಾದಿಸಿದನು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 109</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ದಾನಿಯೇಲ 7:13-14</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">13. ನಾನು ಕಂಡ ರಾತ್ರಿಯ ಕನಸಿನಲ್ಲಿ ಇಗೋ, ಮನುಷ್ಯಕುಮಾರನಂತಿರುವವನು ಆಕಾಶದ ಮೇಘಗಳೊಂದಿಗೆ ಬಂದು ಆ ಮಹಾವೃದ್ಧನನ್ನು ಸಮೀಪಿಸಿದನು, ಅವನನ್ನು ಆತನ ಸನ್ನಿಧಿಗೆ ತಂದರು. 14. ಸಕಲಜನಾಂಗ ಕುಲಭಾಷೆಗಳವರು ಅವನನ್ನು ಸೇವಿಸಲೆಂದು ಅವನಿಗೆ ದೊರೆತನವೂ ಘನತೆಯೂ ರಾಜ್ಯವೂ ಕೊಡೋಣವಾದವು; ಅವನ ಆಳಿಕೆಯು ಅಂತ್ಯವಿಲ್ಲದ್ದು, ಶಾಶ್ವತವಾದದ್ದು; ಅವನ ರಾಜ್ಯವು ಎಂದಿಗೂ ಅಳಿಯದು.</blockquote>
@@ -875,18 +913,19 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಹಾಗಾಗಿ ಇದು Scriptureನ ಒಂದು ದೊಡ್ಡ theme ಆಗಿದೆ. ಈ ಸಂಖ್ಯೆಗಳನ್ನ ನಾನು ಹೇಳ್ತಿರೋದು ನೀವು ನೆನಪಿಟ್ಕೊಳ್ಳಿ ಅಂತ ಅಲ್ಲ, ಎರಡನೇ ಬರೋಣದ ಬಗ್ಗೆ ಪ್ರವಾದನಾ ವಾಕ್ಯ ಎಷ್ಟು ವಿಶಾಲವಾಗಿದೆ ಅನ್ನೋ feeling ನಿಮಗೆ ಬರ್ಲಿ ಅನ್ನೋದಕ್ಕೆ ಹೇಳ್ದೆ. Bibleನಲ್ಲಿ ಇಷ್ಟೊಂದು ಜಾಗ ತಗೊಂಡಿರೋ ವಿಷಯವನ್ನ ನಾವು ಚಿಕ್ಕ ವಿಷಯ ಅಂತ ಬಿಟ್ಟುಬಿಡೋಕೆ ಆಗಲ್ಲ ಅನ್ನೋ ಕಾರಣಕ್ಕೆ ಇದನ್ನ ಹೇಳ್ದೆ.</p>
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 91</span></p>
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 110</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">Americaನಲ್ಲಿ ಒಂದು Protestant Pastorಗಳ survey ನಡಿಯುತ್ತೆ. ಅವರಿಗೆ ಕೇಳಿದ್ದ ಪ್ರಶ್ನೆ "ಕ್ರಿಸ್ತನ ಎರಡನೇ ಬರೋಣದ ಸಿದ್ದಾಂತದ ಬಗ್ಗೆ ಇರೋ signifance ಏನು?" ಅನ್ನೋದು. ಅದಕ್ಕೆ ಅಲ್ಲಿ ಕೇವಲ 10% ಜನ ಮಾತ್ರ ಎರಡನೇ ಬರೋಣದ ಸಿದ್ಧಾಂತದಲ್ಲಿ significance ಇದೆ ಅಂತ ಹೇಳಿದ್ರಂತೆ, ಇನ್ನ ಮಿಕ್ಕಿರೋ 90% ಜನ "ಇದು ಮುಖ್ಯನೇ ಅಲ್ಲ" ಅಂದಿದ್ದಾರೆ.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಂತ ಅವಿಶ್ವಾಸ, ಅಪನಂಬಿಕೆ ಬರುತ್ತೆ ಅನ್ನೋದನ್ನ ಪೇತ್ರ ನಮಗೆ ಮೊದಲೇ ತಿಳಿಸಿದ್ದ: "ಅವನ ಬರೋಣದ ವಾಗ್ದಾನ ಎಲ್ಲಿ ಹೋಯ್ತು? ಏನಾಯಿತು?" ಅಂತ ಹಾಸ್ಯ ಮಾಡೋರು ಮುಂದೊಂದು ದಿನ ಬರ್ತಾರೆ ಅಂತ. ಹಾಸ್ಯ ಮಾಡೋರು ಯಾವಾಗ್ಲೂ ಎರಡನೇ ಬರೋಣನ ಒಪ್ಪಿಕೊಳ್ಳೋಕೆ ಇಷ್ಟ ಪಡಲ್ಲ. ಯಾಕಂದ್ರೆ ಅದರ ಜೊತೇಲಿ ತೀರ್ಪು ಕೂಡ ಸೇರಿಕೊಂಡಿದೆ ಅಲ್ವ, ಇದರ ಬಗ್ಗೆ ಹಾಸ್ಯ ಮಾಡೋರು ದೇವರ ತೀರ್ಪನ್ನ ಎದುರಿಸೋಕೆ ತಯಾರಿರಲ್ಲ, ಅದಿಕ್ಕೆ ಅವರಿಗೆ ಈ concept ಅಷ್ಟು ಇಷ್ಟ ಆಗಲ್ಲ. ಆದ್ರೆ ಹಾಸ್ಯ ಮಾಡೋರು ಏನೇ ಮಾಡಿದ್ರೂ, ಕ್ರಿಸ್ತ ವಾಪಸ್ ಬರೋದು ಖಂಡಿತ ಅಂತ Bible ಸ್ಪಷ್ಟವಾಗಿ ಹೇಳುತ್ತೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 111</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">2 ಪೇತ್ರನು 3:3-4</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">3. ಕಡೇ ದಿವಸಗಳಲ್ಲಿ ತಮ್ಮ ದುರಾಶೆಗಳ ಪ್ರಕಾರ ನಡೆಯುವ ಕುಚೋದ್ಯಗಾರರು ಬಂದು ಕುಚೋದ್ಯಮಾಡುತ್ತಾ - 4. ಆತನ ಪ್ರತ್ಯಕ್ಷತೆಯ ವಿಷಯವಾದ ವಾಗ್ದಾನವು ಏನಾಯಿತು? ನಮ್ಮ ಪಿತೃಗಳು ನಿದ್ರೆ ಹೊಂದಿದ ದಿನ ಮೊದಲುಗೊಂಡು ಸಮಸ್ತವೂ ಲೋಕಾದಿಯಿಂದಿದ್ದ ಹಾಗೆಯೇ ಇರುತ್ತದಲ್ಲಾ ಎಂದು ಹೇಳುವರೆಂಬದಾಗಿ ನೀವು ಮೊದಲು ತಿಳುಕೊಳ್ಳಬೇಕು.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕ್ರಿಸ್ತ ಬರ್ಲೇಬೇಕು ಅನ್ನೋದರ ಬಗ್ಗೆ ಒತ್ತಾಯ ಮಾಡೋ ವಿಷಯಗಳು ನಮ್ಮ Scriptureನಲ್ಲಿ ತುಂಬಾ ಇದೆ. ನಮಗೆ ಒಂಬತ್ತು ಕಾರಣಗಳು ಸಿಗುತ್ತೆ. ಈಗ ಅದನ್ನ ನೋಡಣ.</p>
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 92</span></p>
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 112</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಕಾರಣ 1: ದೇವರ ವಾಗ್ದಾನ ಅದನ್ನ ಬೇಡ್ತಿದೆ</h4>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಆದಿಕಾಂಡ 49:10</p>
@@ -901,18 +940,21 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕೀರ್ತನೆ 2ರಲ್ಲಿ, ಜನಾಂಗಗಳೆಲ್ಲ ಕ್ರಿಸ್ತನಿಗೆ ಅಡ್ಡಬೀಳ್ತಾವೆ, ಆತನು ಕಬ್ಬಿಣದ ಕೋಲಿನಿಂದ ಅವರನ್ನ ಆಳ್ತಾನೆ ಅಂತ ದೇವರು ವಾಗ್ದಾನ ಮಾಡಿದ್ದಾರೆ. ಅದೂ ಇನ್ನೂ ಆಗಿಲ್ಲ. ಮೊದಲನೇ ಬರೋಣದಲ್ಲಿ ಆಗ್ಲಿಲ್ಲ, ಹಾಗಾಗಿ ಎರಡನೇ ಬರೋಣದಲ್ಲಿ ಆಗುತ್ತೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 113</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೆಶಾಯ 9:6-7</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">6. ಒಂದು ಮಗು ನಮಗಾಗಿ ಹುಟ್ಟಿದೆಯಷ್ಟೆ, ವರದ ಮಗನು ನಮಗೆ ದೊರೆತನು; ಆಡಳಿತವು ಅವನ ಬಾಹುವಿನ ಮೇಲಿರುವದು; ಅದ್ಭುತಸ್ವರೂಪನು, ಆಲೋಚನಾಕರ್ತನು, ಪರಾಕ್ರವಿುಯಾದ ದೇವರು, ನಿತ್ಯನಾದ ತಂದೆ, ಸಮಾಧಾನದ ಪ್ರಭು ಎಂಬವು ಅವನ ಹೆಸರು. 7. ಅವನ ಮುಖಾಂತರ ದಾವೀದನ ಸಿಂಹಾಸನದ ಆಡಳಿತವು ಅಭಿವೃದ್ಧಿಯಾಗುವದು, ದಾವೀದನ ರಾಜ್ಯದಲ್ಲಿ ನಿತ್ಯ ಸಮಾಧಾನವಿರುವದು, ಆ ರಾಜ್ಯವು ಇಂದಿನಿಂದ ಯಾವಾಗಲೂ ನೀತಿನ್ಯಾಯಗಳ ಮೂಲಕ ಸ್ಥಾಪಿತವಾಗಿ ಸ್ಥಿರಗೊಳ್ಳುವದು; ಸೇನಾಧೀಶ್ವರನಾದ ಯೆಹೋವನ ಆಗ್ರಹವು ಇದನ್ನು ನೆರವೇರಿಸುವದು.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೆಶಾಯ, "ಆತನು ಪರಾಕ್ರಮಿಯಾದ ದೇವರು, ನಿತ್ಯನಾದ ತಂದೆ, ಆ ಮಗು ನಮಗೆ ಹುಟ್ಟಿದ್ದಾನೆ, ಆಡಳಿತ ಆತನ ಹೆಗಲ ಮೇಲಿರುತ್ತೆ" ಅಂತ ಹೇಳಿದ್ದಾನೆ. ಮೊದಲನೇ ಸಲ ಬಂದಾಗ ಅದೂ ಆಗ್ಲಿಲ್ಲ. ಅವರು ಸರ್ಕಾರ ಮಾಡ್ಲಿಲ್ಲ, ಆಡಳಿತಗಾರ ಆಗ್ಲಿಲ್ಲ ಹಾಗಾಗಿ ಅದು ಮುಂದೆ ಆಗ್ಲೇಬೇಕು.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 114</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಜೆಕರ್ಯ 14:3-4</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">3. ಆಗ ಯೆಹೋವನು ಹೊರಟು ಯುದ್ಧದಿನದಲ್ಲಿ ಹೇಗೋ ಹಾಗೆಯೇ ಆ ಜನಾಂಗಗಳಿಗೆ ಪ್ರತಿಭಟಿಸುವನು. 4. ಯೆರೂಸಲೇವಿುಗೆ ಮೂಡಲಲ್ಲಿ ಎದುರಾಗಿರುವ ಎಣ್ಣೆಯ ಮರಗಳ ಗುಡ್ಡದ ಮೇಲೆ ಆತನ ಪಾದಗಳು ನಿಂತಿರಲು ಆ ಗುಡ್ಡವು ಮೂಡಲಿಂದ ಪಡುವಲಿಗೆ ಉದ್ದಕ್ಕೂ ಸೀಳಿಹೋಗಿ ಮಧ್ಯದಲ್ಲಿ ದೊಡ್ಡ ಡೊಂಗರವಾಗುವದು; ಗುಡ್ಡದ ಅರ್ಧಭಾಗವು ಬಡಗಲಿಗೆ, ಅರ್ಧಭಾಗವು ತೆಂಕಲಿಗೆ ಸರಿದುಕೊಳ್ಳುವದು.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಜೆಕರ್ಯದಲ್ಲಿ, ಆತನು ಬಂದಾಗ Mount Of Olivesನ್ನ ಅಂದ್ರೆ ಎಣ್ಣೆ ಮರಗಳ ಗುಡ್ಡನ ಸೀಳ್ತಾರೇ, ಜನಾಂಗಗಳನ್ನ ಅಲ್ಲಿ ಕೂರಿಸಿ ತೀರ್ಪು ಕೊಡ್ತಾರೇ ಅಂತ ಬರ್ದಿರೋದು. ಅವರು ಎರಡನೇ ಸಾರಿ ದೇವರ ಮಹಿಮೆಯಲ್ಲಿ ಬಂದಾಗ ದೇವರ ರಾಜ್ಯನ ತರ್ತಾರೇ ಅಂತ ಯೆಶಾಯದಲ್ಲಿ ಓದಬಹುದು. ಇದ್ಯಾವುದೂ ಇನ್ನೂ ಆಗಿಲ್ಲ. ಮೊದಲನೇ ಸಲ ಆಗ್ಲಿಲ್ಲ, ಹಾಗಾದ್ರೆ ಎರಡನೇ ಸಲ ಆಗ್ಲೇಬೇಕು.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 115</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅರಣ್ಯಕಾಂಡ 23:19</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">19. ದೇವರು ಮನುಷ್ಯನಂತೆ ಎರಡು ಮಾತಿನವನಲ್ಲ;
@@ -920,29 +962,35 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲಿ "ದೇವರು ಸುಳ್ಳು ಹೇಳೋಕೆ ಮನುಷ್ಯ ಅಲ್ಲ" ಅಂತ ಹೇಳಿದೆ. ಅಂದ್ರೆ ದೇವರು ಒಂದು ಸಾರಿ ಹೇಳಿದ್ದನ್ನ ಹಿಂದಕ್ಕೆ ತೊಗೊಳಲ್ಲ. ಅವರು ಹೇಳಿದ್ದನ್ನ ಮಾಡೋ ದೇವರಾಗಿದ್ದರೆ. ದೇವರೇ ಏನೋ ಒಂದನ್ನ ಆಗುತ್ತೆ ಅಂದ್ಮೇಲೆ, ಅದು ಆಗೋಕೆ ದೇವರ ಮಗ ವಾಪಸ್ ಬರ್ಲೇಬೇಕು. ಇಲ್ಲೂ ಕೂಡ ದೇವರ ವಾಗ್ದಾನ ಕ್ರಿಸ್ತನ ಎರಡನೇ ಬರೋಣನ ಬೇಡ್ತಿದೆ.</p>
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 93</span></p>
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 116</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಕಾರಣ 2: ಕ್ರಿಸ್ತನ ಸ್ವಂತ ಮಾತುಗಳು ಅದನ್ನ ಬೇಡ್ತಿವೆ</h4>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೋಹಾನ 14:2-3</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">2. ನನ್ನ ತಂದೆಯ ಮನೆಯಲ್ಲಿ ಬಹಳ ಬಿಡಾರಗಳು ಅವೆ; ಇಲ್ಲದಿದ್ದರೆ ನಿಮಗೆ ಹೇಳುತ್ತಿದ್ದೆನು; ನಿಮಗೆ ಸ್ಥಳವನ್ನು ಸಿದ್ಧಮಾಡುವದಕ್ಕೆ ಹೋಗುತ್ತೇನಲ್ಲಾ. 3. ನಾನು ಹೋಗಿ ನಿಮಗೆ ಸ್ಥಳವನ್ನು ಸಿದ್ಧಮಾಡಿದ ಮೇಲೆ ತಿರಿಗಿ ಬಂದು ನಿಮ್ಮನ್ನು ಕರಕೊಂಡು ಹೋಗಿ ನನ್ನ ಬಳಿಗೆ ಸೇರಿಸಿಕೊಳ್ಳುವೆನು; ಯಾಕಂದರೆ ನಾನಿರುವ ಸ್ಥಳದಲ್ಲಿ ನೀವು ಸಹ ಇರಬೇಕು.</blockquote>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎರಡನೇ ಕಾರಣ: ಕ್ರಿಸ್ತ ಹೇಳಿರೋ ಮಾತುಗಳು ಎರಡನೇ ಬರೋಣನ ಬೇಡ್ತಿವೆ. ಯೋಹಾನ 14ರಲ್ಲಿ ಕ್ರಿಸ್ತ ಹೇಳ್ತಾರೆ, "ನಾನು ಹೋಗ್ತೀನಿ, ನಿಮಗೆ ಸ್ಥಳ ಸಿದ್ಧ ಮಾಡೋಕೆ. ನಿಮಗೆ ಸ್ಥಳ ಸಿದ್ಧ ಮಾಡಿದ ಮೇಲೆ ತಿರುಗಿ ಬಂದು ನಿಮ್ಮನ್ನ ನನ್ನ ಹತ್ರ ಕರ್ಕೊಂಡು ಹೋಗ್ತೀನಿ, ನಾನಿರೋ ಜಾಗದಲ್ಲೇ ನೀವೂ ಇರ್ಬೇಕು" ಅಂತ. ಇಲ್ಲಿ ನಾವು ನೋಡೋ ಹಾಗೆ ಕ್ರಿಸ್ತ ಹೋಗ್ತಾರೆ, ಹೋದ್ಮೇಲೆ ವಾಪಸ್ ಬರ್ತೀನಿ ಅಂತ ಕ್ರಿಸ್ತಾನೆ ಖುದ್ದು ಮಾತು ಕೊಟ್ಟಿದ್ದಾರೆ.</p>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎರಡನೇ ಕಾರಣ: ಕ್ರಿಸ್ತ ಹೇಳಿರೋ ಮಾತುಗಳು ಎರಡನೇ ಬರೋಣನ ಬೇಡ್ತಿವೆ. ಯೋಹಾನ 14ರಲ್ಲಿ ಕ್ರಿಸ್ತ ಹೇಳ್ತಾರೆ, "ನಾನು ಹೋಗ್ತೀನಿ, ನಿಮಗೆ ಸ್ಥಳ ಸಿದ್ಧ ಮಾಡೋಕೆ. ನಿಮಗೆ ಸ್ಥಳ ಸಿದ್ಧ ಮಾಡಿದ ಮೇಲೆ ತಿರುಗಿ ಬಂದು ನಿಮ್ಮನ್ನ ನನ್ನ ಹತ್ರ ಕರ್ಕೊಂಡು ಹೋಗ್ತೀನಿ, ನಾನಿರೋ ಜಾಗದಲ್ಲೇ ನೀವೂ ಇರ್ಬೇಕು" ಅಂತ. ಇಲ್ಲಿ ನಾವು ನೋಡೋ ಹಾಗೆ ಕ್ರಿಸ್ತ ಹೋಗ್ತಾರೆ, ಹೋದ್ಮೇಲೆ ವಾಪಸ್ ಬರ್ತೀನಿ ಅಂತ ಕ್ರಿಸ್ತಾನೆ ಖುದ್ದು ಮಾತು ಕೊಟ್ಟಿದ್ದಾರೆ. ಇಲ್ಲಿ ನಾವು ನೋಡ್ತಿರೋದು ರಹಸ್ಯ ಬರೋಣ ಆದರು ಕೂಡ ಇದು ಕ್ರಿಸ್ತನ ಎರಡನೇ ಬರೋಣದ ಒಂದು ಭಾಗ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 117</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಲೂಕ 19:12-15</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">12. ಅದೇನಂದರೆ - ಶ್ರೀಮಂತನಾದ ಒಬ್ಬಾನೊಬ್ಬ ಮನುಷ್ಯನು ತಾನು ರಾಜ್ಯಾಧಿಕಾರವನ್ನು ಪಡೆದುಕೊಂಡು ಹಿಂತಿರುಗಿ ಬರಬೇಕೆಂದು ದೂರದೇಶಕ್ಕೆ ಹೊರಟನು. 13. ಹೊರಡುವಾಗ ತನ್ನ ಆಳುಗಳಲ್ಲಿ ಹತ್ತು ಮಂದಿಯನ್ನು ಕರೆದು ಅವರಿಗೆ ಹತ್ತು ಮೊಹರಿಗಳನ್ನು ಕೊಟ್ಟು - ನಾನು ಬರುವ ತನಕ ವ್ಯಾಪಾರಮಾಡಿಕೊಂಡಿರ್ರಿ ಎಂದು ಹೇಳಿಹೋದನು. 14. ಆದರೆ ಅವನ ಪಟ್ಟಣದ ನಿವಾಸಿಗಳು ಅವನನ್ನು ದ್ವೇಷಿಸಿ ಅವನ ಹಿಂದೆ ರಾಯಭಾರಿಗಳನ್ನು ಕಳುಹಿಸಿ ಇವನು ನಮ್ಮ ಮೇಲೆ ದೊರೆತನಮಾಡುವದು ನಮಗೆ ಇಷ್ಟವಿಲ್ಲ ಎಂದು ಹೇಳಿಸಿದರು. 15. ಆಮೇಲೆ ಅವನು ರಾಜ್ಯಾಧಿಕಾರವನ್ನು ಪಡಕೊಂಡು ಹಿಂತಿರುಗಿ ಬಂದು ತಾನು ಹಣವನ್ನು ಕೊಟ್ಟಿದ್ದ ಆಳುಗಳು ವ್ಯಾಪಾರದಿಂದ ಎಷ್ಟೆಷ್ಟು ಲಾಭ ಸಂಪಾದಿಸಿಕೊಂಡಿದ್ದಾರೆಂದು ತಿಳುಕೊಳ್ಳುವದಕ್ಕಾಗಿ ಅವರನ್ನು ತನ್ನ ಬಳಿಗೆ ಕರಿಸಿದನು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 118</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಲೂಕ 19ರಲ್ಲಿ ಕ್ರಿಸ್ತ ಒಂದು ಉಪಮೇಯ ಹೇಳ್ತಾರೆ. <b>ಉಪಮೇಯ: ಯಾವುದನ್ನ ಹೋಲಿಸ್ತೀವೋ ಅದು. ಅಂದ್ರೆ ಯಾವುದರ ಬಗ್ಗೆ ಮಾತಾಡ್ತಿದ್ದೀವೋ ಆ ವಸ್ತು. ಉಪಮಾನ: ಯಾವುದಕ್ಕೆ ಹೋಲಿಸ್ತೀವೋ ಅದು. ಅಂದ್ರೆ ಹೋಲಿಕೆಗೆ ತಗೊಂಡ ಪ್ರಸಿದ್ಧ, ಎಲ್ಲರಿಗೂ ಗೊತ್ತಿರೋ ವಸ್ತು</b>. ಒಬ್ಬ ಶ್ರೀಮಂತ ವ್ಯಕ್ತಿ (nobleman) ತನಗಾಗಿ ರಾಜ್ಯ ಪಡ್ಕೊಂಡು ವಾಪಸ್ ಬರೋಕೆ ದೂರದ ದೇಶಕ್ಕೆ ಹೋಗ್ತಾನೆ. ಹೋಗೋ ಮುಂಚೆ ತನ್ನ ಹತ್ತು ಜನ ಸೇವಕರನ್ನ ಕರೆದು ಹತ್ತು ಮೀನಾ ಹಣ ಕೊಟ್ಟು, "ನಾನು ಬರೋವರೆಗೂ ಇದರಿಂದ ವ್ಯಾಪಾರ ಮಾಡಿ" ಅಂತ ಹೇಳ್ಬಿಟ್ಟು ಹೋಗ್ತಾನೆ. ಆದ್ರೆ ಅವನ ಪ್ರಜೆಗಳೇ ಅವನನ್ನ ದ್ವೇಷಿಸಿ, "ಇವನು ನಮ್ಮ ಮೇಲೆ ರಾಜನಾಗೋದು ನಮಗೆ ಬೇಡ" ಅಂತ ಹೇಳಿ ಅವನ ಹಿಂದೆ ನಿಯೋಗ ಕಳಿಸ್ತಾರೆ. ಅಂದ್ರೆ They send a delegation after him to say, "We do not want him to be king over us." ಅವನು ರಾಜ್ಯ ಪಡ್ಕೊಂಡು ವಾಪಸ್ ಬಂದಾಗ, ಹಣ ಕೊಟ್ಟಿದ್ದ ಸೇವಕರನ್ನ ಕರೆದು ಏನು ವ್ಯಾಪಾರ ಮಾಡಿದ್ರು ಅಂತ ಲೆಕ್ಕ ಕೇಳ್ತಾನೆ. ಮೊದಲನೇ ಸೇವಕ: ಒಂದು ಮೀನಾದಿಂದ ಹತ್ತು ಮೀನಾ ಸಂಪಾದಿಸಿರ್ತಾನೆ. ರಾಜ, "ಒಳ್ಳೇ ಸೇವಕ, ಚಿಕ್ಕದರಲ್ಲಿ ನಂಬಿಗಸ್ತನಾದೆ, ಹತ್ತು ಪಟ್ಟಣಗಳ ಮೇಲೆ ಅಧಿಕಾರಿಯಾಗಿರು" ಅಂತಾನೆ. ಎರಡನೇ ಸೇವಕ: ಐದು ಮೀನಾ ಸಂಪಾದಿಸಿದ್ದ. ಅವನಿಗೆ ಐದು ಪಟ್ಟಣಗಳ ಅಧಿಕಾರ ಸಿಗುತ್ತೆ. ಮೂರನೇ ಸೇವಕ: ಏನೂ ಮಾಡ್ಲಿಲ್ಲ. ನಾನು ಮೀನಾವನ್ನ ಬಟ್ಟೆಯಲ್ಲಿ ಕಟ್ಟಿ ಬಚ್ಚಿಟ್ಟಿರ್ತಾನೆ. ಅವನು ಹೇಳ್ತಾನೆ "ನೀನು ಕಠಿಣ ಮನುಷ್ಯ, ಇಡದೆ ಇದ್ದದ್ದನ್ನ ಎತ್ತಿಕೊಂಡು ಹೋಗ್ತೀಯ (takes what you did not deposit), ಹಾಗೆ ಬಿತ್ತದೆ ಇರುವುದನ್ನ ಕುಯ್ಕೊಂಡು ಹೋಗೋನು ಅಂತ ಭಯ ಆಗಿ ನನ್ನ ವಸ್ತ್ರದಲ್ಲೇ ಅದನ್ನ ಬಚ್ಚಿಟ್ಟಿದ್ದೆ" ಅಂತ ಸಮರ್ಥನೆ ಕೊಡ್ತಾನೆ. ಆಗ ರಾಜ ಅವನ ಮಾತಿನಿಂದಾನೇ ಅವನಿಗೆ ತೀರ್ಪು ಕೋಟಿಬಿಡ್ತಾನೆ. "ನಾನು ಕಠಿಣ ಅಂತ ಗೊತ್ತಿದ್ರೆ, ಕನಿಷ್ಠ ಪಕ್ಷ ಅದನ್ನ ಸಾಹುಕಾರನಿಗಾದ್ರೂ ಕೊಡಬಹುದಿತ್ತಲ್ಲ" ಅಂತ ಹೇಳ್ಬಿಟ್ಟು ಅವನ ಮೀನಾ ಎಲ್ಲ ಕಸ್ಕೊಂಡು ಹತ್ತು ಮೀನಾ ಇರೋನಿಗೆ ಕೊಡ್ತಾನೆ. ಕೊನೆಗೆ ಆ ರಾಜ, "ನಾನು ತಮ್ಮ ಮೇಲೆ ರಾಜನಾಗೋದು ಬೇಡ ಅಂದ ನನ್ನ ಶತ್ರುಗಳನ್ನ ಇಲ್ಲಿಗೆ ಕರ್ಕೊಂಡು ಬಂದು ನನ್ನ ಮುಂದೆ ಕೊಂದುಹಾಕಿ" ಅಂತ ಹೇಳ್ತಾನೆ. ಇಲ್ಲೂ ಕೂಡ ನಾವು ಗಮನಿಸಬೇಕಾಗಿರೋದು ಕ್ರಿಸ್ತನ ಪುನರಾಗಮನಾನ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 119</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲಿ ಕ್ರಿಸ್ತ ಅಂದ್ರೆ ಆ ಶ್ರೀಮಂತ ವ್ಯಕ್ತಿ ಅಥವಾ ರಾಜ, ಪರಲೋಕ ಅಂದ್ರೆ ದೂರದ ದೇಶ, ಯೇಸು ವಾಪಸ್ ಬರೋದು ಅಂದ್ರೆ ರಾಜ ರಾಜ್ಯ ಪಡ್ಕೊಂಡು ಬರೋದು, ವಿಶ್ವಾಸಿಗಳು ಅಂದ್ರೆ ಸೇವಕರು, ಸುವಾರ್ತೆಯ ಭಾಗ್ಯ ಮತ್ತೆ ಜವಾಬ್ದಾರಿ ಅಂದ್ರೆ ಮೀನಾ, ಯೇಸುವನ್ನ ತಿರಸ್ಕರಿಸಿದವರು ಅಂದ್ರೆ ರಾಜನನ್ನ ದ್ವೇಷಿಸಿದ ಪ್ರಜೆಗಳು.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 120</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಲೂಕ 19:26-27</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">26. ಅದಕ್ಕವನು - ಇದ್ದವರಿಗೆಲ್ಲಾ ಕೊಡಲ್ಪಡುವದು, ಇಲ್ಲದವನ ಕಡೆಯಿಂದ ಇದ್ದದ್ದೂ ತೆಗೆಯಲ್ಪಡುವದು ಎಂದು ನಾನು ನಿಮಗೆ ಹೇಳುತ್ತೇನೆ; 27. ಮತ್ತು ತಮ್ಮ ಮೇಲೆ ನಾನು ದೊರೆತನ ಮಾಡುವದು ಇಷ್ಟವಿಲ್ಲವೆಂದು ಹೇಳಿದ ಆ ನನ್ನ ವೈರಿಗಳನ್ನು ಇಲ್ಲಿಗೆ ತಂದು ನನ್ನ ಮುಂದೆ ಸಂಹಾರ ಮಾಡಬೇಕು ಅಂದನು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 121</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">26ನೇ ವಚನದ ಹತ್ತಿರ, "ಇರೋನಿಗೆ ಇನ್ನೂ ಕೊಡಲ್ಪಡುತ್ತೆ, ಇಲ್ಲದವನಿಂದ ಇರೋದೂ ತೆಗೆಯಲ್ಪಡುತ್ತೆ. ನನ್ನ ಮೇಲೆ ರಾಜನಾಗೋದು ಬೇಡ ಅಂದ ನನ್ನ ಈ ಶತ್ರುಗಳನ್ನ ಇಲ್ಲಿ ಕರ್ಕೊಂಡು ಬಂದು ನನ್ನ ಮುಂದೆ ಕೊಂದುಹಾಕಿ" ಅಂತ ಹೇಳ್ತಾನೆ. ಇಲ್ಲಿ ಕ್ರಿಸ್ತ, "ನಾನೇ ಆ ರಾಜ. ನಾನು ಹೋಗ್ತೀನಿ, ವಾಪಸ್ ಬರ್ತೀನಿ. ನಿಮಗೆ ಕೊಟ್ಟ ಸುವಾರ್ತೆಯ ಸೌಭಾಗ್ಯ (gospel privilege) ನೀವು ಏನು ಮಾಡಿದ್ರಿ ಅಂತ ನೋಡ್ತೀನಿ. ಏನೂ ಮಾಡ್ಲಿಲ್ಲ ಅಂದ್ರೆ ನಿಮ್ಮನ್ನ ಖಂಡಿಸ್ತೀನಿ. ನನ್ನ ಮೇಲೆ ನಂಬಿಕೆಯಿಂದ ನಡ್ಕೊಂಡ್ರೆ ನನ್ನ ಜೊತೆ ಮಹಿಮೆಗೆ ಕರ್ಕೊಂಡು ಹೋಗ್ತೀನಿ" ಅಂತ ಹೇಳ್ತಿದ್ದಾರೆ. ಹಾಗಾಗಿ ಅವರು ವಾಪಸ್ ಬರೋ ರಾಜ, ಬಂದಮೇಲೆ ತಮ್ಮವರಿಗೆ ಪ್ರತಿಫಲ ಕೊಡ್ತಾರೆ, ಅವರನ್ನ ತಿರಸ್ಕರಿಸಿದವರಿಗೆ ತೀರ್ಪು ಕೊಡ್ತಾರೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 122</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕ್ರಿಸ್ತ ತನ್ನ ದೂತನನ್ನ ಯೋಹಾನನ ಹತ್ರ ಕಳ್ಸಿದ್ರು. ಆ ದೂತ ಯೋಹಾನ ಪ್ರಕಟಣೆ ಗ್ರಂಥ ಬರೀತಿದ್ದಾಗ ಬಂದ. ಆ ದೂತನಿಗೆ ಕ್ರಿಸ್ತ ಆರು ಸಲ, "ಅವನಿಗೆ ಬರೀ: ಇಗೋ, ನಾನು ಬೇಗ ಬರ್ತೀನಿ" ಅಂತ ಹೇಳಿ ತಾನು ವಾಪಸ್ ಬರ್ತೀನಿ ಅಂತ ವಾಗ್ದಾನ ಮಾಡಿರೋದ್ರಿಂದ ಹಾಗೆ ಅವರು ಸತ್ಯ ಮಾತ್ರ ಮಾತಾಡೋರಾಗಿರೋದ್ರಿಂದ ಅವರು ಮತ್ತೆ ಬರಲೇ ಬೇಕು.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟನೆ 22:7</p>
@@ -953,37 +1001,43 @@
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">12. ಇಗೋ, ಬೇಗ ಬರುತ್ತೇನೆ; ನಾನು ಪ್ರತಿಯೊಬ್ಬನಿಗೆ ಅವನವನ ನಡತೆಯ ಪ್ರಕಾರ ಕೊಡತಕ್ಕ ಪ್ರತಿಫಲವು ನನ್ನ ಕೈಯಲ್ಲಿ ಅದೆ.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 123</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟನೆ 22:20</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">20. ಈ ವಿಷಯಗಳಲ್ಲಿ ಸಾಕ್ಷಿಹೇಳುವವನು - ನಿಜವಾಗಿ ಬೇಗ ಬರುತ್ತೇನೆ ಎಂದು ಹೇಳುತ್ತಾನೆ. ಹಾಗೆಯೇ ಆಗಲಿ; ಕರ್ತನಾದ ಯೇಸುವೇ, ಬಾ.</blockquote>
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 101</span></p>
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 124</span></p>
 <h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">ಆತನ ಬರೋಣದ ಮಹಿಮೆ: "ಮೇಘಗಳೊಂದಿಗೆ ಬರುತ್ತಾನೆ"</h3>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೋಹಾನ ಮುಂದುವರಿಸ್ತಾನೆ: "ಇಗೋ, ಆತನು ಮೇಘಗಳ ಜೊತೆ ಬರ್ತಿದ್ದಾನೆ." ಇದು ಸಾಮಾನ್ಯ ಮೋಡ ಅಲ್ಲ. ಇದು ಶೆಖೀನಾ (Shekinah) ಮಹಿಮೆಯ ಮೇಘ. ಹಳೆ ಒಡಂಬಡಿಕೆಲಿ ದೇವರ ಉಪಸ್ಥಿತಿ (presence) ಮೇಘದ ರೂಪದಲ್ಲಿ ಇಳಿದು ಬರ್ತಿತ್ತು. ಈಗ ಆ ಮಹಿಮೆಯ ಮೇಘದಲ್ಲಿ ಕ್ರಿಸ್ತ ಬರ್ತಾನೆ ಅಂತ ಬರೀತಾನೆ. ಆತನು ಬಂದಾಗ ಸೂರ್ಯ, ಚಂದ್ರ, ನಕ್ಷತ್ರಗಳು ಕತ್ತಲಾಗ್ತವೆ. ಯಾಕಂದ್ರೆ ಆತನ ಮಹಿಮೆಯ ಮುಂದೆ ಅವುಗಳ ಬೆಳಕು ಏನೂ ಅಲ್ಲ ಅದಿಕ್ಕೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 125</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಮತ್ತಾಯ 24:29-30</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">29. ಆ ದಿನಗಳ ಸಂಕಟವು ತೀರಿದಕೂಡಲೆ ಸೂರ್ಯನು ಕತ್ತಲಾಗಿಹೋಗುವನು, ಚಂದ್ರನು ಬೆಳಕುಕೊಡದೆ ಇರುವನು, ನಕ್ಷತ್ರಗಳು ಆಕಾಶದಿಂದ ಉದುರುವವು, ಆಕಾಶದ ಶಕ್ತಿಗಳು ಕದಲುವವು. 30.ಆಗ ಮನುಷ್ಯಕುಮಾರನನ್ನು ಸೂಚಿಸುವ ಗುರುತು ಆಕಾಶದಲ್ಲಿ ಕಾಣಬರುವದು. ಆಗ ಭೂಲೋಕದಲ್ಲಿರುವ ಎಲ್ಲಾ ಕುಲದವರು ಎದೆಬಡಕೊಳ್ಳುವರು, ಮತ್ತು ಮನುಷ್ಯಕುಮಾರನು ಬಲದಿಂದಲೂ ಬಹು ಮಹಿಮೆಯಿಂದಲೂ ಆಕಾಶದ ಮೇಘಗಳ ಮೇಲೆ ಬರುವದನ್ನು ಕಾಣುವರು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 126</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಆ ಮೇಘದಲ್ಲಿ ಏನೇನಿರುತ್ತೆ? ಮೊದಲನೆಯದಾಗಿ ಕ್ರಿಸ್ತನ ಮಹಿಮೆ ಇರುತ್ತೆ. ಇದನ್ನ ನಾವು ಇಬ್ರಿಯ 1:3ರಲ್ಲಿ ಆತನು ದೇವರ ಮಹಿಮೆಯ ಪ್ರಕಾಶ ಅಂತ ಹೇಳಿರೋದನ್ನ ನೋಡ್ತೀವಿ. </p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 127</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಬ್ರಿಯರಿಗೆ 1:3</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">3. ಈತನು ದೇವರ ಪ್ರಭಾವದ ಪ್ರಕಾಶವೂ ಆತನ ತತ್ವದ ಮೂರ್ತಿಯೂ ತನ್ನ ಶಕ್ತಿಯ ವಾಕ್ಯದಿಂದ ಸಮಸ್ತಕ್ಕೆ ಆಧಾರವೂ ಆಗಿದ್ದು ಪಾಪವಿಶುದ್ಧಿಮಾಡಿದ ಮೇಲೆ ಉನ್ನತಲೋಕದೊಳಗೆ ಮಹತ್ವವುಳ್ಳ ದೇವರ ಬಲಗಡೆಯಲ್ಲಿ ಆಸನಾರೂಢನಾದನು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 128</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎರಡನೆಯದಾಗಿ ಲೆಕ್ಕವಿಲ್ಲದಷ್ಟು ದೂತರು ಇರ್ತಾರೆ. ಮೂರನೆಯದಾಗಿ ಮಹಿಮೆ ಹೊಂದಿದ ಸಂತರು (Saints), ಪ್ರಕಾಶಮಾನವಾದ ಬಿಳಿ ಬಟ್ಟೆ (ಗ್ರೀಕ್‌ನಲ್ಲಿ leukon (λευκόν) most commonly means "white," "bright," or "shining") ಹಾಕ್ಕೊಂಡು ಕುದುರೆಗಳ ಮೇಲೆ ಬರ್ತಾರೆ. ಅಂದ್ರೆ ಇಡೀ ಆಕಾಶ ಮಹಿಮೆಯಿಂದ ತುಂಬಿಹೋಗಿರುತ್ತೆ ಅಂತ ಇದರ ಅರ್ಥ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 129</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟನೆ 19:11-14</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">11. ಪರಲೋಕವು ತೆರೆದಿರುವದನ್ನು ನಾನು ಕಂಡೆನು. ಆಗ ಇಗೋ, ಬಿಳೀ ಕುದುರೆಯು ನನಗೆ ಕಾಣಿಸಿತು; ಅದರ ಮೇಲೆ ಕೂತಿದ್ದವನಿಗೆ ನಂಬಿಗಸ್ತನೂ ಸತ್ಯವಂತನೂ ಎಂದು ಹೆಸರು. ಆತನು ನೀತಿಯಿಂದ ನ್ಯಾಯವಿಚಾರಿಸುತ್ತಾನೆ, ನೀತಿಯಿಂದ ಯುದ್ಧಮಾಡುತ್ತಾನೆ; 12. ಆತನ ಕಣ್ಣುಗಳು ಬೆಂಕಿಯ ಉರಿಯಂತಿವೆ; ಆತನ ತಲೆಯ ಮೇಲೆ ಅನೇಕ ಮಕುಟಗಳುಂಟು; ಆತನಿಗೆ ಒಂದು ಹೆಸರು ಬರೆದು ಕೊಟ್ಟಿದೆ, ಅದು ಆತನಿಗೇ ಹೊರತು ಮತ್ತಾರಿಗೂ ತಿಳಿಯದು. 13. ಆತನು ರಕ್ತಪ್ರೋಕ್ಷಿತವಾದ ವಸ್ತ್ರವನ್ನು ಧರಿಸಿಕೊಂಡಿದ್ದನು. ಆತನಿಗೆ ದೇವರ ವಾಕ್ಯವೆಂದು ಹೆಸರು. 14. ಪರಲೋಕದಲ್ಲಿರುವ ಸೈನ್ಯದವರು ಶುಭ್ರವಾಗಿಯೂ ನಿರ್ಮಲವಾಗಿಯೂ ಇರುವ ನಯವಾದ ನಾರುಮಡಿಯನ್ನು ಧರಿಸಿಕೊಂಡು ಬಿಳೀ ಕುದುರೆಗಳ ಮೇಲೆ ಹತ್ತಿದವರಾಗಿ ಆತನ ಹಿಂದೆ ಬರುತ್ತಿದ್ದರು.</blockquote>
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 102</span></p>
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 130</span></p>
 <h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">"ಪ್ರತಿ ಕಣ್ಣೂ ಆತನನ್ನ ನೋಡುತ್ತೆ"</h3>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಮತ್ತೆ ಯೋಹಾನ ಮುಂದುವರಿಸ್ತ ಹೇಳ್ತಾನೆ, "ಪ್ರತಿ ಕಣ್ಣೂ ಆತನನ್ನ ನೋಡುತ್ತೆ" ಅಂತ ಹೇಳ್ತಾನೆ. ಇದು definitely ರಹಸ್ಯವಾಗಿ ಆಗೋ ಬರೋಣ ಅಲ್ವೇ ಅಲ್ಲ. ಇಡೀ ಜಗತ್ತು ನೋಡುತ್ತೆ ಅಂತ ಹೇಳ್ತಾನೆ. ಅದರಲ್ಲಿ ಎರಡು ಗುಂಪುಗಳನ್ನ ಹೆಸರಿಸ್ತಾನೆ: "ಆತನನ್ನ ಇರಿದವರು" ಮತ್ತೆ "ಭೂಮಿಯ ಎಲ್ಲಾ ಕುಲಗಳು" ಅಂತ ಹೇಳ್ತಾನೆ.</p>
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 103</span></p>
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 131</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">"ಆತನನ್ನ ಇರಿದವರು" ಅಂತ ಹೇಳ್ತಾನೆ. ಹಾಗಂದ್ರೆ ಯಾರು? ಯೆಹೂದ್ಯರು.</h4>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಜೆಕರ್ಯ 12:10</p>
@@ -992,36 +1046,44 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅವರು ತಾವು ಇರಿದವನನ್ನ ನೋಡ್ತಾರೆ, ಅವರ ಚೊಚ್ಚಲ ಮಗ ಸತ್ತಾಗ ಅಳೋ ಹಾಗೆ ಅಳ್ತಾರೆ ಅಂತ ಹೇಳ್ತಿದ್ದಾರೆ. ಯೋಹಾನ 19:34-37ರಲ್ಲಿ ಸೈನಿಕ ಕ್ರಿಸ್ತನ ಪಕ್ಕೆಗೆ ಈಟಿಯಿಂದ ಇರಿದ ವಿಷಯಾನ ಬರ್ದಿರೋದನ್ನ ನೋಡ್ತೀವಿ. ಅದಾದ ಮೇಲೆ ಯೋಹಾನ, "ಇದರಿಂದ Scriptures ನೆರವೇರಿತು ಅಂತ ಹೇಳಿ: ಅವರು ತಾವು ಇರಿದವನನ್ನ ನೋಡ್ತಾರೆ" ಅಂತ ಜೆಕರ್ಯನ quote ಮಾಡ್ತಾನೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 132</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೋಹಾನ 19:34-37</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">34. ಆದರೂ ಸಿಪಾಯಿಗಳಲ್ಲಿ ಒಬ್ಬನು ಈಟಿಯಿಂದ ಆತನ ಪಕ್ಕೆಯನ್ನು ತಿವಿದನು; ತಿವಿದ ಕೂಡಲೆ ರಕ್ತವೂ ನೀರೂ ಹೊರಟಿತು. 35. ಅದನ್ನು ಕಂಡವನೇ ಸಾಕ್ಷಿ ಹೇಳಿದ್ದಾನೆ, ಅವನ ಸಾಕ್ಷಿ ಸತ್ಯವೇ; ತಾನು ಹೇಳುವದು ಸತ್ಯವೆಂದು ಅವನು ಬಲ್ಲನು; ನೀವು ಸಹ ನಂಬಬೇಕೆಂದು ಇದನ್ನು ಹೇಳಿದ್ದಾನೆ. 36. ಯಾಕಂದರೆ - ಆತನ ಒಂದು ಎಲುಬನ್ನಾದರೂ ಮುರಿಯಕೂಡದು ಎಂದು ಶಾಸ್ತ್ರದಲ್ಲಿ ಬರೆದ ಮಾತು ನೆರವೇರುವಂತೆ ಇದಾಯಿತು; 37. ಮತ್ತು - ಅವರು ತಾವು ಇರಿದವನನ್ನು ದಿಟ್ಟಿಸಿನೋಡುವರು ಎಂದು ಶಾಸ್ತ್ರದಲ್ಲಿ ಮತ್ತೊಂದು ಮಾತು ಹೇಳಿ ಅದೆ.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 133</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅಪೊಸ್ತಲರ ಕೃತ್ಯಗಳು 2:22-23</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">22. ಇಸ್ರಾಯೇಲ್ ಜನರೇ, ನನ್ನ ಮಾತುಗಳನ್ನು ಲಾಲಿಸಿರಿ - ನಜರೇತಿನ ಯೇಸು ಇದ್ದನಲ್ಲಾ, ದೇವರು ನಿಮಗೂ ತಿಳಿದಿರುವಂತೆ ಆತನ ಕೈಯಿಂದ ಮಹತ್ತುಗಳನ್ನೂ ಅದ್ಭುತಗಳನ್ನೂ ಸೂಚಕಕಾರ್ಯಗಳನ್ನೂ ನಿಮ್ಮಲ್ಲಿ ನಡಿಸಿ ಆತನನ್ನು ತನಗೆ ಮೆಚ್ಚಿಕೆಯಾದವನೆಂದು ನಿಮಗೆ ತೋರಿಸಿಕೊಟ್ಟನು. 23. ಆ ಯೇಸು ದೇವರ ಸ್ಥಿರಸಂಕಲ್ಪಕ್ಕೂ ಭವಿಷ್ಯದ್‍ಜ್ಞಾನಕ್ಕೂ ಅನುಸಾರವಾಗಿ ಒಪ್ಪಿಸಲ್ಪಟ್ಟಿರಲು ನೀವು ಅನ್ಯಜನರ ಕೈಯಿಂದ ಆತನನ್ನು ಶಿಲುಬೆಗೆ ಹಾಕಿಸಿ ಕೊಂದಿರಿ. </blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 134</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅಪೊಸ್ತಲರ ಕೃತ್ಯ 2:22-23 ಮತ್ತೆ 3:14-15ರ ಈ ಎರಡೂ ಸಂದರ್ಭದಲ್ಲಿ ಪೇತ್ರ Israel ಜನರ ಮುಂದೆ ಮಾತಾಡ್ತಿದ್ದಾನೆ. ಇವೆರಡೂ ವಚನ ಪ್ರಕಟಣೆ 1:7ರಲ್ಲಿರೋ "ಆತನನ್ನ ಇರಿದವರು" ಅನ್ನೋ ಮಾತಿಗೆ ಹಿನ್ನೆಲೆ ಕೊಡ್ತವೆ, "ನೀವು ಜೀವದ ಅಧಿಪತಿಯನ್ನ ಕೊಂದ್ರಿ" ಅಂತ ಇಸ್ರೇಲಿನ ಜನರಿಗೆ ನೇರವಾಗಿ ಹೇಳ್ತಾನೆ. ಯಾವ ಸಂಧರ್ಭದಲ್ಲಿ? ಪಂಚಾಶತ್ತಮ ದಿನ (Pentecost). Pentecost ಅನ್ನೋದು Easter Sunday ಇಂದ (ಈಸ್ಟರ್ ದಿನ ಒಳಗೊಂಡಂತೆ) 50 ದಿನಗಳ ಆದಮೇಲೆ ಆಚರಿಸೋ ಒಂದು Christian Festival. ಆ ದಿನ ಕ್ರಿಸ್ತನ ಶಿಷ್ಯರ ಮೇಲೆ ಪವಿತ್ರಾತ್ಮ ಇಳಿದುಬಂದ ಘಟನೆನ ಸ್ಮರಿಸೋದಕ್ಕೆ ಇರೋ ಒಂದಿನ ಮತ್ತೆ Christian Church ಆರಂಭವನ್ನ ಸೂಚಿಸುತ್ತೆ. ಆಗ ಪವಿತ್ರಾತ್ಮ ಶಿಷ್ಯರ ಮೇಲೆ ಇಳಿದು ಬಂತು, ಬೇರೆ ಬೇರೆ ದೇಶಗಳಿಂದ ಹಬ್ಬಕ್ಕೆ ಬಂದಿದ್ದ ಯೆಹೂದ್ಯರು ಅಲ್ಲಿ ನೆರೆದಿರ್ತಾರೆ. ಆಗ ಪೇತ್ರ ಎದ್ದು ನಿಂತುಕೊಂಡು ಜನರ ಜೊತೆ ಮಾತಾಡ್ತಾನೆ. ಇದು ಅವನ ಮೊದಲ ದೊಡ್ಡ ಬೋಧನೆ ಆಗಿರುತ್ತೆ.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅಪೊಸ್ತಲರ ಕೃತ್ಯ 2 ವಚನ 22: ಯೇಸು ಯಾರು ಅಂತ ನಿಮಗೆ ಗೊತ್ತಿತ್ತು. ಪೇತ್ರ ಎದ್ದು ನಿಂತುಕೊಂಡು, "Nazarethನ ಯೇಸು, ದೇವರು ಆತನ ಮೂಲಕ ನಿಮ್ಮ ಮಧ್ಯೆ ಅದ್ಭುತಗಳನ್ನ ಮಹತ್ಕಾರ್ಯಗಳನ್ನ ಸೂಚಕಕಾರ್ಯಗಳನ್ನ ಮಾಡಿ, ಆತನು ದೇವರಿಂದ ಬಂದವನು ಅಂತ ನಿಮಗೆ ಸಾಬೀತು ಮಾಡಿದ್ರು. ಇದು ನಿಮಗೇ ಗೊತ್ತಿದೆ" ಅಂತಾನೆ. ಅಂದ್ರೆ, "ನಾನು ನಿಮಗೆ ಹೊಸ ವಿಷಯ ಹೇಳ್ತಿಲ್ಲ. ಕ್ರಿಸ್ತ ಏನು ಮಾಡಿದ್ರು ಅಂತ ನೀವೇ ಕಣ್ಣಾರೆ ನೋಡಿದ್ದೀರಿ" ಅಂತ ಹೇಳ್ತಾನೆ. ಕ್ರಿಸ್ತನ ಕಾರ್ಯಗಳು ಯಾವ್ದೋ ಮೂಲೆಲಿ ನಡೀಲಿಲ್ಲ, ಎಲ್ಲರ ಮುಂದೆ ನಡೀತು ಅಂತ ಹೇಳ್ತಾನೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 135</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅಪೊಸ್ತಲರ ಕೃತ್ಯ 2ನೇ ವಚನ 23ರಲ್ಲಿ ಎರಡು ವಿಷಯನ ಒಟ್ಟಿಗೆ ಪೇತ್ರ ಹೇಳ್ತಾರೆ. ಒಂದು ದೇವರ ಯೋಜನೆಯ ಬಗ್ಗೆ: ಅಂದ್ರೆ ಕ್ರಿಸ್ತ ಸಾಯಿಸಲ್ಪಟ್ಟಿದ್ದು ಒಂದು ಆಕಸ್ಮಿಕ ಅಲ್ಲ. ಅದು ದೇವರ ನಿರ್ಧಾರ ಆಗಿತ್ತು ಮತ್ತೆ ಮುಂದಾಲೋಚನೆಯಿಂದ ಕ್ರಿಸ್ತನೇ ಆತನನ್ನ ಒಪ್ಪಿಸಿ ಕೊಟ್ರು ಅಂತ. ಅಂದ್ರೆ ಶಿಲುಬೆ ದೇವರ ಯೋಜನೆಯ ಒಂದು ಭಾಗ ಆಗಿತ್ತು. ಎರಡನೇದು ಮನುಷ್ಯರ ಜವಾಬ್ದಾರಿ ಬಗ್ಗೆ: ಅಂದ್ರೆ ಕ್ರಿಸ್ಟನ್ನ ಶಿಲುಬೆಗೆ ಏರಿಸಿದ್ರು ನಿಜ, ಹಾಗಂತ ಅದನ್ನ ಮಾಡಿದವರು ನಿರ್ದೋಷಿಗಳು ಅಂತ ಅಲ್ಲ. ಪೇತ್ರ "ನೀವು ಧರ್ಮಶಾಸ್ತ್ರ ಗೊತ್ತಿಲ್ಲದ ದುಷ್ಟರ ಅಂದ್ರೆ ಅನ್ಯಜನರ ಕೈಯಿಂದ ಅಂದ್ರೆ Romans ಕೈಯಿಂದ ಆತನನ್ನ ಹೊಡೆಸಿ ಶಿಲುಬೆಗೆ ಕೊಂದ್ರಿ" ಅಂತ ಕಠೋರವಾಗಿ ಮಾತಾಡ್ತಾನೆ. ಅಂದ್ರೆ ದೇವರು ಅವರ ಯೋಜನೆನ ನಾಡಿಸೋದು ನಿಜ, ಆದ್ರೂ ಮನುಷ್ಯರು ಮಾಡೋ ಆಯ್ಕೆಗೆ ಅವರೇ ಜವಾಬ್ದಾರರು ಅಂತ ಪೇತ್ರ ಎರಡನ್ನು ಒಟ್ಟಿಗೆ ಸೇರಿಸಿ ಹೇಳ್ತಾನೆ. ಮುಂದೆ ಅಲ್ಲೇ ನೀವು ಓದಿದ್ರೆ ಪೇತ್ರ 24ನೇ ವಚನದಲ್ಲಿ ಮುಂದುವರಿಸ್ತಾನೆ. ಅವನು ಹೇಳ್ತಾನೆ "ಆದ್ರೆ ದೇವರು ಆತನನ್ನ ಮರಣದ ಬಂಧನದಿಂದ ಬಿಡಿಸಿ ಎಬ್ಬಿಸಿದ್ರು" ಅಂತ. ಹಾಗೆ 36ನೇ ವಚನದಲ್ಲಿ, "ನೀವು ಶಿಲುಬೆಗೆ ಹಾಕಿದ ಈ ಯೇಸುವನ್ನೇ ದೇವರು ಕರ್ತನನ್ನಾಗಿಯೂ ಕ್ರಿಸ್ತನನ್ನಾಗಿಯೂ ಮಾಡಿದ್ದಾರೆ" ಅಂತ ಹೇಳಿ ಅವನ ಮಾತನ್ನ ಮುಕ್ತಾಯ ಮಾಡ್ತಾನೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 136</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದನ್ನ ಕೇಳಿದ್ದ ತಕ್ಷಣ ಜನರ "ಹೃದಯ ಚುಚ್ಚಿದಂತಾಯ್ತು" ಅನ್ನೋದನ್ನ ನಾವು ಅಪೋಸ್ತಲರ ಕೃತ್ಯ 2:37 ರಲ್ಲಿ ನೋಡ್ತೀವಿ. ಇಲ್ಲಿ "ಚುಚ್ಚಿದಂತಾಯ್ತು" ಅನ್ನೋ ಪದನೇ ನಾವು ಜೆಕರ್ಯ 12:10ರಲ್ಲಿ ಇರೋ "ಇರಿದವರು" ಅನ್ನೋ ಮಾತಿಗೆ ಹೋಲಿಕೆ ಆಗಿದೆ. ಅವರು "ನಾವು ಏನು ಮಾಡ್ಬೇಕು?" ಅಂತ ಪೇತ್ರನ್ನ ಕೇಳ್ತಾರೆ. ಅದಕ್ಕೆ ಪೇತ್ರ ಪಶ್ಚಾತ್ತಾಪ ಪಡಿ, Baptism ತಗೊಳ್ಳಿ ಅಂತ ಹೇಳ್ತಾನೆ. ಅವತ್ತು ಸುಮಾರು ಮೂರು ಸಾವಿರ ಜನ baptism ತೊಗೊಂಡು ಕ್ರಿಸ್ತನ ಕಡೆಗೆ ತಿರುಗಿಕೊಳ್ತಾರೆ. Simple ಆಗಿ ಹೇಳ್ಬೇಕು ಅಂದ್ರೆ ಕ್ರಿಸ್ತನಲ್ಲಿ ರಕ್ಷಣೆ ಹೊಂದಿಕೊಳ್ಳೋ ನಿರ್ಧಾರ ಮಾಡ್ತಾರೆ.
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 137</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅಪೊಸ್ತಲರ ಕೃತ್ಯಗಳು 3:14-15</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">14. ನೀವು ಪರಿಶುದ್ಧನೂ ನೀತಿವಂತನೂ ಆಗಿರುವ ಪುರುಷನನ್ನು ಬೇಡವೆಂದು ಹೇಳಿ ಕೊಲೆಗಾರನಾದ ಮನುಷ್ಯನನ್ನು ಬಿಡಿಸಿಕೊಡಬೇಕೆಂದು ಬೇಡಿಕೊಂಡು ಜೀವನಾಯಕನನ್ನು ಕೊಲ್ಲಿಸಿದಿರಿ. 15. ಆದರೆ ದೇವರು ಆತನನ್ನು ಸತ್ತವರೊಳಗಿಂದ ಎಬ್ಬಿಸಿದನು; ಈ ವಿಷಯದಲ್ಲಿ ನಾವೇ ಸಾಕ್ಷಿಗಳು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 138</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದು ಯಾವ ಸಂದರ್ಭ ಅನ್ನೋದನ್ನ ನೋಡಣ. ಪೇತ್ರ ತನ್ನ ಮೊದಲನೇ ದೊಡ್ಡ ಭೋದನೆನಾ ಮುಗಿಸಿ ಸ್ವಲ್ಪ ದಿನಗಳ ಆದಮೇಲೆ ಪೇತ್ರ ಮತ್ತೆ ಯೋಹಾನ ದೇವಾಲಯದ "ಸುಂದರದ್ವಾರ" ಅನ್ನೋ ಬಾಗಿಲ ಹತ್ತಿರ ಒಬ್ಬ ಹುಟ್ಟು ಕುಂಟನ್ನ ಕ್ರಿಸ್ತನ ಹೆಸರಿನಲ್ಲಿ ವಾಸಿ ಮಾಡ್ತಾರೆ. ಆಗ ಆ ಕುಂಟ ದೇವಾಲಯದಲ್ಲಿ ನಡೆದಾಡಿ ಕುಣಿದಾಡಿ ಜಿಗಿಯೋದನ್ನ ನೋಡಿ ಜನ ಆಶ್ಚರ್ಯದಿಂದ ಸೊಲೊಮೋನನ templeಗೆ ಓಡಿ ಬರ್ತಾರೆ. ಆಗ ಪೇತ್ರ ಅವರೆಲ್ಲರನು ಮಾತಾಡಿಸ್ತಿರೋ ದೃಶ್ಯ ಇದು. ಪೇತ್ರ ಹೇಳ್ತಾನೆ, ಮೊದಲು ಇದನ್ನ ಅರ್ಥ ಮಾಡ್ಕೊಳಿ, ಇದನ್ನ ನಾವು ನಮ್ಮ ಸ್ವಂತ ಶಕ್ತಿಯಿಂದ ಮಾಡಿದ್ದಲ್ಲ, ಅಬ್ರಹಾಮ, ಇಸಾಕ, ಯಾಕೋಬರ ದೇವರು ಅವರ ಸೇವಕನಾದ ಯೇಸುನ ಮಹಿಮೆಪಡಿಸಿದ್ದಾರೆ".</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">Next 14ನೇ ವಚನದಲ್ಲಿ ಪೇತ್ರ ಹೇಳ್ತಾನೆ ಪರಿಶುದ್ಧನೂ, ನೀತಿವಂತನೂ ಆಗಿದ್ದಂತವನನ್ನ ನೀವು ತಿರಸ್ಕರಿಸಿದ್ರಿ ಅಂತ ಹೇಳ್ತಾನೆ. "ಪರಿಶುದ್ಧ", "ನೀತಿವಂತ" ಅನ್ನೋದು ಮೆಶ್ಶಾಯನಿಗೆ ಹಳೇ ಒಡಂಬಡಿಕೆಲಿರೋ ಇನ್ನಷ್ಟು ಬಿರುದುಗಳು. ಅಂದ್ರೆ ಮೆಶ್ಶಾಯನನ್ನೇ ನೀವು ನಿರಾಕರಿಸಿದ್ರಿ ಅಂತ ಅರ್ಥ. ಇನ್ನು ಮುಂದುವರಿಸಿ ಹೇಳ್ತಾನೆ, "ಪಿಲಾತ ಅವನನ್ನ ಬಿಡುಗಡೆ ಮಾಡೋಕೆ ತೀರ್ಮಾನಿಸಿದ್ರೂ ಕೂಡ ನೀವು Barabbas ಅನ್ನೋ ಒಬ್ಬ ಕೊಲೆಗಾರನ್ನ ಬಿಡುಗಡೆ ಮಾಡಿ ಅಂತ ಕೇಳ್ಕೊಂಡ್ರಿ" ಅಂತಾನೆ. ಅಂದ್ರೆ ನಿರಪರಾಧಿನ ಬಿಟ್ಟು ಅಪರಾಧಿನ ಆರಿಸಿಕೊಂಡ್ರಿ ಅಂತ ತೋರಿಸ್ತಿದ್ದಾನೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 139</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">14ನೇ ವಚನದಲ್ಲೆನೆ ಮತ್ತೆ ಅವರಿಗೆ "ಜೀವದ ಅಧಿಪತಿ"ಯನ್ನ ಕೊಂದ್ರಿ "ನೀವು ಜೀವನಾಯಕನನ್ನ ಕೊಂದ್ರಿ" ಅಂತ ಹೇಳ್ತಾನೆ. ಇಲ್ಲಿ "ಅಧಿಪತಿ" ಅನ್ನೋ ಪದ Greekನ Archēgos (ἀρχηγός) ಇಂದ translate ಮಾಡಿದ್ದಾರೆ. ಅದರ ಅರ್ಥ "ಮೂಲಕರ್ತ", "ಮುಂದಾಳು", "ಆದಿಕಾರಣ". English ನಲ್ಲಿ founder, originator, pioneer, trailblazer, leader, or captain ಅನ್ನೋ ಅರ್ಥ ಕೊಡುತ್ತೆ. ಅಂದ್ರೆ ಜೀವನೇ ಕೊಡೋ ಒಬ್ಬನನ್ನ ನೀವು ಕೊಂದ್ರಿ ಅಂತ ಹೇಳೋ ವಿಪರ್ಯಾಸ (Irony) ಇದೆ. ಆದ್ರೆ ಪೇತ್ರ ಅಲ್ಲಿಗೇ ನಿಲ್ಲಿಸಲಿಲ್ಲ. ಅವನು ಹೇಳ್ತಾನೆ: "ದೇವರು ಆತನನ್ನ ಸತ್ತವರೊಳಗಿಂದ ಎಬ್ಬಿಸಿದ್ರು, ಅದಕ್ಕೆ ನಾವು ಸಾಕ್ಷಿಗಳು" ಅಂತಾನೆ.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದನ್ನೆಲ್ಲಾ ಯಾಕೆ ಹೇಳ್ದೆ ಅಂದ್ರೆ "ಆತನನ್ನ ಇರಿದವರು ಅಂದ್ರೆ ಯೆಹೂದ್ಯರು" ಅನ್ನೋದನ್ನ ವಿವರಿಸೋದಕ್ಕೆ ಇದನ್ನೆಲ್ಲಾ ಹೇಳ್ಬೇಕಾಯಿತು.</p>
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 104</span></p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 140</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">"ಭೂಮಿಯ ಎಲ್ಲಾ ಕುಲಗಳು" ಅಂದ್ರೆ ಯಾರು?</h4>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇವರು ಎರಡನೇ ಗುಂಪು, "ಭೂಮಿಯ ಎಲ್ಲಾ ಕುಲಗಳು" ಅಂದ್ರೆ ಅನ್ಯಜನರು (Gentiles).</p>
@@ -1032,24 +1094,29 @@
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">30. ಆಗ ಮನುಷ್ಯಕುಮಾರನನ್ನು ಸೂಚಿಸುವ ಗುರುತು ಆಕಾಶದಲ್ಲಿ ಕಾಣಬರುವದು. ಆಗ ಭೂಲೋಕದಲ್ಲಿರುವ ಎಲ್ಲಾ ಕುಲದವರು ಎದೆಬಡಕೊಳ್ಳುವರು, ಮತ್ತು ಮನುಷ್ಯಕುಮಾರನು ಬಲದಿಂದಲೂ ಬಹು ಮಹಿಮೆಯಿಂದಲೂ ಆಕಾಶದ ಮೇಘಗಳ ಮೇಲೆ ಬರುವದನ್ನು ಕಾಣುವರು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 141</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">"ಆಗ ಭೂಮಿಯ ಎಲ್ಲಾ ಕುಲಗಳು ಎದೆ ಬಡ್ಕೊಂಡು ಅಳ್ತಾರೆ, ಮನುಷ್ಯಕುಮಾರನನ್ನ ಆಕಾಶದ ಮೇಘಗಳ ಮೇಲೆ ಶಕ್ತಿಯಿಂದ ಮಹಾ ಮಹಿಮೆಯಿಂದ ಬರೋದನ್ನ ನೋಡ್ತಾರೆ" ಅಂತ ಹೇಳಿದ್ರು. ಯೋಹಾನ "ಅಳ್ತಾರೆ" ಅನ್ನೋದಕ್ಕೆ ಬಳಸಿರೋದು Greekನ kopto (κόπτω) ಪದ. ಅದರ ಮೂಲ ಅರ್ಥ "ಕತ್ತರಿಸು" ಅಂತ ಆಗುತ್ತೆ. ಅಂದ್ರೆ "ಎದೆ ಬಡ್ಕೊಂಡು, ಕತ್ತರಿಸ್ಕೊಂಡು ಅಳೋ ಅಳು".</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದನ್ನ ಸ್ವಲ್ಪ ಬಿಡಿಸಿ ಹೇಳ್ತೀನಿ. ಈ ಮಾತನ್ನ ಕ್ರಿಸ್ತ ಎಣ್ಣೆ ಮರಗಳ ಗುಡ್ಡದ ಮೇಲೆ ಕೂತು ಅವರ ಶಿಷ್ಯರಿಗೆ ಭವಿಷ್ಯದ ಬಗ್ಗೆ ಬೋಧಿಸ್ತಿದ್ದಾಗ ಹೇಳಿದ್ದು. ಮಹಾ ಸಂಕಟದ ಕಾಲ ಮುಗಿದ ಮೇಲೆ ಆಕಾಶದಲ್ಲಿ ಮನುಷ್ಯಕುಮಾರನ ಗುರುತು ಕಾಣಿಸುತ್ತೆ, ಆಗ ಜಗತ್ತಿನ ಎಲ್ಲಾ ಜನಾಂಗಗಳು ಎದೆ ಬಡ್ಕೊಂಡು ಅಳ್ತಾವೆ ಅಂತ ಹೇಳಿದ್ರು. ಅಂದ್ರೆ ಪ್ರಕಟನೆ 1:7ರಲ್ಲಿ ಯೋಹಾನ ಹೇಳಿರೋ ಮಾತು ಹೊಸದೇನಲ್ಲ, ಕ್ರಿಸ್ತ ಮೊದಲೇ ಹೇಳಿದ್ದ ಮಾತನ್ನೇ ಇದು ಹೇಳ್ತಿದೆ. ಎರಡೂ ಕಡೆ ಅದೇ ಚಿತ್ರಣ  ಇದೆ: ಮೇಘಗಳ ಮೇಲೆ ಬರೋ ಮನುಷ್ಯಕುಮಾರ, ಮತ್ತೆ ಎದೆ ಬಡ್ಕೊಳ್ಳೋ ಜನಾಂಗಗಳು.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈ "ಅಳೋದು" ಅಂದ್ರೆ ಕಣ್ಣೀರು ಸುರಿಸೋದು ಮಾತ್ರ ಅಲ್ಲ. Greek ಪದ kopto (κόπτω) ಅನ್ನೋದು "ಬಡ್ಕೊಳ್ಳೋದು" ಅನ್ನೋ ಅರ್ಥ ಕೊಡುತ್ತೆ. ದುಃಖ, ಭಯ ತಡ್ಕೊಳ್ಳೋಕೆ ಆಗದೆ ತನ್ನನ್ನ ತಾನೇ ಬಡ್ಕೊಂಡು ಗೋಳಾಡೋದು. ಈ ಅಳು ಇದ್ಯಲ್ಲ ಯಾರೋ ಒಬ್ಬರು ತಮಗೆ ಇಷ್ಟವಾಗಿರೋ ಒಬ್ಬ ಪ್ರೀತಿಯ ವ್ಯಕ್ತಿ ಸತ್ತಾಗ ಬರೋ ದುಃಖದ ಅಳು ಅಲ್ಲ, ಅದು ಈಗ ಇನ್ನೇನು ತೀರ್ಪಿಗೆ ಮುಂದೆ ನಿಲ್ಲಬೇಕಲ್ಲ, ಇಷ್ಟು ದಿನ ದೇವರ ಬಗ್ಗೆ ತಿಳುಕೊಳ್ಳಲಿಲ್ಲವಲ್ಲ ಅಂತ ಬರೋ ಭಯದ ಅಳು ಬಗ್ಗೆ ಹೇಳ್ತಿದೆ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 142</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇನ್ನೊಂದು ವಿಷಯ ಹೇಳ್ಬೇಕು. ಕೆಲವು ವಿದ್ವಾಂಸರು (scholars) ಮತ್ತಾಯ 24:30ರ "ಎಲ್ಲಾ ಕುಲಗಳು" ಅನ್ನೋದಕ್ಕೆ Israelನ 12 ಕುಲಗಳನ್ನ  ಸೇರಿ ಎಲ್ಲಾ ಜನರು ಅಂತ ಅರ್ಥ ಮಾಡ್ಕೊಳ್ತಾರೆ. ಅದು ತಪ್ಪು. ಈ ಪಾಠದ ದೃಷ್ಟಿಕೋನದ (viewpoint) ಪ್ರಕಾರ, ಪ್ರಕಟನೆ 1:7ರಲ್ಲಿ ಹೇಳ್ತಿರೋದು ಎರಡು ಬೇರೆ ಬೇರೆ ಗುಂಪಿನ ಬಗ್ಗೆ. ಹಾಗಾಗಿ ಎರಡನೇ ಗುಂಪು ಅನ್ಯಜನರು. ಈ interpretationನ ಪ್ರಕಾರ ಯೆಹೂದ್ಯರ ಅಳು ಪಶ್ಚಾತ್ತಾಪದ ಅಳು ಆಗಿದ್ರೆ, ಅನ್ಯಜನರ ಅಳು ತೀರ್ಪಿನ ಭಯ ಬಗ್ಗೆ ಇರೋದು. ಇದೇ ಇಲ್ಲಿರೋ ವ್ಯತ್ಯಾಸ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 143</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">1 ಅರಸುಗಳು 18:28</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">28. ಅವರು ಗಟ್ಟಿಯಾಗಿ ಕೂಗಿ ತಮ್ಮ ಪದ್ಧತಿಯ ಪ್ರಕಾರ ಈಟಿಕತ್ತಿಗಳಿಂದ ರಕ್ತಸೋರುವಷ್ಟು ಗಾಯ ಮಾಡಿಕೊಂಡರು.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲಿ ಬಾಳನ ಪ್ರವಾದಿಗಳು ತಮ್ಮನ್ನ ತಾವೇ ಕತ್ತರಿಕೊಳ್ಳೋ ಬಗ್ಗೆ ಹೇಳ್ತಿರೋದು.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 144</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದು Mount Carmel ಮೇಲೆ ನಡೆಯೋ ಘಟನೆ. ಎಲೀಯ ಪ್ರವಾದಿ ಮತ್ತೆ ಬಾಳನ 450 ಪ್ರವಾದಿಗಳ ನಡುವೆ ನಡೆಯೋ ಘಟನೆ, "ಯಾರ ದೇವರು ಬೆಂಕಿ ಕಳಿಸಿ ಉತ್ತರ ಕೊಡ್ತಾನೋ ಆತನೇ ನಿಜವಾದ ದೇವರು" ಅನ್ನೋ ಒಂದು ಸ್ಪರ್ಧೆ ನಡಿಯುತ್ತೆ. ಬಾಳನ ಪ್ರವಾದಿಗಳು ಬೆಳಿಗ್ಗೆಯಿಂದ ಮಧ್ಯಾಹ್ನದವರೆಗೆ, ಆಮೇಲೆ ಸಂಜೆವರೆಗೆ ಗಟ್ಟಿಯಾಗಿ ಕೂಗಿ ಬಲಿಪೀಠದ ಸುತ್ತ ಕುಣೀತಾ ಬಾಳನನ್ನ ಕರೀತಾರೆ. ಉತ್ತರ ಬರಲ್ಲ. ಆಗ ಅವರು ತಮ್ಮ ಪದ್ಧತಿಯ ಪ್ರಕಾರ ಕತ್ತಿ, ಈಟಿಗಳಿಂದ ತಮ್ಮನ್ನ ತಾವೇ ರಕ್ತ ಸೋರೋ ಹಾಗೆ ಗಾಯ ಮಾಡ್ಕೋತಾರೆ. ಕಡೆಗೂ ಯಾರೂ ಉತ್ತರ ಕೊಡಲಿಲ್ಲ.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈ ವಚನ ಇಲ್ಲಿ ಯಾಕೆ ಬಂತು? ಯಾಕಂದ್ರೆ ಇದರಲ್ಲೂ ಒಂದೇ ಚಿತ್ರಣ ಕಾಣುತ್ತೆ ನಮಗೆ. ಕತ್ತರಿಸ್ಕೊಂಡು, ಬಡ್ಕೊಂಡು ಗೋಳಾಡೋದು ಕಾಣುತ್ತೆ. ಬಾಳನ ಪ್ರವಾದಿಗಳು ಎಷ್ಟೇ ಕಿರುಚಾಡಿದ್ರೂ ಅವರ ಮೂರ್ತಿ ದೇವರು, ಸುಳ್ಳು ದೇವರು ಉತ್ತರ ಕೊಡಲಿಲ್ಲ, ಅವರ ಅಳುವಿಗೆ ಯಾವ ಪ್ರಯೋಜನನೂ ಆಗಲಿಲ್ಲ. ಅದೇ ರೀತಿ, ಕ್ರಿಸ್ತನ ಎರಡನೇ ಬಹಿರಂಗ ಬರೋಣದಲ್ಲಿ ಅನ್ಯಜನರು ಎದೆ ಬಡ್ಕೊಂಡು ಗೋಳಾಡ್ತಾರೆ, ಆದ್ರೆ ಅದು ಪಶ್ಚಾತ್ತಾಪಕ್ಕಲ್ಲ, ಅದು ಭಯದ ಹತಾಶೆಯ ಅಳು ಆಗಿರುತ್ತೆ. ಅದಕ್ಕೆ ಯಾವ ರಕ್ಷಣೆನೂ ಇರೋದಿಲ್ಲ. ಇನ್ನೊಂದು, ಬಾಳನ ಪ್ರವಾದಿಗಳ ಈ ಕತ್ತರಿಸ್ಕೊಳ್ಳೋದು, ಬಡ್ಕೊಂಡು ಗೋಳಾಡೋದು ಎಲ್ಲಾನೂ ವಿಗ್ರಹಾರಾಧನೆಲಿ ಇರೋ ಪದ್ಧತಿ. ಅಂದ್ರೆ ಇದು ಅನ್ಯ ದೇವರ ಆರಾಧನೆಯ ಜನರ ಅಳು ಅಂತ ಆಯಿತು.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 145</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟನೆ 9:21</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">21. ಇದಲ್ಲದೆ ತಾವು ನಡಿಸುತ್ತಿದ್ದ ಕೊಲೆ ಮಾಟ ಜಾರತ್ವ ಕಳ್ಳತನ ಇವುಗಳೊಳಗೆ ಒಂದನ್ನೂ ಬಿಟ್ಟು ಮಾನಸಾಂತರ ಮಾಡಿಕೊಳ್ಳಲಿಲ್ಲ.</blockquote>
@@ -1060,25 +1127,27 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಹಾಗಾಗಿ ಕ್ರಿಸ್ತ ಮೇಘಗಳ ಮೇಲೆ ಬರೋದನ್ನ ನೋಡಿದಾಗ ಅವರು ಎದೆ ಬಡ್ಕೊಂಡು ಅಳೋದು ನಿಜ, ಆದ್ರೆ ಅದು "ನಾನು ತಪ್ಪು ಮಾಡಿದೆ, ಕ್ಷಮಿಸಿ" ಅನ್ನೋ ಅಳು ಅಲ್ಲ. ಅದು, "ಅಯ್ಯೋ, ಈಗ ನನ್ನ ಕಥೆ ಮುಗೀತು" ಅನ್ನೋ ಭಯದ ಅಳು.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 146</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟನೆ 6:15-17</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">15. ಇದಲ್ಲದೆ ಭೂರಾಜರೂ ಪ್ರಭುಗಳೂ ಸಹಸ್ರಾಧಿಪತಿಗಳೂ ಐಶ್ವರ್ಯವಂತರೂ ಪರಾಕ್ರಮಶಾಲಿಗಳೂ ಎಲ್ಲಾ ದಾಸರೂ ಸ್ವತಂತ್ರರೂ ಬೆಟ್ಟಗಳ ಗವಿಗಳಿಗೂ ಬಂಡೆಗಳ ಸಂದುಗಳಿಗೂ ಓಡಿಹೋಗಿ ತಮ್ಮನ್ನು ಮರೆಮಾಡಿಕೊಂಡು 16. ಬೆಟ್ಟಗಳಿಗೂ ಬಂಡೆಗಳಿಗೂ - ನಮ್ಮ ಮೇಲೆ ಬೀಳಿರಿ, ಸಿಂಹಾಸನದ ಮೇಲೆ ಕೂತಿರುವಾತನ ಮುಖಕ್ಕೂ ಯಜ್ಞದ ಕುರಿಯಾದಾತನ ಕೋಪಕ್ಕೂ ನಮ್ಮನ್ನು ಮರೆಮಾಡಿರಿ; 17. ಅವರ ಕೋಪವು ಕಾಣಿಸುವ ಮಹಾದಿನ ಬಂದದೆ; ಅದರ ಮುಂದೆ ನಿಲ್ಲುವದಕ್ಕೆ ಯಾರು ಶಕ್ತರು ಎಂದು ಹೇಳಿದರು.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದರಲ್ಲೂ ಅದೇ ಚಿತ್ರಣ ನೋಡೋಕೆ ಸಿಗುತ್ತೆ. ಭೂಮಿಯಲ್ಲಿರೋ ರಾಜರು, ದೊಡ್ಡವರು, ಶ್ರೀಮಂತರು ಎಲ್ಲರೂ ಬೆಟ್ಟಗಳ ಗುಹೆಗಳಲ್ಲಿ ಹೋಗಿ ಬಚ್ಚಿಟ್ಟುಕೊಂಡು, "ನಮ್ಮ ಮೇಲೆ ಬೀಳಿ, ಕುರಿಮರಿಯ ಕೋಪದಿಂದ ನಮ್ಮನ್ನ ಬಚ್ಚಿಡಿ" ಅಂತ ಕೂಗ್ತಾರೆ. ಅದು ಭಯದಿಂದ ಹಾಗೆ ಹೇಳೋದು, ಅದು ಪಶ್ಚಾತ್ತಾಪ ಅಲ್ಲ ಅನ್ನೋದು ಇದರ ಅರ್ಥ.</p>
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 105</span></p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 147</span></p>
 <h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">"ಹೌದು, ಆಮೆನ್"</h3>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈ ವಚನದ ಕೊನೇಲಿ, "ಹೌದು, ಆಮೆನ್" ಅಂತ ಬರುತ್ತೆ. ಇದು ಎರಡು ಭಾಷೆ ಒಟ್ಟಿಗೆ ಸೇರಿಸಿ ಬರ್ದಿರೋದು. "ಹೌದು" ಅನ್ನೋದು Greekನ ಪದ Nai (ναι) ಇಂದ translate ಆಗಿದೆ. ಮತ್ತೆ "ಆಮೆನ್" ಅನ್ನೋದು Hebrew ಪದ. ಎರಡೂ ಒಪ್ಪಿಗೆ ಹೇಳೋ ಪದಗಳು, ಹಾಗಾಗಿ ಒಟ್ಟಿಗೆ ಬಂದಾಗ "ನಿಜ, ನಿಜ, ಹಾಗೇ ಆಗ್ಲಿ" ಅಂತ ಬಲವಾಗಿ ಒತ್ತು ಕೊಡೊ ರೀತಿಲಿ ಹೇಳಿರೋದು. ಇದು ಕ್ರಿಸ್ತನನ್ನ ನೋಡಿ "ಎದೆ ಬಡ್ಕೊಳ್ಳೋ, ಗೋಳಾಡೋ" ಜನ ಹೇಳೋ ಮಾತಲ್ಲ. ಇದು ಪ್ರಕಟಣೆ ಗ್ರಂಥಾನ ಬರೀತಿರೋ ಯೋಹಾನ ಜೊತೆಗೆ ಇದನ್ನ ಓದೋ ವಿಶ್ವಾಸಿಗಳು (believers), ಕ್ರಿಸ್ತನ ಎರಡನೇ ಬಹಿರಂಗ ಬರೋಣಕ್ಕೆ ಕೊಡುವಂತ ಉತ್ತರ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 148</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟನೆ 22:20</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">20. ಈ ವಿಷಯಗಳಲ್ಲಿ ಸಾಕ್ಷಿಹೇಳುವವನು - ನಿಜವಾಗಿ ಬೇಗ ಬರುತ್ತೇನೆ ಎಂದು ಹೇಳುತ್ತಾನೆ. ಹಾಗೆಯೇ ಆಗಲಿ; ಕರ್ತನಾದ ಯೇಸುವೇ, ಬಾ.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲೂ ಕೂಡ "ಹೌದು, ನಾನು ಬೇಗ ಬರ್ತೀನಿ" ಅಂತ ಕ್ರಿಸ್ತ ಹೇಳ್ತಾರೆ, ಯೋಹಾನ ಅದಕ್ಕೆ, "ಆಮೆನ್, ಕರ್ತನಾದ ಯೇಸುವೇ, ಬಾ" ಅಂತ ಉತ್ತರಿಸ್ತಾನೆ. ಇದು ನಂಬಿಕೆಯಿಂದ ಕಾಯ್ತಿರೋ ಒಬ್ಬ ಭಕ್ತ ಕೊಡೊ ಉತ್ತರ.</p>
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 106</span></p>
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 149</span></p>
 <h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">ಅವಮಾನದಿಂದ ಮಹಿಮೆಗೆ</h3>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕೊನೇಲಿ ಒಂದು ವ್ಯತ್ಯಾಸ ನೋಡೋಣ. ಕ್ರಿಸ್ತ ಮೊದಲನೇ ಸಲ ಬಂದಾಗ ತಮ್ಮನ್ನ ತಾವೇ ಬಲಿ ಅರ್ಪಿಸಿಕೊಳ್ಳೋಕೆ ಬಂದ್ರು, ಆದ್ರೆ ಎರಡನೇ ಸಲ ಸಂಹಾರ ಮಾಡೋಕೆ ಬರ್ತಾರೆ. ಮೊದಲ ಸಲ ಸೇವೆ ಮಾಡೋಕೆ ಬಂದ್ರು, ಈ ಸಲ ಸೇವೆ ಮಾಡಿಸ್ಕೊಳ್ಳೋಕೆ ಬರ್ತಾರೆ. ಮೊದಲ ಸಲ ಕೃಪೆ ತಂದ್ರು, ಈ ಸಲ ನ್ಯಾಯ ತರ್ತಾರೆ. ಮೊದಲ ಸಲ ತಪ್ಪಿಹೋದವರನ್ನ ಹುಡುಕಿ ರಕ್ಷಿಸೋಕೆ ಬಂದ್ರು, ಈ ಸಲ ತಮ್ಮ ಶತ್ರುಗಳನ್ನ ಹುಡುಕಿ ನಾಶ ಮಾಡೋಕೆ ಬರ್ತಾರೆ.</p>
@@ -1087,10 +1156,11 @@
 
 <hr style="border:0; border-top:2px solid #190be1; margin:28px 0;" />
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 107</span></p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 150</span></p>
 <h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">ಪ್ರಕಟಣೆ 1:8 - ಆತನ ಬರೋಣದ ಖಚಿತತೆ</h3>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 151</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟನೆ 1:8</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">8. ನಾನು ಆದಿಯೂ ಅಂತವೂ ವರ್ತಮಾನ ಭೂತ ಭವಿಷ್ಯತ್ಕಾಲಗಳಲ್ಲಿರುವವನೂ ಸರ್ವಶಕ್ತನೂ ಆಗಿದ್ದೇನೆ ಎಂದು ದೇವರಾದ ಕರ್ತನು ಹೇಳುತ್ತಾನೆ.</blockquote>
@@ -1099,22 +1169,24 @@
 
 <hr style="border:0; border-top:2px solid #190be1; margin:28px 0;" />
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 108</span></p>
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 152</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಈ ವಚನ ಇಲ್ಲಿ ಯಾಕಿದೆ?</h4>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">7ನೇ ವಚನದಲ್ಲಿ ಯೋಹಾನ  ಕ್ರಿಸ್ತ ಮೇಘಗಳ ಜೊತೆ ಬರ್ತಾರೇ ಅಂತ, ಮತ್ತೆ ಎಲ್ಲರ ಕಣ್ಣು ಆತನನ್ನ ನೋಡುತ್ತೆ ಅಂದ. ಇದನ್ನ ಕೇಳಿದ ಕೆಲವರಿಗೆ, "ಇದು ನಿಜವಾಗ್ಲೂ ಆಗುತ್ತಾ? ಏನಾದ್ರೂ ಅಡ್ಡಿಯಾಗಿ ಇದು ನಿಂತುಹೋದ್ರೆ?" ಅನ್ನೋ ಸಂದೇಹ ಬರಬಹುದು. ಅದಕ್ಕೇ 8ನೇ ವಚನದಲ್ಲಿ ಕ್ರಿಸ್ತಾನೆ ಮಾತಾಡಿ, "ಇದನ್ನ ಸ್ವತಃ ತಾವೇ ನಡೆಸ್ತೀನಿ" ಅಂತ ಅವರ ಪರಿಚಯ ಕೊಡ್ತಾರೆ.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈ ವಚನದಲ್ಲಿ ಮಾತಾಡೋದು "ದೇವರಾದ ಕರ್ತನು" ಅಂತ ವಚನ ಹೇಳುತ್ತೆ. ಮತ್ತೆ "ಆಲ್ಫಾ ಮತ್ತೆ ಓಮೆಗಾ" ಅನ್ನೋ ಬಿರುದನ್ನ ಪ್ರಕಟನೆ 22:13ರಲ್ಲಿ ಕ್ರಿಸ್ತ ತನ್ನ ಬಗ್ಗೆ ತಾನೇ ಬಳಸೋದನ್ನ ನೋಡ್ತೀವಿ.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 153</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟನೆ 22:13</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">13. ನಾನೇ ಆದಿಯೂ ಅಂತವೂ ಮೊದಲನೆಯವನೂ ಕಡೆಯವನೂ ಪ್ರಾರಂಭವೂ ಸಮಾಪ್ತಿಯೂ ಆಗಿದ್ದೇನೆ.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 154</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">"ಆಲ್ಫಾ" ಅಂದ್ರೆ ಗ್ರೀಕ್ ವರ್ಣಮಾಲೆಯ ಮೊದಲ ಅಕ್ಷರ, "ಓಮೆಗಾ" ಕೊನೆಯ ಅಕ್ಷರ. ನಮ್ಮ ಕನ್ನಡದಲ್ಲಿ ಹೇಳೋದಾದ್ರೆ "ಅ ದಿಂದ ಳ ವರೆಗೆ" ಅಂತ ಹೇಳಿದ ಹಾಗೆ. ಇದರ ಅರ್ಥ ಆದಿಯೂ ಅಂತ್ಯವೂ, ಎಲ್ಲಾ ಸಂಗತಿಗಳ ಶುರು ಮತ್ತೆ ಮುಕ್ತಾಯ ಆತನ ಕೈಯಲ್ಲೇ ಇದೆ ಅನ್ನೋ ಅರ್ಥ. ಇದನ್ನ ಇನ್ನೂ ಸ್ಪಷ್ಟಪಡಿಸೋಕೆ ಮೂರು ಗುಣಗಳನ್ನ ಒಂದೊಂದಾಗಿ ನೋಡೋಣ.</p>
 
 <hr style="border:0; border-top:2px solid #190be1; margin:28px 0;" />
 
-<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 109</span></p>
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 155</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಗುಣ 1: ಸರ್ವಜ್ಞತ್ವ (Omniscience) - "ಆಲ್ಫಾ ಮತ್ತೆ ಓಮೆಗಾ"</h4>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈಗ ಇಂಗ್ಲಿಷ್‌ ವರ್ಣಮಾಲೆನಲ್ಲಿ 26 ಅಕ್ಷರ ಇದೆ, ಕನ್ನಡದಲ್ಲಿ 49 ಅಕ್ಷರಗಳಿವೆ. ಇಷ್ಟೇ ಅಕ್ಷರಗಳಿಂದ ಲೆಕ್ಕ ಇಲ್ದೆ ಇರೋಷ್ಟು ಪದಗಳನ್ನ, ವಾಕ್ಯಗಳನ್ನ, ಪುಸ್ತಕಗಳನ್ನ ಮಾಡಿ ಎಲ್ಲಾ ಜ್ಞಾನನ ಬರೆದಿಡಬಹುದು. ವರ್ಣಮಾಲೆ ಹೊರಗೆ ಇರೋ ಯಾವ symbols ನಮಗೆ ಅರ್ಥ ಆಗಲ್ಲ. ಅಂದ್ರೆ ನಮಗೆ ಅರ್ಥ ಆಗೋ ಎಲ್ಲಾ ಜ್ಞಾನ ಈ ವರ್ಣಮಾಲೆಯ ಒಳಗೇ ಇದೆ ಅಂತ ಆಯಿತು. ದೇವರು "ನಾನೇ ಆಲ್ಫಾ ಮತ್ತೆ ಓಮೆಗಾ" ಅಂದ್ರೆ, "ಎಲ್ಲಾ ಜ್ಞಾನ ನನ್ನೊಳಗಿದೆ, ನನಗೆ ಗೊತ್ತಿಲ್ಲದ್ದು ಯಾವುದೂ ಇಲ್ಲ" ಅಂತ ಹೇಳ್ತಿರೋದು. ಅದಿಕ್ಕೆ ಕ್ರಿಸ್ತ ತಮನ್ನಾ ತಾವು Omniscient ಅಂತ ಕರೆದುಕೊಳ್ತಿದ್ದಾರೆ.</p>
@@ -1125,6 +1197,7 @@
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">5. ನಮ್ಮ ಕರ್ತನು ದೊಡ್ಡವನೂ ಪರಾಕ್ರವಿುಯೂ ಆಗಿದ್ದಾನೆ; ಆತನ ಜ್ಞಾನವು ಅಪರಿವಿುತವಾಗಿದೆ.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 156</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಗುಣ 2: ಸರ್ವವ್ಯಾಪಿತ್ವ (Omnipresence) - "ಇದ್ದಾತನೂ, ಇರುವಾತನು, ಬರುವಾತನು"</h4>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎರಡನೇ ಗುಣ ಅಂದ್ರೆ ದೇವರ ಉಪಸ್ಥಿತಿ. ಇಲ್ಲಿ "ನಾನು ಅಲ್ಲಿದ್ದೆ, ಇಲ್ಲಿದ್ದೀನಿ, ಇನ್ನೊಂದು ಕಡೆ ಇರ್ತೀನಿ" ಅಂತ ಜಾಗದ ಲೆಕ್ಕ ಹೇಳ್ತಿಲ್ಲ. "ನಾನಿದ್ದೆ, ನಾನಿದ್ದೀನಿ, ನಾನಿರ್ತೀನಿ" ಅಂತ ಕಾಲದ ಲೆಕ್ಕ ಹೇಳ್ತಿದ್ದಾರೆ. ಅಂದ್ರೆ ಭೂತಕಾಲದಲ್ಲೂ ಆತನು ಅಲ್ಲಿದ್ದ, ಇವತ್ತೂ ಇದ್ದಾನೆ, ಭವಿಷ್ಯದಲ್ಲೂ ಇರ್ತಾನೆ. ಆ ಮೂರು ಕಾಲದ ಮೇಲೂ ಆತನಿಗೆ ಅಧಿಕಾರ ಇದೆ. ಇದೆ ಆ ವಚನದಲ್ಲಿ ಹೇಳ್ತಿರೋ "ವರ್ತಮಾನ ಭೂತ ಭವಿಷ್ಯತ್ಕಾಲಗಳಲ್ಲಿರುವವನು" ಅನ್ನೋ ಮಾತಿನ ಅರ್ಥ.</p>
@@ -1135,15 +1208,18 @@
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">7. ನಾನು ನಿನ್ನ ಆತ್ಮಕ್ಕೆ ತಪ್ಪಿಸಿಕೊಳ್ಳುವಂತೆ ಎಲ್ಲಿಗೆ ಹೋಗಲಿ? ನಿನ್ನ ಕಣ್ಣಿಗೆ ಮರೆಯಾಗುವಂತೆ ಎಲ್ಲಿಗೆ ಓಡಲಿ? 8. ಮೇಲಣ ಲೋಕಕ್ಕೆ ಏರಿಹೋದರೆ ಅಲ್ಲಿ ನೀನಿರುತ್ತೀ; ಪಾತಾಳಕ್ಕೆ ಹೋಗಿ ಮಲಗಿಕೊಂಡೇನಂದರೆ ಅಲ್ಲಿಯೂ ನೀನಿರುವಿ. 9. ಅರುಣನ ರೆಕ್ಕೆಗಳನ್ನು ಕಟ್ಟಿಕೊಂಡು ಹಾರಿಹೋಗಿ ಸಮುದ್ರದ ಕಟ್ಟಕಡೆಯಲ್ಲಿ ವಾಸಮಾಡೇನಂದರೆ 10. ಅಲ್ಲಿಯೂ ನಿನ್ನ ಕೈ ನನ್ನನ್ನು ನಡಿಸುವದು; ನಿನ್ನ ಬಲಗೈ ನನ್ನನ್ನು ಹಿಡಿದಿರುವದು.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 157</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">ಗುಣ 3: ಸರ್ವಶಕ್ತಿ - "ಸರ್ವಶಕ್ತನು" (The Almighty)</h4>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಮೂರನೇ ಗುಣ ದೇವರ ಶಕ್ತಿ. ವಚನದ ಕೊನೇಲಿ "ಸರ್ವಶಕ್ತನು" ಅಂತ ಹೇಳುತ್ತೆ. Greekನಲ್ಲಿ ಇದು pantokratōr (παντοκράτωρ), ಅಂದ್ರೆ ಎಲ್ಲದರ ಮೇಲೆ ಅಧಿಕಾರ ಇರೋನು.</p> 
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎಲ್ಲಾ ಗೊತ್ತಿದ್ದು, ಎಲ್ಲಾ ಕಡೆ ಇದ್ದೂ, ಶಕ್ತೀನೇ ಇಲ್ಲ ಅಂದ್ರೆ ಏನು ಪ್ರಯೋಜನ? ತನಗೆ ತಿಳಿದಿರೋದ ಮೇಲೆ control ಮಾಡೋ ಶಕ್ತಿ ಇರಬೇಕಲ್ವಾ. ಯಾರಾದ್ರೂ, "ಆತನಿಗಿಂತ ಬಲವಾದವನು ಯಾರಾದ್ರೂ ಬಂದು ಈ ಯೋಜನೆನ ಕೆಡವಬಹುದು" ಅಂತೇನಾದ್ರೂ ಹೇಳಿದ್ರೆ, ಆತನಿಗಿಂತ ಶಕ್ತಿಶಾಲಿ ಯಾರೂ ಇಲ್ಲ ಅಂತ ಹೇಳ್ಬೇಕು.</p>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 158</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೆರೆಮೀಯ 32:17</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">17. ಎಲೈ, ಕರ್ತನಾದ ಯೆಹೋವನೇ! ಆಹಾ, ನೀನು ಭುಜವನ್ನೆತ್ತಿ ನಿನ್ನ ಮಹಾ ಶಕ್ತಿಯಿಂದ ಭೂಮ್ಯಾಕಾಶಗಳನ್ನು ಸೃಷ್ಟಿಸಿದ್ದೀ; ಯಾವ ಕಾರ್ಯವೂ ನಿನಗೆ ಅಸಾಧ್ಯವಲ್ಲ.</blockquote>
 
+<p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 159</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">So ಈ ಮೂರೂ ಗುಣಗಳನ್ನ ಒಟ್ಟಿಗೆ ನೋಡಿದ್ರೆ. ಆತನಿಗೆ ಎಲ್ಲವು ಗೊತ್ತಿದೆ, ಹಾಗಾಗಿ ಅಚ್ಚರಿ ಆಗಬೇಕಿಲ್ಲ. ಆತನು ಎಲ್ಲಾ ಕಾಲದಲ್ಲಿ ಎಲ್ಲೆಡೆ ಇದ್ದಾನೆ, ಹಾಗಾಗಿ ತಪ್ಪಿಸಿಕೊಳ್ಳೋಕೆ ಜಾಗ, ಮತ್ತೆ ಕಾಲ ಇಲ್ಲ. ಆತನು ಸರ್ವಶಕ್ತನು, ಹಾಗಾಗಿ ಯಾರೂ ಆತನನ್ನ ತಡೆಯೋಕಾಗಲ್ಲ.</p>
 </div>
