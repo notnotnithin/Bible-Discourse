@@ -128,7 +128,7 @@
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 14</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈಗ ಉದಾಹರಣೆಗೆ, ಮೆಶ್ಶಾಯ ಕನ್ಯೆಯಿಂದ (virgin) ಹುಟ್ತಾರೆ ಅಂತ ಹೇಳ್ತಾರೆ. ಅದನ್ನ ನಾವು ಯೆಶಾಯ 7:14ರಲ್ಲಿ ನೋಡ್ತೀವಿ, ಯೇಸು ಹಾಗೇ ಹುಟ್ಟಿದ್ರು ಕೂಡ.</p>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ಇದರಿಂದ ಕರ್ತನು ತಾನೇ ನಿಮಗೆ ಒಂದು ಗುರುತನ್ನು ಕೊಡುವನು. ಇಗೋ, ಒಬ್ಬ ಕನ್ನಿಕೆಯು ಗರ್ಭಿಣಿಯಾಗಿ ಮಗನನ್ನು ಹಡೆದು ಅವನಿಗೆ ಇಮ್ಮಾನುವೇಲ್ ಎಂದು ಹೆಸರಿಡುವಳು.</blockquote>
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">14. ಇದರಿಂದ ಕರ್ತನು ತಾನೇ ನಿಮಗೆ ಒಂದು ಗುರುತನ್ನು ಕೊಡುವನು. ಇಗೋ, ಒಬ್ಬ ಕನ್ನಿಕೆಯು ಗರ್ಭಿಣಿಯಾಗಿ ಮಗನನ್ನು ಹಡೆದು ಅವನಿಗೆ ಇಮ್ಮಾನುವೇಲ್ ಎಂದು ಹೆಸರಿಡುವಳು.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದು ಮತ್ತಾಯ 1:22-23ರಲ್ಲಿ ಕೂಡ ದಾಖಲಾಗಿದೆ.</p>
 
@@ -614,21 +614,29 @@
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;"><b>ಭೂತಕಾಲ:</b> ಕ್ರಿಸ್ತ ಪ್ರೀತಿಸಿ ತಮ್ಮನ್ನ ತಾವೇ ನಮ್ಮ ಪಾಪಕ್ಕೊಸ್ಕರ ಸತ್ತರು ಅಂತಾರೆ. ಅದನ್ನ ನಾವು ವಚನ ಎಫೆಸದವರಿಗೆ ಬರೆದ ಪತ್ರಿಕೆ 5:25ರಲ್ಲಿ ನೋಡ್ತೀವಿ.</p>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ಎಫೆಸದವರಿಗೆ ಬರೆದ ಪತ್ರಿಕೆ 5:25 – </blockquote>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎಫೆಸದವರಿಗೆ 5:25</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">25. ಪುರುಷರೇ, ಕ್ರಿಸ್ತನು ಸಭೆಯನ್ನು ಪ್ರೀತಿಸಿದ ಪ್ರಕಾರವೇ ನಿಮ್ಮನಿಮ್ಮ ಹೆಂಡತಿಯರನ್ನು ಪ್ರೀತಿಸಿರಿ.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲಿ "ಪ್ರೀತಿಸಿದ" ಮತ್ತೆ "ಒಪ್ಪಿಸಿಕೊಟ್ಟನು" ಎರಡೂ ಭೂತಕಾಲದಲ್ಲಿದೆ (past tense). ಅಂದ್ರೆ ಶಿಲುಬೆ ಮೇಲೆ ಅವರ ಪ್ರಾಣ ಕೊಟ್ಟಿದ್ದು  ಒಂದು ಸಲ ನಡೆದು ಮುಗಿದು ಹೋಗಿರೋ ಘಟನೆ. ಅದನ್ನ ಮತ್ತೆ ಮತ್ತೆ ಮಾಡ್ಬೇಕಾಗಿಲ್ಲ. ಅದಕ್ಕೇ ಪ್ರಕಟಣೆ 1:5ರಲ್ಲೂ "ರಕ್ತದ ಮೂಲಕ ಬಿಡಿಸಿದವನು" ಅಂತ ಭೂತಕಾಲದಲ್ಲೇ ಬರೆದಿದ್ದಾರೆ.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;"><b>ವರ್ತಮಾನಕಾಲ:</b> ಶುದ್ಧಮಾಡ್ತಾರೇ, ಮತ್ತೆ ಪೋಷಿಸ್ತಾರೇ ಅಂತ ಹೇಳ್ತಾರೆ. ಅದನ್ನ ನಾವು ವಚನ ಎಫೆಸದವರಿಗೆ ಬರೆದ ಪತ್ರಿಕೆ 5:26 ಮತ್ತೆ 5:29ರಲ್ಲಿ ನೋಡ್ತೀವಿ.</p>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ಎಫೆಸದವರಿಗೆ ಬರೆದ ಪತ್ರಿಕೆ 5:26 – </blockquote>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎಫೆಸದವರಿಗೆ 5:26</p>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ಎಫೆಸದವರಿಗೆ ಬರೆದ ಪತ್ರಿಕೆ 5:29 – </blockquote>
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">26. ಆತನು ಅದನ್ನು ಪ್ರತಿಷ್ಠೆಪಡಿಸುವದಕ್ಕಾಗಿ ತನ್ನನ್ನು ಒಪ್ಪಿಸಿಕೊಟ್ಟನು.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎಫೆಸದವರಿಗೆ 5:29</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">29. ಯಾರೂ ಎಂದೂ ಸ್ವಶರೀರವನ್ನು ಹಗೆಮಾಡಿದ್ದಿಲ್ಲ; ಎಲ್ಲರೂ ತಮ್ಮ ಶರೀರಗಳನ್ನು ಪೋಷಿಸಿ ಸಂರಕ್ಷಿಸುತ್ತಾರೆ.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಶಿಲುಬೆ ಮೇಲೆ ಕೆಲಸ ಮುಗಿದ ಮೇಲೆ ಕ್ರಿಸ್ತ ಸುಮ್ಮನಾಗಲಿಲ್ಲ. ವಚನ 29ರಲ್ಲಿ ಹೇಳೋ ಹಾಗೆ, ಒಬ್ಬ ಮನುಷ್ಯ ಹೇಗೆ ಅವನ ಶರೀರಕ್ಕೆ ಊಟ ಕೊಟ್ಟು, ಆರೈಕೆ ಮಾಡ್ಕೊತಾನಲ್ಲ, ಅದೇ ರೀತಿಲಿ ಕ್ರಿಸ್ತ ಕೂಡ ಅವರ ಸಭೆನ ದಿನಾ ಪೋಷಿಸ್ತಾರೇ, ಜೋಪಾನ ಮಾಡ್ತಾರೇ ಅಂತ ಅರ್ಥ. ವಚನ 26ರಲ್ಲಿ ಹೇಳಿರೋ "ಪ್ರತಿಷ್ಠೆ" (ಪವಿತ್ರ ಮಾಡೋದು) ಅನ್ನೋ ಪದ ಕೂಡ ಅವನ  ಉದೇಶಾನೇ ಆಗಿದೆ. ವಾಕ್ಯಗಳ ಮೂಲಕ ಕ್ರಮೇಣವಾಗಿ ನಮ್ಮನ್ನ ಬದಲಾಯಿಸ್ತಾ, ಶುದ್ಧ ಮಾಡ್ತಾ ಬರ್ತಾರೆ. ಅಂದ್ರೆ ಮೊದಲು ಭೂತಕಾಲದಲ್ಲಿ ಅದು ಪ್ರೀತಿಯಿಂದ ಶುರು ಆಗಿದ್ದು ಈಗ ಕಾಳಜಿ ಆಗಿ ಮುಂದುವರಿಯುತ್ತೆ.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;"><b>ಭವಿಷ್ಯತ್ಕಾಲ:</b> ನಮ್ಮನ್ನ ಮಹಿಮೆಲಿ ಅವನ ಮುಂದೆ ನಿಲ್ಲಿಸ್ತಾನೆ ಅಂತಾರೆ. ಅದನ್ನ ನಾವು ವಚನ ಎಫೆಸದವರಿಗೆ ಬರೆದ ಪತ್ರಿಕೆ 5:27ರಲ್ಲಿ ನೋಡ್ತೀವಿ.</p>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ಎಫೆಸದವರಿಗೆ ಬರೆದ ಪತ್ರಿಕೆ 5:27 – </blockquote>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎಫೆಸದವರಿಗೆ 5:27</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">27. ಅದನ್ನು ಕಳಂಕ ಸುಕ್ಕು ಮುಂತಾದ್ದೊಂದೂ ಇಲ್ಲದ ಕನ್ನಿಕೆಯೋ ಎಂಬಂತೆ ಪರಿಶುದ್ಧವೂ ನಿರ್ದೋಷವೂ ಮಹಿಮೆಯುಳ್ಳದ್ದೂ ಆಗಿರುವ ಸಭೆಯನ್ನಾಗಿ ತನ್ನೆದುರಿನಲ್ಲಿ ನಿಲ್ಲಿಸಿಕೊಳ್ಳಬೇಕೆಂದು ವಾಕ್ಯೋಪದೇಶ ಸಹಿತವಾದ ಜಲಸ್ನಾನವನ್ನು ಮಾಡಿಸಿ ಶುದ್ಧಮಾಡಿದನು.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲಿ ಕ್ರಿಸ್ತನ ಕೊನೆ ಗುರಿ ಕಾಣ್ಸುತ್ತೆ. ಸಭೆ ಮೇಲೆ ಒಂದು ಕಲೆ, ಅಥವಾ ಸುಕ್ಕು (without a spot or a wrinkle) ಇಲ್ಲದೇನೆ ಪವಿತ್ರವಾಗಿ ಇದ್ದು, ಮಹಿಮೆಲಿ ಆತನ ಮುಂದೆ ನಿಲ್ಲಬೇಕು ಅನ್ನೋದು ಅವರ ಗುರಿ. ಇದು ಒಬ್ಬ ಮದುಮಗಳು ಅವಳ ಮದುಮಗನ ಮುಂದೆ ನಿಲ್ಲೋ ಚಿತ್ರಣ. ಪ್ರಕಟನೆ 19ರಲ್ಲೂ ಕೂಡ ನಮಗೆ ಇದೇ ಚಿತ್ರಣ ಕುರಿಮರಿಯ ವಿವಾಹದ ರೂಪದಲ್ಲಿ ಮತ್ತೆ ಬರುತ್ತೆ. ಅಂದ್ರೆ ಕ್ರಿಸ್ತನ ಪ್ರೀತಿ ಮಧ್ಯದಲ್ಲೇ ನಿಂತುಹೋಗೋ ಅಂತದ್ದಲ್ಲ, ಅದು ಕೊನೆತನಕ ಕೈ ಹಿಡಿದು ಕರ್ಕೊಂಡು ಹೋಗೋವಂತದ್ದು.</p>
 
@@ -638,7 +646,7 @@
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">1. ಪಸ್ಕಹಬ್ಬದ ಮುಂದೆ ಯೇಸು ತಾನು ಈ ಲೋಕವನ್ನು ಬಿಟ್ಟು ತಂದೆಯ ಬಳಿಗೆ ಹೋಗಬೇಕಾದ ಕಾಲ ಬಂತೆಂದು ತಿಳುಕೊಂಡು ಲೋಕದಲ್ಲಿರುವ ತನ್ನವರನ್ನು ಪ್ರೀತಿಸಿ ಪರಿಪೂರ್ಣವಾಗಿ ಅವರನ್ನು ಪ್ರೀತಿಸುತ್ತಾ ಬಂದನು.</blockquote>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ರೋಮಾಪುರದವರಿಗೆ ಬರೆದ ಪತ್ರಿಕೆ 8:38-39</p>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ರೋಮಾಪುರದವರಿಗೆ 8:38-39</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">38. ಹೇಗಂದರೆ ಮರಣವಾಗಲಿ ಜೀವವಾಗಲಿ ದೇವದೂತರಾಗಲಿ ದುರಾತ್ಮಗಳಾಗಲಿ ಈಗಿನ ಸಂಗತಿಗಳಾಗಲಿ ಮುಂದಣ ಸಂಗತಿಗಳಾಗಲಿ 39. ಮಹತ್ವಗಳಾಗಲಿ ಮೇಲಣ ಲೋಕವಾಗಲಿ ಕೆಳಗಣ ಲೋಕವಾಗಲಿ ಬೇರೆ ಯಾವ ಸೃಷ್ಟಿಯಾಗಲಿ ನಮ್ಮನ್ನು ನಮ್ಮ ಕರ್ತನಾದ ಯೇಸು ಕ್ರಿಸ್ತನಲ್ಲಿ ತೋರಿಬಂದ ದೇವರ ಪ್ರೀತಿಯಿಂದ ಅಗಲಿಸಲಾರವೆಂದು ನನಗೆ ನಿಶ್ಚಯ ಉಂಟು.</blockquote>
 
