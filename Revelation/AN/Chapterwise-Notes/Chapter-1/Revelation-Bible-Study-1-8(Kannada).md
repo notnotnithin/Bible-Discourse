@@ -1228,7 +1228,9 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">4. ಯೆರೂಸಲೇವಿುಗೆ ಮೂಡಲಲ್ಲಿ ಎದುರಾಗಿರುವ ಎಣ್ಣೆಯ ಮರಗಳ ಗುಡ್ಡದ ಮೇಲೆ ಆತನ ಪಾದಗಳು ನಿಂತಿರಲು ಆ ಗುಡ್ಡವು ಮೂಡಲಿಂದ ಪಡುವಲಿಗೆ ಉದ್ದಕ್ಕೂ ಸೀಳಿಹೋಗಿ ಮಧ್ಯದಲ್ಲಿ ದೊಡ್ಡ ಡೊಂಗರವಾಗುವದು; ಗುಡ್ಡದ ಅರ್ಧಭಾಗವು ಬಡಗಲಿಗೆ, ಅರ್ಧಭಾಗವು ತೆಂಕಲಿಗೆ ಸರಿದುಕೊಳ್ಳುವದು.</blockquote>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ಅಪೊಸ್ತಲರ ಕೃತ್ಯಗಳು 1:11-12 – </blockquote>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅಪೊಸ್ತಲರ ಕೃತ್ಯಗಳು 1:11-12</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">11. ಗಲಿಲಾಯದವರೇ, ನೀವು ಯಾಕೆ ಆಕಾಶದ ಕಡೆಗೆ ನೋಡುತ್ತಾ ನಿಂತಿದ್ದೀರಿ? ನಿಮ್ಮ ಬಳಿಯಿಂದ ಆಕಾಶದೊಳಕ್ಕೆ ಸೇರಿಸಲ್ಪಟ್ಟಿರುವ ಈ ಯೇಸು ಯಾವ ರೀತಿಯಲ್ಲಿ ಆಕಾಶದೊಳಕ್ಕೆ ಹೋಗಿರುವದನ್ನು ನೀವು ಕಂಡಿರೋ ಅದೇ ರೀತಿಯಲ್ಲಿ ಬರುವನು ಎಂದು ಹೇಳಿದರು. 12. ಆಗ ಅವರು ಎಣ್ಣೇಮರಗಳ ತೋಪು ಎನಿಸಿಕೊಳ್ಳುವ ಗುಡ್ಡದಿಂದ ಯೆರೂಸಲೇವಿುಗೆ ಹಿಂತಿರುಗಿ ಬಂದರು. ಆ ಗುಡ್ಡಕ್ಕೂ ಯೆರೂಸಲೇವಿುಗೂ ಸಬ್ಬತ್‍ದಿನದಲ್ಲಿ ಪ್ರಯಾಣಮಾಡುವಷ್ಟು ದೂರ.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದು ಮೊದಲನೇ ಬರೋಣದಲ್ಲಿ ನಡೀಲಿಲ್ಲ. ಎರಡನೇ ಬರೋಣದಲ್ಲಿ ಕ್ರಿಸ್ತನ ಪಾದಗಳು ಎಣ್ಣೆ ಮರಗಳ ಗುಡ್ಡದ ಮೇಲೆ ನಿಲ್ತವೆ. ಯೇಸು ಸ್ವರ್ಗಕ್ಕೆ ಹೋಗಿದ್ದು ಕೂಡ ಅದೇ ಗುಡ್ಡದಿಂದ. ಆಗ ದೂತರು, "ಹೇಗೆ ಹೋದ್ರೋ ಹಾಗೇ ಬರ್ತಾರೆ" ಅಂತ ಹೇಳಿದ್ರು.</p>
 
@@ -1276,7 +1278,9 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪೇತ್ರ ಇಲ್ಲಿ ಹೇಳೋದು, ಕೊನೇ ದಿನಗಳಲ್ಲಿ ಕೆಲವರು ಹಾಸ್ಯ ಮಾಡ್ತಾರೆ ಅಂತ. "ಕ್ರಿಸ್ತ ಬರ್ತಾನೆ ಅಂದ್ರಲ್ಲ, ನಮ್ಮ ತಾತ ಮುತ್ತಾತ ಸತ್ತಾಗಿಂದ ಎಲ್ಲಾ ಹಾಗೇ ಇದೆ, ಏನೂ ಬದಲಾಗಿಲ್ಲ" ಅಂತಾರೆ. ಅಂದ್ರೆ ಇಷ್ಟು ದಿನ ಬರಲಿಲ್ಲ ಅಂದ್ರೆ ಬರೋದೇ ಇಲ್ಲ ಅನ್ನೋ ವಾದ.</p>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">2 ಪೇತ್ರ 3:9 – </blockquote>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">2 ಪೇತ್ರ 3:9</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">9. ಕರ್ತನು ತನ್ನ ವಾಗ್ದಾನವನ್ನು ನೆರವೇರಿಸುವದಕ್ಕೆ ತಡಮಾಡುತ್ತಾನೆಂಬದಾಗಿ ಕೆಲವರು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ ಪ್ರಕಾರ ಆತನು ತಡಮಾಡುವವನಲ್ಲ. ಯಾವನಾದರೂ ನಾಶವಾಗುವದರಲ್ಲಿ ಆತನು ಇಷ್ಟಪಡದೆ ಎಲ್ಲರೂ ತನ್ನ ಕಡೆಗೆ ತಿರುಗಿಕೊಳ್ಳಬೇಕೆಂದು ಅಪೇಕ್ಷಿಸುವವನಾಗಿದ್ದು ನಿಮ್ಮ ವಿಷಯದಲ್ಲಿ ದೀರ್ಘಶಾಂತಿಯುಳ್ಳವನಾಗಿದ್ದಾನೆ.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಹಾಗಾದ್ರೆ ತಡ ಯಾಕೆ ಆಗ್ತಿದೆ? ಕ್ರಿಸ್ತ ಮರೆತಿಲ್ಲ, ತಡ ಮಾಡ್ತಿಲ್ಲ. ಯಾರೂ ನಾಶ ಆಗ್ಬಾರ್ದು, ಎಲ್ಲರೂ ಪಶ್ಚಾತ್ತಾಪ ಪಡ್ಬೇಕು ಅಂತ ದೇವರು ತಾಳ್ಮೆಯಿಂದ ಕಾಯ್ತಿದ್ದಾರೆ. ಅಂದ್ರೆ ಆ ತಡ ಅನ್ನೋದು ದೇವರ ಕರುಣೆ.</p>
 
@@ -1328,7 +1332,9 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎರಡನೇ ಕಾರಣ: ಕ್ರಿಸ್ತ ಹೇಳಿರೋ ಮಾತುಗಳು ಎರಡನೇ ಬರೋಣನ ಬೇಡ್ತಿವೆ. ಯೋಹಾನ 14ರಲ್ಲಿ ಕ್ರಿಸ್ತ ಹೇಳ್ತಾರೆ, "ನಾನು ಹೋಗ್ತೀನಿ, ನಿಮಗೆ ಸ್ಥಳ ಸಿದ್ಧ ಮಾಡೋಕೆ. ನಿಮಗೆ ಸ್ಥಳ ಸಿದ್ಧ ಮಾಡಿದ ಮೇಲೆ ತಿರುಗಿ ಬಂದು ನಿಮ್ಮನ್ನ ನನ್ನ ಹತ್ರ ಕರ್ಕೊಂಡು ಹೋಗ್ತೀನಿ, ನಾನಿರೋ ಜಾಗದಲ್ಲೇ ನೀವೂ ಇರ್ಬೇಕು" ಅಂತ. ಇಲ್ಲಿ ನಾವು ನೋಡೋ ಹಾಗೆ ಕ್ರಿಸ್ತ ಹೋಗ್ತಾರೆ, ಹೋದ್ಮೇಲೆ ವಾಪಸ್ ಬರ್ತೀನಿ ಅಂತ ಕ್ರಿಸ್ತಾನೆ ಖುದ್ದು ಮಾತು ಕೊಟ್ಟಿದ್ದಾರೆ. ಇಲ್ಲಿ ನಾವು ನೋಡ್ತಿರೋದು ರಹಸ್ಯ ಬರೋಣ ಆದರು ಕೂಡ ಇದು ಕ್ರಿಸ್ತನ ಎರಡನೇ ಬರೋಣದ ಒಂದು ಭಾಗ.</p>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">1 ಥೆಸಲೋನಿಕ 4:16-17 – </blockquote>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">1 ಥೆಸಲೋನಿಕ 4:16-17</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">16. ಪ್ರಧಾನದೂತನ ಶಬ್ದದೊಡನೆಯೂ ದೇವರ ತುತೂರಿಧ್ವನಿಯೊಡನೆಯೂ ಆಕಾಶದಿಂದ ಇಳಿದು ಬರುವನು; ಆಗ ಕ್ರಿಸ್ತನಲ್ಲಿರುವ ಸತ್ತವರು ಮೊದಲು ಎದ್ದು ಬರುವರು. 17. ಆಮೇಲೆ ಜೀವದಿಂದುಳಿದಿರುವ ನಾವು ಅಂತರಿಕ್ಷದಲ್ಲಿ ಕರ್ತನನ್ನು ಎದುರುಗೊಳ್ಳುವದಕ್ಕಾಗಿ ಅವರ ಸಂಗಡಲೇ ಮೇಘವಾಹನರಾಗಿ ಫಕ್ಕನೆ ಒಯ್ಯಲ್ಪಡುವೆವು; ಹೀಗಾಗಿ ನಾವು ಸದಾಕಾಲವೂ ಕರ್ತನ ಜೊತೆಯಲ್ಲಿರುವೆವು.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲಿ ಒಂದು ವಿಷಯ ಸ್ಪಷ್ಟ ಮಾಡ್ಕೊಳ್ಳೋಣ. ಯೋಹಾನ 14ರಲ್ಲಿ ಕ್ರಿಸ್ತ ಬಂದು ತನ್ನವರನ್ನ ಕರ್ಕೊಂಡು ಹೋಗ್ತಾರೆ, ಇದು ವಿಶ್ವಾಸಿಗಳನ್ನ ಮೇಲಕ್ಕೆ ಎತ್ಕೊಳ್ಳೋದು (rapture). ಪ್ರಕಟಣೆ 1:7ರಲ್ಲಿ ಹೇಳೋದು ಎಲ್ಲರ ಕಣ್ಣಿಗೂ ಕಾಣೋ ಮಹಿಮೆಯ ಬರೋಣ. ಈ ಪಾಠದ ದೃಷ್ಟಿಕೋನದ ಪ್ರಕಾರ ಇವೆರಡು ಒಂದೇ ಎರಡನೇ ಬರೋಣದ ಎರಡು ಹಂತಗಳು. ಮೊದಲು ತನ್ನವರನ್ನ ಕರ್ಕೊಂಡು ಹೋಗ್ತಾರೆ, ಆಮೇಲೆ ಅವರ ಜೊತೆ ಮಹಿಮೆಯಿಂದ ಭೂಮಿಗೆ ಬರ್ತಾರೆ. (ಎಲ್ಲಾ ಬೋಧಕರು ಹೀಗೆ ಎರಡು ಹಂತ ಅಂತ ತಗೊಳ್ಳಲ್ಲ.)</p>
 
@@ -1372,7 +1378,9 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 124</span></p>
 <h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">ಆತನ ಬರೋಣದ ಮಹಿಮೆ: "ಮೇಘಗಳೊಂದಿಗೆ ಬರುತ್ತಾನೆ"</h3>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ವಿಮೋಚನಕಾಂಡ 40:34-35 – </blockquote>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ವಿಮೋಚನಕಾಂಡ 40:34-35</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">34. ಆಗ ಮೇಘವು ದೇವದರ್ಶನದ ಗುಡಾರವನ್ನು ಮುಚ್ಚಿತು; ಯೆಹೋವನ ತೇಜಸ್ಸು ಗುಡಾರವನ್ನು ತುಂಬಿತು. 35. ಮೇಘವು ದೇವದರ್ಶನದ ಗುಡಾರದ ಮೇಲೆ ನೆಲೆಯಾಗಿರುವದರಿಂದಲೂ ಯೆಹೋವನ ತೇಜಸ್ಸು ಗುಡಾರದೊಳಗೆ ತುಂಬಿರುವದರಿಂದಲೂ ಮೋಶೆ ಗುಡಾರದಲ್ಲಿ ಹೋಗಲಾರದೆ ಇದ್ದನು.</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೋಹಾನ ಮುಂದುವರಿಸ್ತಾನೆ: "ಇಗೋ, ಆತನು ಮೇಘಗಳ ಜೊತೆ ಬರ್ತಿದ್ದಾನೆ." ಇದು ಸಾಮಾನ್ಯ ಮೋಡ ಅಲ್ಲ. ಇದು ಶೆಖೀನಾ (Shekinah) ಮಹಿಮೆಯ ಮೇಘ. ಹಳೆ ಒಡಂಬಡಿಕೆಲಿ ದೇವರ ಉಪಸ್ಥಿತಿ (presence) ಮೇಘದ ರೂಪದಲ್ಲಿ ಇಳಿದು ಬರ್ತಿತ್ತು. ಈಗ ಆ ಮಹಿಮೆಯ ಮೇಘದಲ್ಲಿ ಕ್ರಿಸ್ತ ಬರ್ತಾನೆ ಅಂತ ಬರೀತಾನೆ. ಆತನು ಬಂದಾಗ ಸೂರ್ಯ, ಚಂದ್ರ, ನಕ್ಷತ್ರಗಳು ಕತ್ತಲಾಗ್ತವೆ. ಯಾಕಂದ್ರೆ ಆತನ ಮಹಿಮೆಯ ಮುಂದೆ ಅವುಗಳ ಬೆಳಕು ಏನೂ ಅಲ್ಲ ಅದಿಕ್ಕೆ.</p>
 
@@ -1433,7 +1441,9 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 136</span></p>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ಅಪೊಸ್ತಲರ ಕೃತ್ಯಗಳು 2:37-38 – </blockquote>
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅಪೊಸ್ತಲರ ಕೃತ್ಯಗಳು 2:37-38</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">37. ಇದನ್ನು ಅವರು ಕೇಳಿ ಹೃದಯದಲ್ಲಿ ಅಲಗುನೆಟ್ಟಂತಾಗಿ ಪೇತ್ರನನ್ನೂ ಉಳಿದ ಅಪೊಸ್ತಲರನ್ನೂ - ಸಹೋದರರೇ, ನಾವೇನು ಮಾಡಬೇಕು ಎಂದು ಕೇಳಲು 38. ಪೇತ್ರನು ಅವರಿಗೆ - ನಿಮ್ಮ ಪಾಪಗಳು ಪರಿಹಾರವಾಗುವದಕ್ಕಾಗಿ ನಿಮ್ಮಲ್ಲಿ ಪ್ರತಿಯೊಬ್ಬರು ದೇವರ ಕಡೆಗೆ ತಿರುಗಿಕೊಂಡು ಯೇಸು ಕ್ರಿಸ್ತನ ಹೆಸರಿನ ಮೇಲೆ ದೀಕ್ಷಾಸ್ನಾನಮಾಡಿಸಿಕೊಳ್ಳಿರಿ, ಆಗ ನೀವು ಪವಿತ್ರಾತ್ಮದಾನವನ್ನು ಹೊಂದುವಿರಿ;</blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದನ್ನ ಕೇಳಿದ್ದ ತಕ್ಷಣ ಜನರ "ಹೃದಯ ಚುಚ್ಚಿದಂತಾಯ್ತು" ಅನ್ನೋದನ್ನ ನಾವು ಅಪೋಸ್ತಲರ ಕೃತ್ಯ 2:37 ರಲ್ಲಿ ನೋಡ್ತೀವಿ. ಇಲ್ಲಿ "ಚುಚ್ಚಿದಂತಾಯ್ತು" ಅನ್ನೋ ಪದನೇ ನಾವು ಜೆಕರ್ಯ 12:10ರಲ್ಲಿ ಇರೋ "ಇರಿದವರು" ಅನ್ನೋ ಮಾತಿಗೆ ಹೋಲಿಕೆ ಆಗಿದೆ. ಅವರು "ನಾವು ಏನು ಮಾಡ್ಬೇಕು?" ಅಂತ ಪೇತ್ರನ್ನ ಕೇಳ್ತಾರೆ. ಅದಕ್ಕೆ ಪೇತ್ರ ಪಶ್ಚಾತ್ತಾಪ ಪಡಿ, Baptism ತಗೊಳ್ಳಿ ಅಂತ ಹೇಳ್ತಾನೆ. ಅವತ್ತು ಸುಮಾರು ಮೂರು ಸಾವಿರ ಜನ baptism ತೊಗೊಂಡು ಕ್ರಿಸ್ತನ ಕಡೆಗೆ ತಿರುಗಿಕೊಳ್ತಾರೆ. Simple ಆಗಿ ಹೇಳ್ಬೇಕು ಅಂದ್ರೆ ಕ್ರಿಸ್ತನಲ್ಲಿ ರಕ್ಷಣೆ ಹೊಂದಿಕೊಳ್ಳೋ ನಿರ್ಧಾರ ಮಾಡ್ತಾರೆ.
 
