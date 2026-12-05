@@ -1194,28 +1194,42 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">14. ಇದರಿಂದ ಕರ್ತನು ತಾನೇ ನಿಮಗೆ ಒಂದು ಗುರುತನ್ನು ಕೊಡುವನು. ಇಗೋ, ಒಬ್ಬ ಕನ್ನಿಕೆಯು ಗರ್ಭಿಣಿಯಾಗಿ ಮಗನನ್ನು ಹಡೆದು ಅವನಿಗೆ ಇಮ್ಮಾನುವೇಲ್ ಎಂದು ಹೆಸರಿಡುವಳು.</blockquote>
 
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೆಶಾಯ ಇದನ್ನ ಕ್ರಿಸ್ತ ಹುಟ್ಟೋದಕ್ಕೆ ಸುಮಾರು ಏಳು ನೂರು ವರ್ಷ ಮೊದಲೇ ಬರೆದ. ಕನ್ಯೆ ಗರ್ಭಿಣಿ ಆಗೋದು ಸಾಮಾನ್ಯ ಘಟನೆ ಅಲ್ಲ, ಅದು ದೇವರು ಕೊಡೋ ಒಂದು ಗುರುತು. "ಇಮ್ಮಾನುವೇಲ್" ಅಂದ್ರೆ "ದೇವರು ನಮ್ಮ ಸಂಗಡ ಇದ್ದಾನೆ". ಮತ್ತಾಯ ತನ್ನ ಸುವಾರ್ತೆಯಲ್ಲಿ ಇದು ಯೇಸುವಿನಲ್ಲಿ ನೆರವೇರಿತು ಅಂತ ಹೇಳ್ತಾನೆ.</p>
+
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಮೀಕ 5:2</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">2. ಎಫ್ರಾತದ ಬೇತ್ಲೆಹೇಮೇ, ನೀನು ಯೆಹೂದದ ಗ್ರಾಮಗಳಲ್ಲಿ ಚಿಕ್ಕದ್ದಾಗಿದ್ದರೂ ಇಸ್ರಾಯೇಲನ್ನು ಆಳತಕ್ಕವನು ನಿನ್ನೊಳಗಿಂದ ನನಗಾಗಿ ಹೊರಡುವನು; ಆತನ ಹೊರಡೋಣದ ಮೂಲವು ಪುರಾತನವೂ ಅನಾದಿಯೂ ಆದದ್ದು.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಮೀಕ ಕೂಡ ಸುಮಾರು ಅದೇ ಕಾಲದವನು. ಬೆತ್ಲೆಹೇಮ್ ಒಂದು ಚಿಕ್ಕ ಊರು, ಆದ್ರೆ ಇಸ್ರಾಯೇಲನ್ನ ಆಳೋ ರಾಜ ಅಲ್ಲಿಂದಾನೇ ಬರ್ತಾನೆ ಅಂತ ಹೇಳಿದ. "ಆತನ ಮೂಲ ಅನಾದಿಯದು" ಅಂದ್ರೆ ಆತ ಬೆತ್ಲೆಹೇಮಲ್ಲಿ ಹುಟ್ಟಿದ್ರೂ, ಆತನ ಅಸ್ತಿತ್ವ ಅದಕ್ಕೂ ಮುಂಚಿನದು, ಅಂದ್ರೆ ಆತ ನಿತ್ಯನಾದ ದೇವರು ಅಂತ ತೋರಿಸುತ್ತೆ. ಇವೆರಡೂ ಮೊದಲನೇ ಬರೋಣದಲ್ಲಿ ನೆರವೇರಿದ ಪ್ರವಾದನೆಗಳು.</p>
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 104</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಜೆಕರ್ಯ 9:9</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">9. ಚೀಯೋನ್ ನಗರಿಯೇ, ಬಹು ಸಂತೋಷಪಡು; ಯೆರೂಸಲೇಮ್ ಪುರಿಯೇ, ಹರ್ಷಧ್ವನಿಗೈ! ನೋಡು, ನಿನ್ನ ಅರಸು ನಿನ್ನ ಬಳಿಗೆ ಬರುತ್ತಾನೆ; ಆತನು ನ್ಯಾಯವಂತನು, ಸುರಕ್ಷಿತನು; ಶಾಂತಗುಣವುಳ್ಳವನಾಗಿಯೂ ಕತ್ತೆಯನ್ನು, ಹೌದು, ಪ್ರಾಯದ ಕತ್ತೆಮರಿಯನ್ನು ಹತ್ತಿದವನಾಗಿಯೂ ಬರುತ್ತಾನೆ.</blockquote>
 
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದು ಯೇಸು ಕತ್ತೆಮರಿ ಮೇಲೆ ಯೆರೂಸಲೇಮಿಗೆ ಬಂದಾಗ ನೆರವೇರಿತು. ರಾಜ ಅಂದ್ರೆ ಕುದುರೆ ಮೇಲೆ ಬರ್ತಾನೆ ಅಂತ ಜನ ಅಂದ್ಕೊಳ್ತಾರೆ, ಆದ್ರೆ ಈ ರಾಜ ಶಾಂತನಾಗಿ ಕತ್ತೆ ಮೇಲೆ ಬಂದ್ರು. ಅಂದ್ರೆ ಮೊದಲನೇ ಬರೋಣದಲ್ಲಿ ಬಂದದ್ದು ಸಮಾಧಾನದ ರಾಜನಾಗಿ.</p>
+
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೆಶಾಯ 53:5</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">5. ನಮ್ಮ ದ್ರೋಹಗಳ ದೆಸೆಯಿಂದ ಅವನಿಗೆ ಗಾಯವಾಯಿತು, ನಮ್ಮ ಅಪರಾಧಗಳ ನಿವಿುತ್ತ ಅವನು ಜಜ್ಜಲ್ಪಟ್ಟನು; ನಮಗೆ ಸುಕ್ಷೇಮವನ್ನುಂಟುಮಾಡುವ ದಂಡನೆಯನ್ನು ಅವನು ಅನುಭವಿಸಿದನು; ಅವನ ಬಾಸುಂಡೆಗಳಿಂದ ನಮಗೆ ಗುಣವಾಯಿತು.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದು ಶಿಲುಬೆಯ ಬಗ್ಗೆ ಹೇಳಿರೋ ಪ್ರವಾದನೆ. "ನಮ್ಮ ದ್ರೋಹಗಳ ದೆಸೆಯಿಂದ ಅವನಿಗೆ ಗಾಯವಾಯಿತು" ಅಂದ್ರೆ ನಮ್ಮ ಪಾಪಕ್ಕೆ ಆತನು ಶಿಕ್ಷೆ ಅನುಭವಿಸಿದ. ಮೊದಲನೇ ಬರೋಣದಲ್ಲಿ ಮೆಶ್ಶಾಯ ನಮಗಾಗಿ ಬಳಲೋ ಸೇವಕನಾಗಿ ಬಂದ.</p>
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 105</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಜೆಕರ್ಯ 14:4</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">4. ಯೆರೂಸಲೇವಿುಗೆ ಮೂಡಲಲ್ಲಿ ಎದುರಾಗಿರುವ ಎಣ್ಣೆಯ ಮರಗಳ ಗುಡ್ಡದ ಮೇಲೆ ಆತನ ಪಾದಗಳು ನಿಂತಿರಲು ಆ ಗುಡ್ಡವು ಮೂಡಲಿಂದ ಪಡುವಲಿಗೆ ಉದ್ದಕ್ಕೂ ಸೀಳಿಹೋಗಿ ಮಧ್ಯದಲ್ಲಿ ದೊಡ್ಡ ಡೊಂಗರವಾಗುವದು; ಗುಡ್ಡದ ಅರ್ಧಭಾಗವು ಬಡಗಲಿಗೆ, ಅರ್ಧಭಾಗವು ತೆಂಕಲಿಗೆ ಸರಿದುಕೊಳ್ಳುವದು.</blockquote>
 
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ಅಪೊಸ್ತಲರ ಕೃತ್ಯಗಳು 1:11-12 – </blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದು ಮೊದಲನೇ ಬರೋಣದಲ್ಲಿ ನಡೀಲಿಲ್ಲ. ಎರಡನೇ ಬರೋಣದಲ್ಲಿ ಕ್ರಿಸ್ತನ ಪಾದಗಳು ಎಣ್ಣೆ ಮರಗಳ ಗುಡ್ಡದ ಮೇಲೆ ನಿಲ್ತವೆ. ಯೇಸು ಸ್ವರ್ಗಕ್ಕೆ ಹೋಗಿದ್ದು ಕೂಡ ಅದೇ ಗುಡ್ಡದಿಂದ. ಆಗ ದೂತರು, "ಹೇಗೆ ಹೋದ್ರೋ ಹಾಗೇ ಬರ್ತಾರೆ" ಅಂತ ಹೇಳಿದ್ರು.</p>
+
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 106</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೆಶಾಯ 11:4-6</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">4. ಬಡವರಿಗೋಸ್ಕರ ನ್ಯಾಯವಾಗಿ ತೀರ್ಪುಮಾಡುವನು, ಲೋಕದ ದೀನರಿಗೋಸ್ಕರ ಧರ್ಮವಾಗಿ ನಿರ್ಣಯಿಸುವನು; ಲೋಕವನ್ನು ತನ್ನ ಬಾಯ ದಂಡದಿಂದ ದಂಡಿಸುವನು, ದುಷ್ಟರನ್ನು ತನ್ನ ಬಾಯುಸುರಿನಿಂದ ಕೊಲ್ಲುವನು. 5. ಧರ್ಮವೇ ಅವನಿಗೆ ನಡುಕಟ್ಟು, ಪ್ರಾಮಾಣಿಕತೆಯೇ ಸೊಂಟಪಟ್ಟಿ. 6. ತೋಳವು ಕುರಿಯ ಸಂಗಡ ವಾಸಿಸುವದು, ಚಿರತೆಯು ಮೇಕೆಮರಿಯೊಂದಿಗೆ ಮಲಗುವದು; ಕರುವೂ ಪ್ರಾಯದ ಸಿಂಹವೂ ಪುಷ್ಟಪಶುವೂ ಒಟ್ಟಿಗಿರುವವು; ಇವುಗಳನ್ನು ಚಿಕ್ಕ ಮಗುವು ನಡಿಸುವದು.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈ ವಚನದಲ್ಲಿ ಎರಡು ಭಾಗ ಇದೆ. 4-5ನೇ ವಚನದಲ್ಲಿ ತೀರ್ಪು: ದುಷ್ಟರನ್ನ ತನ್ನ ಬಾಯ ಮಾತಿಂದಲೇ ನಾಶ ಮಾಡ್ತಾನೆ. 6ನೇ ವಚನದಲ್ಲಿ ಶಾಂತಿ: ತೋಳ ಕುರಿ ಜೊತೆ ವಾಸ ಮಾಡುತ್ತೆ. ಅಂದ್ರೆ ಮೊದಲು ತೀರ್ಪು, ಆಮೇಲೆ ಶಾಂತಿಯ ರಾಜ್ಯ. ಇದೆಲ್ಲ ಇನ್ನೂ ಆಗಿಲ್ಲ. ಈ ಪಾಠದ ದೃಷ್ಟಿಕೋನದ ಪ್ರಕಾರ ಇದು ಕ್ರಿಸ್ತನ ಸಾವಿರ ವರ್ಷದ ರಾಜ್ಯದ ಚಿತ್ರಣ. (ಎಲ್ಲಾ ಬೋಧಕರು ಹೀಗೆ ತಗೊಳ್ಳಲ್ಲ.)</p>
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 107</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಹಳೆ ಒಡಂಬಡಿಕೆಲಿ 46 ಪ್ರವಾದಿಗಳಿದ್ರು ಅದ್ರಲ್ಲಿ 10ಕ್ಕಿಂತ ಕಡಿಮೆ ಜನ ಮೊದಲನೇ ಬರೋಣದ ಬಗ್ಗೆ ಮಾತಾಡ್ತಾರೆ, ಹಾಗೆನೇ 36 ಜನ ಎರಡನೇ ಬರೋಣದ ಬಗ್ಗೆ ಮಾತಾಡಿದ್ದಾರೆ. ಅಂದ್ರೆ ಬಹುತೇಕ ಪ್ರವಾದಿಗಳು - ದಾನಿಯೇಲ, ಯೆಶಾಯ, ಯೆರೆಮೀಯ, ಯೆಹೆಜ್ಕೇಲ, ಯೋವೇಲ, ಜೆಕರ್ಯ ಹೀಗೆ ಹೆಚ್ಚಿನವರ ಮಾತಾಡಿದ್ದು ಕ್ರಿಸ್ತ ರಾಜಾಧಿರಾಜನಾಗಿ ಬರೋದರ ಬಗ್ಗೆ. ಹಳೆ ಒಡಂಬಡಿಕೆಲಿ 1500ಕ್ಕಿಂತ ಹೆಚ್ಚು ಭಾಗಗಳು ಒಂದಲ್ಲ ಒಂದು ರೀತಿಲಿ ಎರಡನೇ ಬರೋಣದ ಬಗ್ಗೆ ಉಲ್ಲೇಖ ಆಗಿದೆ. ಅಂದ್ರೆ ಹಳೆ ಒಡಂಬಡಿಕೆನ ಎಲ್ಲಿ ತೆರೆದ್ರೂ ಎರಡನೇ ಬರೋಣದ ವಿಷಯ ಕಾಣಿಸ್ತಾ ಇರುತ್ತೆ. ಹೊಸ ಒಡಂಬಡಿಕೆಲಿ ಪ್ರತಿ 25 ವಚನಗಳಲ್ಲಿ ಒಂದು ವಚನ ನೇರವಾಗಿ ಎರಡನೇ ಬರೋಣದ ಬಗ್ಗೆ ಹೇಳುತ್ತೆ. ಹೊಸ ಒಡಂಬಡಿಕೆಲಿ ಸುಮಾರು 8000 ವಚನಗಳಿದೆ, ಮತ್ತೆ ಸುಮಾರು 300ಕ್ಕೂ ಹೆಚ್ಚು ವಚನಗಳು ಎರಡನೇ ಬಹಿರಂಗ ಬರೋಣದ ವಿಷಯದ ಬಗ್ಗೆ ಮಾತಾಡುತ್ತೆ.</p>
@@ -1225,14 +1239,20 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">14. ಇಂಥವರ ವಿಷಯದಲ್ಲೇ ಆದಾಮನಿಗೆ ಏಳನೆಯ ತಲೆಯವನಾದ ಹನೋಕನು - ಇಗೋ ಕರ್ತನು ಲಕ್ಷಾಂತರ ಪರಿಶುದ್ಧದೂತರನ್ನು ಕೂಡಿಕೊಂಡು 15. ಎಲ್ಲರಿಗೆ ನ್ಯಾಯತೀರಿಸುವದಕ್ಕೂ ಭಕ್ತಿಹೀನರೆಲ್ಲರು ಮಾಡಿದ ಭಕ್ತಿಯಿಲ್ಲದ ಎಲ್ಲಾ ಕೃತ್ಯಗಳ ವಿಷಯವಾಗಿ ಮತ್ತು ಭಕ್ತಿಯಿಲ್ಲದ ಪಾಪಿಷ್ಠರು ತನ್ನ ಮೇಲೆ ಹೇಳಿದ ಎಲ್ಲಾ ಕಠಿನವಾದ ಮಾತುಗಳ ವಿಷಯವಾಗಿ ಅವರನ್ನು ಖಂಡಿಸುವದಕ್ಕೂ ಬಂದನು ಎಂಬದಾಗಿ ಪ್ರವಾದಿಸಿದನು.</blockquote>
 
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೂದ ಇಲ್ಲಿ ಹನೋಕನ ಪ್ರವಾದನೆ ಹೇಳ್ತಾನೆ. ಹನೋಕ ಆದಾಮನಿಂದ ಏಳನೇ ತಲೆಯವನು, ಅಂದ್ರೆ ನೋಹನ ಕಾಲಕ್ಕಿಂತಲೂ ಬಹಳ ಹಿಂದಿನವನು. ಅಷ್ಟು ಹಿಂದೆನೇ, ಕರ್ತನು ಲಕ್ಷಾಂತರ ಪರಿಶುದ್ಧರ ಜೊತೆ ಬಂದು ಎಲ್ಲರಿಗೂ ತೀರ್ಪು ಕೊಡ್ತಾನೆ ಅಂತ ಹೇಳಲಾಗಿತ್ತು. ಅಂದ್ರೆ ಎರಡನೇ ಬರೋಣದ ಮಾತು ಬೈಬಲ್‌ನಲ್ಲಿ ತುಂಬಾ ಹಳೆಯದು.</p>
+
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 109</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ದಾನಿಯೇಲ 7:13-14</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">13. ನಾನು ಕಂಡ ರಾತ್ರಿಯ ಕನಸಿನಲ್ಲಿ ಇಗೋ, ಮನುಷ್ಯಕುಮಾರನಂತಿರುವವನು ಆಕಾಶದ ಮೇಘಗಳೊಂದಿಗೆ ಬಂದು ಆ ಮಹಾವೃದ್ಧನನ್ನು ಸಮೀಪಿಸಿದನು, ಅವನನ್ನು ಆತನ ಸನ್ನಿಧಿಗೆ ತಂದರು. 14. ಸಕಲಜನಾಂಗ ಕುಲಭಾಷೆಗಳವರು ಅವನನ್ನು ಸೇವಿಸಲೆಂದು ಅವನಿಗೆ ದೊರೆತನವೂ ಘನತೆಯೂ ರಾಜ್ಯವೂ ಕೊಡೋಣವಾದವು; ಅವನ ಆಳಿಕೆಯು ಅಂತ್ಯವಿಲ್ಲದ್ದು, ಶಾಶ್ವತವಾದದ್ದು; ಅವನ ರಾಜ್ಯವು ಎಂದಿಗೂ ಅಳಿಯದು.</blockquote>
 
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ದಾನಿಯೇಲನ ಈ ದರ್ಶನ ನಾವು ಮೊದಲೇ ನೋಡಿದ್ವಿ. ಮನುಷ್ಯಕುಮಾರನಿಗೆ ಎಲ್ಲಾ ಜನಾಂಗಗಳ ಮೇಲೆ ಅಂತ್ಯವಿಲ್ಲದ ರಾಜ್ಯ ಸಿಗುತ್ತೆ. ಎಲ್ಲಾ ಜನಾಂಗ ಆತನನ್ನ ಸೇವಿಸೋದು ಇನ್ನೂ ಆಗಿಲ್ಲ.</p>
+
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೋವೇಲ 3:2</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">2. ನಾನು ಸಕಲ ಜನಾಂಗಗಳನ್ನು ಕೂಡಿಸಿ ಯೆಹೋವನ ನ್ಯಾಯತೀರ್ಪಿನ ತಗ್ಗಿಗೆ ಬರಮಾಡಿ ಅಲ್ಲಿ ನನ್ನ ಜನರಿಗಾಗಿ, ನನ್ನ ಸ್ವಾಸ್ತ್ಯವಾದ ಇಸ್ರಾಯೇಲ್ ಪ್ರಜೆಗೋಸ್ಕರ ಅವುಗಳೊಂದಿಗೆ ವಿವಾದಮಾಡುವೆನು. ಅವು ನನ್ನ ಜನರನ್ನು ದೇಶದೇಶಗಳಿಗೆ ಚದರಿಸಿ ನನ್ನ ದೇಶವನ್ನು ಹಂಚಿಕೊಂಡಿವೆಯಷ್ಟೆ.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೋವೇಲ ಹೇಳೋದು, ದೇವರು ಎಲ್ಲಾ ಜನಾಂಗಗಳನ್ನ ಕೂಡಿಸಿ ತೀರ್ಪಿನ ತಗ್ಗಿಗೆ ಕರ್ಕೊಂಡು ಬರ್ತಾನೆ ಅಂತ. ಯಾಕಂದ್ರೆ ಅವರು ಇಸ್ರಾಯೇಲ್ ಜನರನ್ನ ಚದರಿಸಿ, ಅವರ ದೇಶವನ್ನ ಹಂಚ್ಕೊಂಡ್ರು. ಅಂದ್ರೆ ಜನಾಂಗಗಳಿಗೆ ತೀರ್ಪು ಬರೋದು ಇನ್ನೂ ಮುಂದೆ ಇದೆ.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಹಾಗಾಗಿ ಇದು Scriptureನ ಒಂದು ದೊಡ್ಡ theme ಆಗಿದೆ. ಈ ಸಂಖ್ಯೆಗಳನ್ನ ನಾನು ಹೇಳ್ತಿರೋದು ನೀವು ನೆನಪಿಟ್ಕೊಳ್ಳಿ ಅಂತ ಅಲ್ಲ, ಎರಡನೇ ಬರೋಣದ ಬಗ್ಗೆ ಪ್ರವಾದನಾ ವಾಕ್ಯ ಎಷ್ಟು ವಿಶಾಲವಾಗಿದೆ ಅನ್ನೋ feeling ನಿಮಗೆ ಬರ್ಲಿ ಅನ್ನೋದಕ್ಕೆ ಹೇಳ್ದೆ. Bibleನಲ್ಲಿ ಇಷ್ಟೊಂದು ಜಾಗ ತಗೊಂಡಿರೋ ವಿಷಯವನ್ನ ನಾವು ಚಿಕ್ಕ ವಿಷಯ ಅಂತ ಬಿಟ್ಟುಬಿಡೋಕೆ ಆಗಲ್ಲ ಅನ್ನೋ ಕಾರಣಕ್ಕೆ ಇದನ್ನ ಹೇಳ್ದೆ.</p>
 
@@ -1245,6 +1265,12 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">2 ಪೇತ್ರನು 3:3-4</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">3. ಕಡೇ ದಿವಸಗಳಲ್ಲಿ ತಮ್ಮ ದುರಾಶೆಗಳ ಪ್ರಕಾರ ನಡೆಯುವ ಕುಚೋದ್ಯಗಾರರು ಬಂದು ಕುಚೋದ್ಯಮಾಡುತ್ತಾ - 4. ಆತನ ಪ್ರತ್ಯಕ್ಷತೆಯ ವಿಷಯವಾದ ವಾಗ್ದಾನವು ಏನಾಯಿತು? ನಮ್ಮ ಪಿತೃಗಳು ನಿದ್ರೆ ಹೊಂದಿದ ದಿನ ಮೊದಲುಗೊಂಡು ಸಮಸ್ತವೂ ಲೋಕಾದಿಯಿಂದಿದ್ದ ಹಾಗೆಯೇ ಇರುತ್ತದಲ್ಲಾ ಎಂದು ಹೇಳುವರೆಂಬದಾಗಿ ನೀವು ಮೊದಲು ತಿಳುಕೊಳ್ಳಬೇಕು.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪೇತ್ರ ಇಲ್ಲಿ ಹೇಳೋದು, ಕೊನೇ ದಿನಗಳಲ್ಲಿ ಕೆಲವರು ಹಾಸ್ಯ ಮಾಡ್ತಾರೆ ಅಂತ. "ಕ್ರಿಸ್ತ ಬರ್ತಾನೆ ಅಂದ್ರಲ್ಲ, ನಮ್ಮ ತಾತ ಮುತ್ತಾತ ಸತ್ತಾಗಿಂದ ಎಲ್ಲಾ ಹಾಗೇ ಇದೆ, ಏನೂ ಬದಲಾಗಿಲ್ಲ" ಅಂತಾರೆ. ಅಂದ್ರೆ ಇಷ್ಟು ದಿನ ಬರಲಿಲ್ಲ ಅಂದ್ರೆ ಬರೋದೇ ಇಲ್ಲ ಅನ್ನೋ ವಾದ.</p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">2 ಪೇತ್ರ 3:9 – </blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಹಾಗಾದ್ರೆ ತಡ ಯಾಕೆ ಆಗ್ತಿದೆ? ಕ್ರಿಸ್ತ ಮರೆತಿಲ್ಲ, ತಡ ಮಾಡ್ತಿಲ್ಲ. ಯಾರೂ ನಾಶ ಆಗ್ಬಾರ್ದು, ಎಲ್ಲರೂ ಪಶ್ಚಾತ್ತಾಪ ಪಡ್ಬೇಕು ಅಂತ ದೇವರು ತಾಳ್ಮೆಯಿಂದ ಕಾಯ್ತಿದ್ದಾರೆ. ಅಂದ್ರೆ ಆ ತಡ ಅನ್ನೋದು ದೇವರ ಕರುಣೆ.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಕ್ರಿಸ್ತ ಬರ್ಲೇಬೇಕು ಅನ್ನೋದರ ಬಗ್ಗೆ ಒತ್ತಾಯ ಮಾಡೋ ವಿಷಯಗಳು ನಮ್ಮ Scriptureನಲ್ಲಿ ತುಂಬಾ ಇದೆ. ನಮಗೆ ಒಂಬತ್ತು ಕಾರಣಗಳು ಸಿಗುತ್ತೆ. ಈಗ ಅದನ್ನ ನೋಡಣ.</p>
 
@@ -1294,6 +1320,10 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಎರಡನೇ ಕಾರಣ: ಕ್ರಿಸ್ತ ಹೇಳಿರೋ ಮಾತುಗಳು ಎರಡನೇ ಬರೋಣನ ಬೇಡ್ತಿವೆ. ಯೋಹಾನ 14ರಲ್ಲಿ ಕ್ರಿಸ್ತ ಹೇಳ್ತಾರೆ, "ನಾನು ಹೋಗ್ತೀನಿ, ನಿಮಗೆ ಸ್ಥಳ ಸಿದ್ಧ ಮಾಡೋಕೆ. ನಿಮಗೆ ಸ್ಥಳ ಸಿದ್ಧ ಮಾಡಿದ ಮೇಲೆ ತಿರುಗಿ ಬಂದು ನಿಮ್ಮನ್ನ ನನ್ನ ಹತ್ರ ಕರ್ಕೊಂಡು ಹೋಗ್ತೀನಿ, ನಾನಿರೋ ಜಾಗದಲ್ಲೇ ನೀವೂ ಇರ್ಬೇಕು" ಅಂತ. ಇಲ್ಲಿ ನಾವು ನೋಡೋ ಹಾಗೆ ಕ್ರಿಸ್ತ ಹೋಗ್ತಾರೆ, ಹೋದ್ಮೇಲೆ ವಾಪಸ್ ಬರ್ತೀನಿ ಅಂತ ಕ್ರಿಸ್ತಾನೆ ಖುದ್ದು ಮಾತು ಕೊಟ್ಟಿದ್ದಾರೆ. ಇಲ್ಲಿ ನಾವು ನೋಡ್ತಿರೋದು ರಹಸ್ಯ ಬರೋಣ ಆದರು ಕೂಡ ಇದು ಕ್ರಿಸ್ತನ ಎರಡನೇ ಬರೋಣದ ಒಂದು ಭಾಗ.</p>
 
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">1 ಥೆಸಲೋನಿಕ 4:16-17 – </blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲಿ ಒಂದು ವಿಷಯ ಸ್ಪಷ್ಟ ಮಾಡ್ಕೊಳ್ಳೋಣ. ಯೋಹಾನ 14ರಲ್ಲಿ ಕ್ರಿಸ್ತ ಬಂದು ತನ್ನವರನ್ನ ಕರ್ಕೊಂಡು ಹೋಗ್ತಾರೆ, ಇದು ವಿಶ್ವಾಸಿಗಳನ್ನ ಮೇಲಕ್ಕೆ ಎತ್ಕೊಳ್ಳೋದು (rapture). ಪ್ರಕಟಣೆ 1:7ರಲ್ಲಿ ಹೇಳೋದು ಎಲ್ಲರ ಕಣ್ಣಿಗೂ ಕಾಣೋ ಮಹಿಮೆಯ ಬರೋಣ. ಈ ಪಾಠದ ದೃಷ್ಟಿಕೋನದ ಪ್ರಕಾರ ಇವೆರಡು ಒಂದೇ ಎರಡನೇ ಬರೋಣದ ಎರಡು ಹಂತಗಳು. ಮೊದಲು ತನ್ನವರನ್ನ ಕರ್ಕೊಂಡು ಹೋಗ್ತಾರೆ, ಆಮೇಲೆ ಅವರ ಜೊತೆ ಮಹಿಮೆಯಿಂದ ಭೂಮಿಗೆ ಬರ್ತಾರೆ. (ಎಲ್ಲಾ ಬೋಧಕರು ಹೀಗೆ ಎರಡು ಹಂತ ಅಂತ ತಗೊಳ್ಳಲ್ಲ.)</p>
+
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 117</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಲೂಕ 19:12-15</p>
 
@@ -1324,6 +1354,8 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">12. ಇಗೋ, ಬೇಗ ಬರುತ್ತೇನೆ; ನಾನು ಪ್ರತಿಯೊಬ್ಬನಿಗೆ ಅವನವನ ನಡತೆಯ ಪ್ರಕಾರ ಕೊಡತಕ್ಕ ಪ್ರತಿಫಲವು ನನ್ನ ಕೈಯಲ್ಲಿ ಅದೆ.</blockquote>
 
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲಿ ಮಾತಾಡೋದು ಕ್ರಿಸ್ತ ಸ್ವತಃ. "ಬೇಗ ಬರ್ತೀನಿ" ಅಂತ ಒಂದು ಸಲ ಅಲ್ಲ, ಮತ್ತೆ ಮತ್ತೆ ಹೇಳ್ತಾರೆ. ಸುಳ್ಳು ಹೇಳದ ದೇವರು ಇಷ್ಟು ಸಲ ಮಾತು ಕೊಟ್ಮೇಲೆ ಬರ್ಲೇಬೇಕು. ಜೊತೆಗೆ ಬರೋದು ಪ್ರತಿಫಲ ಕೊಡೋಕೆ, ಅಂದ್ರೆ ಈ ಬರೋಣ ನಮ್ಮ ಜೀವನಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ವಿಷಯ.</p>
+
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 123</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟನೆ 22:20</p>
 
@@ -1331,6 +1363,8 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 124</span></p>
 <h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">ಆತನ ಬರೋಣದ ಮಹಿಮೆ: "ಮೇಘಗಳೊಂದಿಗೆ ಬರುತ್ತಾನೆ"</h3>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ವಿಮೋಚನಕಾಂಡ 40:34-35 – </blockquote>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೋಹಾನ ಮುಂದುವರಿಸ್ತಾನೆ: "ಇಗೋ, ಆತನು ಮೇಘಗಳ ಜೊತೆ ಬರ್ತಿದ್ದಾನೆ." ಇದು ಸಾಮಾನ್ಯ ಮೋಡ ಅಲ್ಲ. ಇದು ಶೆಖೀನಾ (Shekinah) ಮಹಿಮೆಯ ಮೇಘ. ಹಳೆ ಒಡಂಬಡಿಕೆಲಿ ದೇವರ ಉಪಸ್ಥಿತಿ (presence) ಮೇಘದ ರೂಪದಲ್ಲಿ ಇಳಿದು ಬರ್ತಿತ್ತು. ಈಗ ಆ ಮಹಿಮೆಯ ಮೇಘದಲ್ಲಿ ಕ್ರಿಸ್ತ ಬರ್ತಾನೆ ಅಂತ ಬರೀತಾನೆ. ಆತನು ಬಂದಾಗ ಸೂರ್ಯ, ಚಂದ್ರ, ನಕ್ಷತ್ರಗಳು ಕತ್ತಲಾಗ್ತವೆ. ಯಾಕಂದ್ರೆ ಆತನ ಮಹಿಮೆಯ ಮುಂದೆ ಅವುಗಳ ಬೆಳಕು ಏನೂ ಅಲ್ಲ ಅದಿಕ್ಕೆ.</p>
 
@@ -1354,6 +1388,8 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಪ್ರಕಟನೆ 19:11-14</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">11. ಪರಲೋಕವು ತೆರೆದಿರುವದನ್ನು ನಾನು ಕಂಡೆನು. ಆಗ ಇಗೋ, ಬಿಳೀ ಕುದುರೆಯು ನನಗೆ ಕಾಣಿಸಿತು; ಅದರ ಮೇಲೆ ಕೂತಿದ್ದವನಿಗೆ ನಂಬಿಗಸ್ತನೂ ಸತ್ಯವಂತನೂ ಎಂದು ಹೆಸರು. ಆತನು ನೀತಿಯಿಂದ ನ್ಯಾಯವಿಚಾರಿಸುತ್ತಾನೆ, ನೀತಿಯಿಂದ ಯುದ್ಧಮಾಡುತ್ತಾನೆ; 12. ಆತನ ಕಣ್ಣುಗಳು ಬೆಂಕಿಯ ಉರಿಯಂತಿವೆ; ಆತನ ತಲೆಯ ಮೇಲೆ ಅನೇಕ ಮಕುಟಗಳುಂಟು; ಆತನಿಗೆ ಒಂದು ಹೆಸರು ಬರೆದು ಕೊಟ್ಟಿದೆ, ಅದು ಆತನಿಗೇ ಹೊರತು ಮತ್ತಾರಿಗೂ ತಿಳಿಯದು. 13. ಆತನು ರಕ್ತಪ್ರೋಕ್ಷಿತವಾದ ವಸ್ತ್ರವನ್ನು ಧರಿಸಿಕೊಂಡಿದ್ದನು. ಆತನಿಗೆ ದೇವರ ವಾಕ್ಯವೆಂದು ಹೆಸರು. 14. ಪರಲೋಕದಲ್ಲಿರುವ ಸೈನ್ಯದವರು ಶುಭ್ರವಾಗಿಯೂ ನಿರ್ಮಲವಾಗಿಯೂ ಇರುವ ನಯವಾದ ನಾರುಮಡಿಯನ್ನು ಧರಿಸಿಕೊಂಡು ಬಿಳೀ ಕುದುರೆಗಳ ಮೇಲೆ ಹತ್ತಿದವರಾಗಿ ಆತನ ಹಿಂದೆ ಬರುತ್ತಿದ್ದರು.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇಲ್ಲಿ ಯೇಸುವನ್ನ "ನಂಬಿಗಸ್ತ", "ಸತ್ಯವಂತ" ಅಂತ ಕರೀತಾರೆ, ಆತನ ಹೆಸರು "ದೇವರ ವಾಕ್ಯ". ಕಣ್ಣು ಬೆಂಕಿಯ ಉರಿ ಥರ ಅಂದ್ರೆ ಎಲ್ಲವನ್ನೂ ನೋಡೋ, ತೀರ್ಪು ಮಾಡೋ ದೃಷ್ಟಿ. ಹಿಂದೆ ಬರೋ ಸೈನ್ಯದ ಬಿಳಿ ಬಟ್ಟೆ ಶುದ್ಧತೆಯ ಗುರುತು. ಇದು ಮೇಘಗಳ ಮೇಲೆ ಬರೋ ಮಹಿಮೆಯ ಚಿತ್ರಣನೇ, ಇನ್ನೊಂದು ರೀತಿಲಿ ತೋರಿಸಿರೋದು. ಆ ಸೈನ್ಯದಲ್ಲಿ ಸಂತರೂ ದೂತರೂ ಇರ್ತಾರೆ ಅಂತ ಹೇಳ್ತಾರೆ.</p>
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 130</span></p>
 <h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">"ಪ್ರತಿ ಕಣ್ಣೂ ಆತನನ್ನ ನೋಡುತ್ತೆ"</h3>
@@ -1388,6 +1424,9 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಅಪೊಸ್ತಲರ ಕೃತ್ಯ 2ನೇ ವಚನ 23ರಲ್ಲಿ ಎರಡು ವಿಷಯನ ಒಟ್ಟಿಗೆ ಪೇತ್ರ ಹೇಳ್ತಾರೆ. ಒಂದು ದೇವರ ಯೋಜನೆಯ ಬಗ್ಗೆ: ಅಂದ್ರೆ ಕ್ರಿಸ್ತ ಸಾಯಿಸಲ್ಪಟ್ಟಿದ್ದು ಒಂದು ಆಕಸ್ಮಿಕ ಅಲ್ಲ. ಅದು ದೇವರ ನಿರ್ಧಾರ ಆಗಿತ್ತು ಮತ್ತೆ ಮುಂದಾಲೋಚನೆಯಿಂದ ಕ್ರಿಸ್ತನೇ ಆತನನ್ನ ಒಪ್ಪಿಸಿ ಕೊಟ್ರು ಅಂತ. ಅಂದ್ರೆ ಶಿಲುಬೆ ದೇವರ ಯೋಜನೆಯ ಒಂದು ಭಾಗ ಆಗಿತ್ತು. ಎರಡನೇದು ಮನುಷ್ಯರ ಜವಾಬ್ದಾರಿ ಬಗ್ಗೆ: ಅಂದ್ರೆ ಕ್ರಿಸ್ಟನ್ನ ಶಿಲುಬೆಗೆ ಏರಿಸಿದ್ರು ನಿಜ, ಹಾಗಂತ ಅದನ್ನ ಮಾಡಿದವರು ನಿರ್ದೋಷಿಗಳು ಅಂತ ಅಲ್ಲ. ಪೇತ್ರ "ನೀವು ಧರ್ಮಶಾಸ್ತ್ರ ಗೊತ್ತಿಲ್ಲದ ದುಷ್ಟರ ಅಂದ್ರೆ ಅನ್ಯಜನರ ಕೈಯಿಂದ ಅಂದ್ರೆ Romans ಕೈಯಿಂದ ಆತನನ್ನ ಹೊಡೆಸಿ ಶಿಲುಬೆಗೆ ಕೊಂದ್ರಿ" ಅಂತ ಕಠೋರವಾಗಿ ಮಾತಾಡ್ತಾನೆ. ಅಂದ್ರೆ ದೇವರು ಅವರ ಯೋಜನೆನ ನಾಡಿಸೋದು ನಿಜ, ಆದ್ರೂ ಮನುಷ್ಯರು ಮಾಡೋ ಆಯ್ಕೆಗೆ ಅವರೇ ಜವಾಬ್ದಾರರು ಅಂತ ಪೇತ್ರ ಎರಡನ್ನು ಒಟ್ಟಿಗೆ ಸೇರಿಸಿ ಹೇಳ್ತಾನೆ. ಮುಂದೆ ಅಲ್ಲೇ ನೀವು ಓದಿದ್ರೆ ಪೇತ್ರ 24ನೇ ವಚನದಲ್ಲಿ ಮುಂದುವರಿಸ್ತಾನೆ. ಅವನು ಹೇಳ್ತಾನೆ "ಆದ್ರೆ ದೇವರು ಆತನನ್ನ ಮರಣದ ಬಂಧನದಿಂದ ಬಿಡಿಸಿ ಎಬ್ಬಿಸಿದ್ರು" ಅಂತ. ಹಾಗೆ 36ನೇ ವಚನದಲ್ಲಿ, "ನೀವು ಶಿಲುಬೆಗೆ ಹಾಕಿದ ಈ ಯೇಸುವನ್ನೇ ದೇವರು ಕರ್ತನನ್ನಾಗಿಯೂ ಕ್ರಿಸ್ತನನ್ನಾಗಿಯೂ ಮಾಡಿದ್ದಾರೆ" ಅಂತ ಹೇಳಿ ಅವನ ಮಾತನ್ನ ಮುಕ್ತಾಯ ಮಾಡ್ತಾನೆ.</p>
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 136</span></p>
+
+<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">ಅಪೊಸ್ತಲರ ಕೃತ್ಯಗಳು 2:37-38 – </blockquote>
+
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದನ್ನ ಕೇಳಿದ್ದ ತಕ್ಷಣ ಜನರ "ಹೃದಯ ಚುಚ್ಚಿದಂತಾಯ್ತು" ಅನ್ನೋದನ್ನ ನಾವು ಅಪೋಸ್ತಲರ ಕೃತ್ಯ 2:37 ರಲ್ಲಿ ನೋಡ್ತೀವಿ. ಇಲ್ಲಿ "ಚುಚ್ಚಿದಂತಾಯ್ತು" ಅನ್ನೋ ಪದನೇ ನಾವು ಜೆಕರ್ಯ 12:10ರಲ್ಲಿ ಇರೋ "ಇರಿದವರು" ಅನ್ನೋ ಮಾತಿಗೆ ಹೋಲಿಕೆ ಆಗಿದೆ. ಅವರು "ನಾವು ಏನು ಮಾಡ್ಬೇಕು?" ಅಂತ ಪೇತ್ರನ್ನ ಕೇಳ್ತಾರೆ. ಅದಕ್ಕೆ ಪೇತ್ರ ಪಶ್ಚಾತ್ತಾಪ ಪಡಿ, Baptism ತಗೊಳ್ಳಿ ಅಂತ ಹೇಳ್ತಾನೆ. ಅವತ್ತು ಸುಮಾರು ಮೂರು ಸಾವಿರ ಜನ baptism ತೊಗೊಂಡು ಕ್ರಿಸ್ತನ ಕಡೆಗೆ ತಿರುಗಿಕೊಳ್ತಾರೆ. Simple ಆಗಿ ಹೇಳ್ಬೇಕು ಅಂದ್ರೆ ಕ್ರಿಸ್ತನಲ್ಲಿ ರಕ್ಷಣೆ ಹೊಂದಿಕೊಳ್ಳೋ ನಿರ್ಧಾರ ಮಾಡ್ತಾರೆ.
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 137</span></p>
@@ -1404,7 +1443,6 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">14ನೇ ವಚನದಲ್ಲೆನೆ ಮತ್ತೆ ಅವರಿಗೆ "ಜೀವದ ಅಧಿಪತಿ"ಯನ್ನ ಕೊಂದ್ರಿ "ನೀವು ಜೀವನಾಯಕನನ್ನ ಕೊಂದ್ರಿ" ಅಂತ ಹೇಳ್ತಾನೆ. ಇಲ್ಲಿ "ಅಧಿಪತಿ" ಅನ್ನೋ ಪದ Greekನ Archēgos (ἀρχηγός) ಇಂದ translate ಮಾಡಿದ್ದಾರೆ. ಅದರ ಅರ್ಥ "ಮೂಲಕರ್ತ", "ಮುಂದಾಳು", "ಆದಿಕಾರಣ". English ನಲ್ಲಿ founder, originator, pioneer, trailblazer, leader, or captain ಅನ್ನೋ ಅರ್ಥ ಕೊಡುತ್ತೆ. ಅಂದ್ರೆ ಜೀವನೇ ಕೊಡೋ ಒಬ್ಬನನ್ನ ನೀವು ಕೊಂದ್ರಿ ಅಂತ ಹೇಳೋ ವಿಪರ್ಯಾಸ (Irony) ಇದೆ. ಆದ್ರೆ ಪೇತ್ರ ಅಲ್ಲಿಗೇ ನಿಲ್ಲಿಸಲಿಲ್ಲ. ಅವನು ಹೇಳ್ತಾನೆ: "ದೇವರು ಆತನನ್ನ ಸತ್ತವರೊಳಗಿಂದ ಎಬ್ಬಿಸಿದ್ರು, ಅದಕ್ಕೆ ನಾವು ಸಾಕ್ಷಿಗಳು" ಅಂತಾನೆ.</p>
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದನ್ನೆಲ್ಲಾ ಯಾಕೆ ಹೇಳ್ದೆ ಅಂದ್ರೆ "ಆತನನ್ನ ಇರಿದವರು ಅಂದ್ರೆ ಯೆಹೂದ್ಯರು" ಅನ್ನೋದನ್ನ ವಿವರಿಸೋದಕ್ಕೆ ಇದನ್ನೆಲ್ಲಾ ಹೇಳ್ಬೇಕಾಯಿತು.</p>
-
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 140</span></p>
 <h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">"ಭೂಮಿಯ ಎಲ್ಲಾ ಕುಲಗಳು" ಅಂದ್ರೆ ಯಾರು?</h4>
@@ -1457,7 +1495,6 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಇದರಲ್ಲೂ ಅದೇ ಚಿತ್ರಣ ನೋಡೋಕೆ ಸಿಗುತ್ತೆ. ಭೂಮಿಯಲ್ಲಿರೋ ರಾಜರು, ದೊಡ್ಡವರು, ಶ್ರೀಮಂತರು ಎಲ್ಲರೂ ಬೆಟ್ಟಗಳ ಗುಹೆಗಳಲ್ಲಿ ಹೋಗಿ ಬಚ್ಚಿಟ್ಟುಕೊಂಡು, "ನಮ್ಮ ಮೇಲೆ ಬೀಳಿ, ಕುರಿಮರಿಯ ಕೋಪದಿಂದ ನಮ್ಮನ್ನ ಬಚ್ಚಿಡಿ" ಅಂತ ಕೂಗ್ತಾರೆ. ಅದು ಭಯದಿಂದ ಹಾಗೆ ಹೇಳೋದು, ಅದು ಪಶ್ಚಾತ್ತಾಪ ಅಲ್ಲ ಅನ್ನೋದು ಇದರ ಅರ್ಥ.</p>
 
-
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 147</span></p>
 <h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">"ಹೌದು, ಆಮೆನ್"</h3>
 
@@ -1478,7 +1515,6 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಈ ಲೋಕದ ರಾಜ ಸೈತಾನ ಈ ಲೋಕದ ಸಿಂಹಾಸನದ ಮೇಲೆ ಕೂತ್ಕೊಂಡು ರಾಜ್ಯಭಾರ ನಡಿಸ್ತಾ ಇದ್ದಾನೆ, ಆದ್ರೆ ನಿಜವಾದ ರಾಜ ವಾಪಸ್ ಬರ್ತಾರೆ. ಆ ರಾಜ್ಯದಲ್ಲಿ ಪಾಲು ಸಿಗೋದು ಅವರನ್ನ ಪ್ರೀತಿಸೋರಿಗೆ, ಆತನ ಸಾರ್ವಭೌಮತ್ವಕ್ಕೆ (Sovereignty) ತಲೆ ಬಾಗಿದವರಿಗೆ ಮಾತ್ರ.</p>
 
 <hr style="border:0; border-top:2px solid #190be1; margin:28px 0;" />
-
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 150</span></p>
 <h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">ಪ್ರಕಟಣೆ 1:8 - ಆತನ ಬರೋಣದ ಖಚಿತತೆ</h3>
@@ -1542,6 +1578,8 @@ Greek‌ನಲ್ಲಿ ಇದಕ್ಕೆ "ಮೆಟಾನೋಯಾ" (μετά�
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೆರೆಮೀಯ 32:17</p>
 
 <blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;">17. ಎಲೈ, ಕರ್ತನಾದ ಯೆಹೋವನೇ! ಆಹಾ, ನೀನು ಭುಜವನ್ನೆತ್ತಿ ನಿನ್ನ ಮಹಾ ಶಕ್ತಿಯಿಂದ ಭೂಮ್ಯಾಕಾಶಗಳನ್ನು ಸೃಷ್ಟಿಸಿದ್ದೀ; ಯಾವ ಕಾರ್ಯವೂ ನಿನಗೆ ಅಸಾಧ್ಯವಲ್ಲ.</blockquote>
+
+<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">ಯೆರೆಮೀಯ ಇದನ್ನ ಹೇಳಿದ್ದು ಬಹಳ ಕಷ್ಟದ ಕಾಲದಲ್ಲಿ. ಆಗ ಯೆರೂಸಲೇಮ್ ಶತ್ರುಗಳ ಮುತ್ತಿಗೆಯಲ್ಲಿತ್ತು, ಎಲ್ಲವೂ ಕೈ ಮೀರಿದ ಹಾಗೆ ಕಾಣ್ತಿತ್ತು. ಹಾಗಿದ್ರೂ "ನಿನಗೆ ಅಸಾಧ್ಯವಾದದ್ದು ಏನೂ ಇಲ್ಲ" ಅಂತ ಅವನು ಹೇಳಿದ. ಅಂದ್ರೆ ನಮಗೆ ಅಸಾಧ್ಯ ಅನ್ನಿಸಿದ್ರೂ ದೇವರಿಗೆ ಅಸಾಧ್ಯ ಇಲ್ಲ.</p>
 
 <p style="margin:0 0 0.6em 0;"><span style="background:#B03A2E; color:#FFFFFF; font-size:24px; font-weight:bold; padding:3px 14px; border-radius:6px;">Slide 159</span></p>
 <p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">So ಈ ಮೂರೂ ಗುಣಗಳನ್ನ ಒಟ್ಟಿಗೆ ನೋಡಿದ್ರೆ. ಆತನಿಗೆ ಎಲ್ಲವು ಗೊತ್ತಿದೆ, ಹಾಗಾಗಿ ಅಚ್ಚರಿ ಆಗಬೇಕಿಲ್ಲ. ಆತನು ಎಲ್ಲಾ ಕಾಲದಲ್ಲಿ ಎಲ್ಲೆಡೆ ಇದ್ದಾನೆ, ಹಾಗಾಗಿ ತಪ್ಪಿಸಿಕೊಳ್ಳೋಕೆ ಜಾಗ, ಮತ್ತೆ ಕಾಲ ಇಲ್ಲ. ಆತನು ಸರ್ವಶಕ್ತನು, ಹಾಗಾಗಿ ಯಾರೂ ಆತನನ್ನ ತಡೆಯೋಕಾಗಲ್ಲ.</p>
