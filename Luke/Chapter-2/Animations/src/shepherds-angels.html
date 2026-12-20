@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<title>Luke 2:8-15 · Shepherds and the angels</title>
+<style>
+  html,body{margin:0;padding:0;background:#000;overflow:hidden}
+  svg{display:block;width:1920px;height:1080px}
+</style>
+</head>
+<body>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080"></svg>
+<script>
+/* Luke 2:8-15 — the angel appears to the shepherds.
+   Every frame is a pure function of time t (seconds): renderAt(t).
+   Open this file in a browser to preview (it plays in real time);
+   render/render.mjs drives it frame by frame to make the MP4. */
+
+const DURATION = 34;
+const FONT = '"Noto Sans Kannada", "Kannada Sangam MN", sans-serif';
+const INK = '#2a2320';
+
+// ---------- helpers ----------
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const lerp=(a,b,u)=>a+(b-a)*u;
+const sm=u=>{u=clamp(u);return u*u*(3-2*u)};
+const ramp=(t,a,b)=>sm((t-a)/(b-a));
+const backOut=u=>{u=clamp(u);const c=1.9;return 1+(c+1)*Math.pow(u-1,3)+c*Math.pow(u-1,2)};
+const bump=(t,a,d)=>{const u=(t-a)/d;return u<0||u>1?0:Math.sin(Math.PI*u)};
+function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function keys(t,ks){ // ks: [[t, a, b, c...], ...] smooth between keys
+  if(t<=ks[0][0]) return ks[0].slice(1);
+  for(let i=0;i<ks.length-1;i++){const A=ks[i],B=ks[i+1];
+    if(t<=B[0]){const u=sm((t-A[0])/(B[0]-A[0]));return A.slice(1).map((v,j)=>lerp(v,B[j+1],u));}}
+  return ks[ks.length-1].slice(1);
+}
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const blink=(t,seed)=>{const p=3.1+seed*0.9;const ph=(t+seed*1.7)%p;return ph<0.13?0.12:1};
+
+// ---------- timeline ----------
+const T={
+  glow:[5.0,6.6], startle:6.3, angelIn:[6.9,9.2],
+  b1:[6.7,9.4], b2:[9.8,14.0], b3:[14.3,19.4],
+  host:[19.5,21.2], b4:[21.0,25.6], hostOut:[25.6,27.6],
+  b5:[27.7,31.0], walk:[30.6,34.2]
+};
+const glory=t=>ramp(t,T.glow[0],T.glow[1])*(1-ramp(t,T.hostOut[0],T.hostOut[1]));
+
+const BUBBLES=[
+  {id:'b1', t:T.b1, who:'s1', lines:['ಅಯ್ಯೋ! ಏನಿದು ಬೆಳಕು?!'], cx:470, cy:470},
+  {id:'b2', t:T.b2, who:'angel', lines:['ಭಯಪಡಬೇಡಿ!','ಎಲ್ಲಾ ಜನರಿಗೂ ಮಹಾ ಸಂತೋಷದ','ಒಳ್ಳೆ ಸುದ್ದಿ ತಂದಿದ್ದೀನಿ.'], cx:1430, cy:300},
+  {id:'b3', t:T.b3, who:'angel', lines:['ಇವತ್ತು ದಾವೀದನ ಊರಲ್ಲಿ','ನಿಮಗೋಸ್ಕರ ರಕ್ಷಕ ಹುಟ್ಟಿದ್ದಾನೆ –','ಕ್ರಿಸ್ತನಾದ ಕರ್ತನು!'], cx:1430, cy:300},
+  {id:'b4', t:T.b4, who:'host', lines:['ಮಹೋನ್ನತದಲ್ಲಿ ದೇವರಿಗೆ ಮಹಿಮೆ!','ಭೂಮಿ ಮೇಲೆ ಸಮಾಧಾನ!'], cx:960, cy:108, chorus:true},
+  {id:'b5', t:T.b5, who:'s1', lines:['ಬನ್ನಿ, ಬೆತ್ಲೆಹೇಮಿಗೆ','ಹೋಗಿ ನೋಡೋಣ!'], cx:930, cy:470},
+];
+const talking=(who,t)=>BUBBLES.some(b=>b.who===who&&t>b.t[0]+0.2&&t<b.t[1]-0.5);
+const mouthAt=(who,t)=>talking(who,t)?0.25+0.75*Math.abs(Math.sin(t*11.5+(who==='s1'?1:0))):0;
+
+// ---------- static random scenery ----------
+const R=rng(7);
+const STARS=Array.from({length:170},()=>({x:-200+R()*2320,y:-80+R()*600,r:0.8+R()*2.1,p:R()*6.28,f:0.8+R()*2.2}));
+const WINDOWS=[];
+const HOUSES=[[1330,560,70,58],[1395,540,64,78],[1452,552,80,66],[1525,530,58,88],[1575,548,90,70],[1655,538,66,80],[1712,556,74,62],[1478,512,46,40],[1600,505,52,43]];
+HOUSES.forEach(([x,y,w,h],i)=>{const n=1+(i%2);for(let k=0;k<n;k++)WINDOWS.push({x:x+12+k*(w/2),y:y+h*0.38,p:R()*6,lit:R()>0.25});});
+const HOST=[[180,250,.56],[360,140,.5],[560,300,.6],[1230,200,.5],[1330,330,.6],[1520,180,.55],[1700,300,.6],[1830,140,.48],[110,430,.5],[1860,450,.52],[420,470,.5],[1480,470,.5]];
+
+// ---------- drawing pieces ----------
+const ST=`stroke="${INK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"`;
+
+function arm(side,raise,o,hasStaff){
+  const sx=side*34, r=side<0?raise:-raise;
+  let s=`<g transform="translate(${sx},-166) rotate(${r})">`;
+  s+=`<rect x="-12" y="-8" width="24" height="86" rx="12" fill="${o.robe}" ${ST}/>`;
+  s+=`<rect x="-12" y="58" width="24" height="12" fill="${o.robeDark}" opacity="0.6"/>`;
+  s+=`<circle cx="0" cy="82" r="11" fill="#fff" ${ST}/>`;
+  if(hasStaff){
+    s+=`<g transform="translate(0,82) rotate(${-r})">`+
+       `<path d="M0 88 L0 -150 Q0 -186 26 -186 Q48 -186 48 -164" fill="none" stroke="${INK}" stroke-width="13"/>`+
+       `<path d="M0 88 L0 -150 Q0 -186 26 -186 Q48 -186 48 -164" fill="none" stroke="#8a5f36" stroke-width="6"/>`+
+       `<circle cx="0" cy="0" r="11" fill="#fff" ${ST}/></g>`;
+  }
+  return s+'</g>';
+}
+
+function wings(t,o){
+  const f=Math.sin(t*3.2+(o.phase||0))*9;
+  const w=(side)=>`<g transform="translate(${side*18},-160) rotate(${side*(-18+f)})">`+
+    `<path d="M0 0 C ${side*60} -70 ${side*150} -60 ${side*170} -10 C ${side*140} -10 ${side*150} 20 ${side*120} 26 C ${side*110} 50 ${side*80} 50 ${side*60} 54 C ${side*40} 70 ${side*10} 60 0 40 Z" fill="#fffaf0" ${ST}/>`+
+    `<path d="M${side*40} 18 Q ${side*90} 10 ${side*130} 6 M${side*30} 36 Q ${side*70} 34 ${side*100} 34" fill="none" stroke="#d9c38a" stroke-width="3"/></g>`;
+  return w(-1)+w(1);
+}
+
+function person(o,t){
+  const sc=o.s||1, jump=o.jump||0, lean=o.lean||0;
+  const step=o.walk||0; // walk phase radians, 0 = standing
+  const fx=o.walking?Math.sin(step)*16:0;
+  let g=o.wings?'':`<ellipse cx="${o.x}" cy="${o.y+2}" rx="${58*sc}" ry="${12*sc}" fill="#000" opacity="${0.25*(1-clamp(jump/120))}"/>`;
+  g+=`<g transform="translate(${o.x},${o.y-jump}) scale(${(o.flip?-1:1)*sc},${sc}) rotate(${lean})">`;
+  if(o.wings) g+=wings(t,o);
+  // feet
+  g+=`<ellipse cx="${-18+fx}" cy="-4" rx="15" ry="8" fill="#5a3d26" ${ST}/><ellipse cx="${18-fx}" cy="-4" rx="15" ry="8" fill="#5a3d26" ${ST}/>`;
+  // head cloth (back part)
+  if(o.cloth) g+=`<path d="M-44 -214 Q-46 -266 0 -262 Q46 -266 44 -214 L50 -164 L-50 -164 Z" fill="${o.cloth}" ${ST}/>`;
+  // robe
+  g+=`<path d="M-36 -176 Q0 -188 36 -176 L54 -12 Q0 2 -54 -12 Z" fill="${o.robe}" ${ST}/>`;
+  if(o.sash) g+=`<path d="M-34 -174 L-10 -176 L44 -40 L50 -14 L30 -10 Z" fill="${o.sash}" ${ST}/>`;
+  g+=`<path d="M-44 -100 Q0 -92 44 -100 L45 -88 Q0 -80 -45 -88 Z" fill="${o.belt||'#6b4a2b'}" ${ST}/>`;
+  // arms
+  g+=arm(-1,o.raiseL??10,o,o.staff==='L');
+  g+=arm(1,o.raiseR??10,o,o.staff==='R');
+  // head
+  g+=`<circle cx="0" cy="-215" r="35" fill="#fff" ${ST}/>`;
+  if(o.hair) { // angel hair
+    g+=`<path d="M-36 -214 Q-40 -258 0 -258 Q40 -258 36 -214 Q28 -236 0 -238 Q-28 -236 -36 -214 Z" fill="${o.hair}" ${ST}/>`;
+    for(let i=-3;i<=3;i++) g+=`<circle cx="${i*11}" cy="${-252+Math.abs(i)*3.2}" r="8" fill="${o.hair}" stroke="${INK}" stroke-width="3"/>`;
+  }
+  if(o.beard) g+=`<path d="M-30 -206 Q-32 -168 0 -166 Q32 -168 30 -206 Q16 -192 0 -194 Q-16 -192 -30 -206 Z" fill="${o.beard}" ${ST}/>`;
+  if(o.cloth){
+    g+=`<path d="M-37 -220 Q-40 -258 0 -258 Q40 -258 37 -220 Q0 -232 -37 -220 Z" fill="${o.cloth}" ${ST}/>`;
+    g+=`<path d="M-37 -221 Q0 -233 37 -221" fill="none" stroke="${o.band}" stroke-width="7"/>`;
+  }
+  // eyes
+  const [lx,ly]=o.look||[0,0], er=o.eyeR||4.4, bl=o.blink??1;
+  g+=`<g transform="translate(${lx},${ly})">`+
+     `<ellipse cx="-12" cy="-212" rx="${er}" ry="${er*bl}" fill="${INK}"/>`+
+     `<ellipse cx="12" cy="-212" rx="${er}" ry="${er*bl}" fill="${INK}"/></g>`;
+  // mouth
+  const m=o.mouth||0;
+  if(o.gasp) g+=`<ellipse cx="${lx}" cy="-193" rx="5" ry="7" fill="${INK}"/>`;
+  else if(m>0) g+=`<ellipse cx="${lx}" cy="-194" rx="6.5" ry="${1.5+5.5*m}" fill="${INK}"/>`;
+  else g+=`<path d="M${lx-6} -196 Q${lx} ${o.smile?-189:-193} ${lx+6} -196" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`;
+  return g+'</g>';
+}
+
+function sheep(o,t){
+  const hop=o.hop||0;
+  let g=`<ellipse cx="${o.x}" cy="${o.y+2}" rx="${60*o.s}" ry="${10*o.s}" fill="#000" opacity="0.22"/>`;
+  g+=`<g transform="translate(${o.x},${o.y-hop}) scale(${o.s*o.dir},${o.s})">`;
+  const leg=(x,ph)=>`<rect x="${x-5}" y="-34" width="10" height="${34+(o.walking?Math.sin(t*12+ph)*3:0)}" rx="4" fill="#3b3633" ${ST}/>`;
+  g+=leg(-36,0)+leg(-16,1.6)+leg(16,3.1)+leg(36,4.7);
+  const C=[[-40,-62,26],[-15,-74,30],[15,-74,30],[40,-62,26],[0,-52,34],[-28,-44,22],[28,-44,22]];
+  g+=C.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${INK}" stroke="${INK}" stroke-width="8"/>`).join('');
+  g+=C.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#f4f0e6"/>`).join('');
+  const gr=o.graze||0;
+  g+=`<g transform="translate(56,-66) rotate(${gr*38})">`+
+     `<ellipse cx="2" cy="-12" rx="11" ry="5" transform="rotate(-25 2 -12)" fill="#3b3633" ${ST}/>`+
+     `<ellipse cx="16" cy="4" rx="21" ry="15" fill="#3b3633" ${ST}/>`+
+     `<circle cx="22" cy="-1" r="4.2" fill="#fff"/><circle cx="23" cy="-1" r="2.2" fill="${INK}"/></g>`;
+  return g+'</g>';
+}
+
+function fire(t,x,y){
+  const fl=(h,w,ph,col)=>{const wob=Math.sin(t*9+ph)*w*0.35, hh=h*(1+0.12*Math.sin(t*13+ph*2));
+    return `<path d="M${-w} 0 Q${-w*0.95} ${-hh*0.45} ${wob} ${-hh} Q${w*0.95} ${-hh*0.45} ${w} 0 Q0 ${h*0.14} ${-w} 0 Z" fill="${col}"/>`;};
+  let g=`<g transform="translate(${x},${y})">`;
+  for(let i=0;i<7;i++){const a=Math.PI*(i/6);g+=`<ellipse cx="${Math.cos(a)*-62}" cy="${6+Math.sin(a)*-6}" rx="18" ry="11" fill="#7d7a73" ${ST}/>`;}
+  g+=`<rect x="-50" y="-14" width="100" height="18" rx="9" fill="#6b4226" ${ST} transform="rotate(14)"/>`;
+  g+=`<rect x="-50" y="-14" width="100" height="18" rx="9" fill="#7a4c2b" ${ST} transform="rotate(-14)"/>`;
+  g+=fl(96,40,0,'#e8562a')+fl(74,30,1.3,'#f59a23')+fl(48,18,2.4,'#ffd84a');
+  for(let i=0;i<5;i++){const ph=(t*0.9+i*0.2)%1;g+=`<circle cx="${Math.sin(i*2.1+t*2)*24}" cy="${-70-ph*130}" r="${3*(1-ph)+0.5}" fill="#ffcf5a" opacity="${1-ph}"/>`;}
+  return g+'</g>';
+}
+
+function bubble(b,t,measure){
+  const [t0,t1]=b.t; if(t<t0||t>t1) return '';
+  const fs=b.chorus?44:40, lh=fs*1.55, padX=fs*0.9, padY=fs*0.55;
+  const w=Math.max(...b.lines.map(l=>measure(l,fs)))+padX*2, h=b.lines.length*lh+padY*2;
+  const sc=lerp(0.5,1,backOut((t-t0)/0.38)), op=Math.min(clamp((t-t0)/0.12),clamp((t1-t)/0.3));
+  const {cx,cy}=b, x0=cx-w/2, y0=cy-h/2;
+  const fill=b.chorus?'#fff6da':'#fffdf7', stroke=b.chorus?'#c9a227':INK, sw=b.chorus?6:4;
+  let tail='',tailCover='';
+  if(b.anchor){
+    const [ax,ay]=b.anchor; const below=ay>cy; const by=below?y0+h:y0;
+    const bx=clamp(lerp(cx,ax,0.55),x0+60,x0+w-60);
+    const tx=lerp(bx,ax,0.82), ty=lerp(by,ay,0.82);
+    tail=`<path d="M${bx-22} ${by} L${tx} ${ty} L${bx+22} ${by} Z" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+    const iy=below?by-sw:by+sw;
+    tailCover=`<path d="M${bx-19} ${iy} L${tx} ${ty-(below?4:-4)} L${bx+19} ${iy} Z" fill="${fill}"/>`;
+  }
+  let s=`<g opacity="${op}" transform="translate(${cx},${cy}) scale(${sc}) translate(${-cx},${-cy})">`;
+  s+=`<rect x="${x0+6}" y="${y0+8}" width="${w}" height="${h}" rx="30" fill="#000" opacity="0.18"/>`;
+  s+=tail+`<rect x="${x0}" y="${y0}" width="${w}" height="${h}" rx="30" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`+tailCover;
+  b.lines.forEach((l,i)=>{s+=`<text x="${cx}" y="${y0+padY+lh*(i+0.5)}" text-anchor="middle" dominant-baseline="central" font-family='${FONT}' font-weight="${b.chorus?700:600}" font-size="${fs}" fill="${b.chorus?'#7a4b00':'#1f2a3a'}">${esc(l)}</text>`;});
+  return s+'</g>';
+}
+
+// ---------- the scene ----------
+let measureCtx;
+function measure(text,fs){measureCtx.font=`600 ${fs}px ${FONT}`;return measureCtx.measureText(text).width;}
+
+function renderAt(t){
+  const G=glory(t);
+  let s='';
+  s+=`<defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1330"/><stop offset="0.6" stop-color="#1b2f58"/><stop offset="1" stop-color="#2c4a78"/></linearGradient>
+    <radialGradient id="glorySky" cx="0.47" cy="0.32" r="0.75"><stop offset="0" stop-color="#fff8dc"/><stop offset="0.35" stop-color="#ffe7a1"/><stop offset="0.75" stop-color="#e9b85c"/><stop offset="1" stop-color="#b5814a"/></radialGradient>
+    <radialGradient id="halo"><stop offset="0" stop-color="#fffbe8" stop-opacity="1"/><stop offset="0.45" stop-color="#ffe9a3" stop-opacity="0.7"/><stop offset="1" stop-color="#ffd36b" stop-opacity="0"/></radialGradient>
+    <radialGradient id="fireGlow"><stop offset="0" stop-color="#ffb347" stop-opacity="0.75"/><stop offset="1" stop-color="#ff8a00" stop-opacity="0"/></radialGradient>
+    <linearGradient id="nightShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#081028" stop-opacity="0"/><stop offset="0.12" stop-color="#081028" stop-opacity="1"/></linearGradient>
+    <mask id="moonM"><circle cx="1640" cy="150" r="46" fill="#fff"/><circle cx="1662" cy="136" r="42" fill="#000"/></mask>
+    <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+  </defs>`;
+
+  // camera
+  const [cs,ccx,ccy]=keys(t,[[0,1.0,960,540],[5.2,1.13,900,640],[8.6,1.0,960,500],[19.2,1.0,960,500],[20.6,0.94,960,520],[26.5,0.94,960,520],[28.2,1.1,780,640],[30.6,1.1,800,640],[34.2,1.05,1180,600]]);
+  s+=`<g transform="translate(960,540) scale(${cs}) translate(${-ccx},${-ccy})">`;
+
+  // sky
+  s+=`<rect x="-400" y="-300" width="2720" height="1700" fill="url(#sky)"/>`;
+  s+=`<rect x="-400" y="-300" width="2720" height="1700" fill="url(#glorySky)" opacity="${G*0.92}"/>`;
+  STARS.forEach(st=>{const tw=0.55+0.45*Math.sin(t*st.f+st.p);s+=`<circle cx="${st.x}" cy="${st.y}" r="${st.r}" fill="#fff" opacity="${tw*(1-G)}"/>`;});
+  s+=`<circle cx="1640" cy="150" r="46" fill="#f6f0d8" mask="url(#moonM)" opacity="${1-G}"/>`;
+
+  // far hills + Bethlehem
+  s+=`<path d="M-400 640 Q 200 520 700 600 Q 1100 660 1300 560 Q 1550 470 1900 540 Q 2150 590 2320 560 L2320 1400 L-400 1400 Z" fill="#33496e" ${ST}/>`;
+  HOUSES.forEach(([x,y,w,h])=>{s+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#c8b48e" ${ST}/><rect x="${x-4}" y="${y-6}" width="${w+8}" height="9" fill="#a8946f" ${ST}/>`;});
+  s+=`<path d="M1612 505 Q1626 470 1640 505 Z" fill="#c8b48e" ${ST}/>`;
+  WINDOWS.forEach(wd=>{if(!wd.lit)return;const f=0.75+0.25*Math.sin(t*2.3+wd.p);s+=`<rect x="${wd.x}" y="${wd.y}" width="12" height="16" rx="3" fill="#ffc94d" opacity="${f}"/>`;});
+  // mid hills + ground
+  s+=`<path d="M-400 760 Q 100 650 600 720 Q 1000 780 1400 700 Q 1800 630 2320 720 L2320 1400 L-400 1400 Z" fill="#4f7350" ${ST}/>`;
+  s+=`<path d="M-400 850 Q 300 800 900 830 Q 1500 860 2320 810 L2320 1400 L-400 1400 Z" fill="#6c8f4e" ${ST}/>`;
+  // olive tree + bushes
+  s+=`<path d="M70 880 Q 60 760 110 700 Q 90 660 60 640 M110 700 Q 140 650 190 640" fill="none" stroke="${INK}" stroke-width="22" stroke-linecap="round"/>`;
+  s+=`<path d="M70 880 Q 60 760 110 700 Q 90 660 60 640 M110 700 Q 140 650 190 640" fill="none" stroke="#6b4a2b" stroke-width="14" stroke-linecap="round"/>`;
+  [[40,600,70],[120,560,80],[210,610,70],[-20,650,60],[160,650,60]].forEach(([x,y,r])=>s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${INK}"/>`);
+  [[40,600,66],[120,560,76],[210,610,66],[-20,650,56],[160,650,56]].forEach(([x,y,r])=>s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#5d7f43"/>`);
+  [[1880,840,44],[1940,860,38],[-120,900,46],[-60,1060,60]].forEach(([x,y,r])=>s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#4f7a3c" ${ST}/>`);
+
+  // ----- actors -----
+  const st=T.startle, up=bump(t,st,0.55)*34;
+  const surprised=t>st&&t<T.b2[0]+1.2;
+  const awe=ramp(t,T.host[0],T.host[0]+0.8)*(1-ramp(t,T.hostOut[0],T.hostOut[1]));
+  const calm=ramp(t,T.b2[0],T.b2[0]+2.2);
+  const walkU=clamp((t-T.walk[0])/(T.walk[1]-T.walk[0]));
+  const walking=t>T.walk[0];
+  const raiseSurprise=(base)=>{const s1=ramp(t,st,st+0.3);return lerp(base,150,s1*(1-calm))+awe*95;};
+  const lookUp=t>st&&t<T.hostOut[1]?[ -2,-5]:[0,0];
+
+  const actors=[];
+  // sheep
+  const SH=[[230,945,0.9,1,0],[420,1000,1.0,-1,1],[330,880,0.72,1,2],[1450,925,0.85,-1,3],[1640,985,1.0,1,4],[1810,935,0.82,-1,5],[1360,1030,1.05,1,6]];
+  SH.forEach(([x,y,s2,dir,i])=>{
+    const follow=i===3||i===6; const dx=follow?walkU*420:0;
+    const graze=t<st? (Math.sin(t*0.9+i*1.7)>0.2?1:0.1) : (t>T.hostOut[1]&&!follow?(Math.sin(t*0.9+i)>0?1:0.2):0);
+    actors.push({y, d:sheep({x:x+dx,y,s:s2,dir:follow&&walking?1:dir,graze:sm(graze),hop:bump(t,st+0.05*i,0.45)*26,walking:follow&&walking},t)});
+  });
+  // shepherd 1 — lead, bearded, staff in left hand
+  {
+    const point=ramp(t,T.b5[0],T.b5[0]+0.5)*(1-ramp(t,T.walk[0],T.walk[0]+0.6));
+    const x=620+walkU*760;
+    actors.push({y:900,d:person({x,y:900,s:1.0,robe:'#a8744a',robeDark:'#7f5534',sash:'#b8463a',cloth:'#e2d6bc',band:'#8a3b2e',beard:'#5a3a22',
+      raiseL:surprised?raiseSurprise(12):12+awe*95, raiseR:surprised?raiseSurprise(8):8+awe*95+point*88, staff:'L',
+      jump:up, look:point>0.2?[4,-1]:lookUp, eyeR:surprised?5.6:4.4, gasp:surprised&&!talking('s1',t)&&t<T.b2[0], mouth:mouthAt('s1',t),
+      blink:blink(t,0.1), walking, walk:t*7, lean:walking?3:0},t)});
+  }
+  // shepherd 2 — young, warming hands at the fire
+  {
+    const warm=1-ramp(t,st,st+0.3);
+    const x=1080+walkU*720;
+    actors.push({y:890,d:person({x,y:890,s:0.92,robe:'#6f86a6',robeDark:'#516884',sash:null,cloth:'#c9b48d',band:'#3d5a80',beard:null,
+      raiseL:surprised?raiseSurprise(14):lerp(14,62,warm)+awe*95, raiseR:surprised?raiseSurprise(10):10+awe*95,
+      jump:bump(t,st+0.08,0.55)*40, look:t<st?[-4,1]:lookUp, eyeR:surprised?5.6:4.4, gasp:surprised&&t<T.b2[0], smile:t>T.b5[0],
+      blink:blink(t,0.6), walking, walk:t*7+1, lean:walking?3:0},t)});
+  }
+  // shepherd 3 — older, white beard, staff in right hand
+  {
+    const x=1250+walkU*640;
+    actors.push({y:940,d:person({x,y:940,s:1.02,robe:'#8b8f5a',robeDark:'#6b6f42',sash:'#5e4a7a',cloth:'#efe9dc',band:'#5e4a7a',beard:'#e9e4da',
+      raiseL:surprised?raiseSurprise(10):10+awe*95, raiseR:surprised?lerp(14,40,ramp(t,st,st+0.3)*(1-calm))+awe*40:14+awe*40, staff:'R',
+      jump:bump(t,st+0.04,0.5)*24, look:t<st?[-3,0]:lookUp, eyeR:surprised?5.6:4.4, gasp:surprised&&t<T.b2[0], smile:t>T.b5[0],
+      blink:blink(t,1.3), walking, walk:t*7+2, lean:walking?3:0},t)});
+  }
+  actors.sort((a,b)=>a.y-b.y);
+
+  // fire (behind shepherd 2 / beside 1)
+  const fx=880, fy=905;
+  s+=`<ellipse cx="${fx}" cy="${fy-40}" rx="${330+12*Math.sin(t*7)}" ry="${230+10*Math.sin(t*7)}" fill="url(#fireGlow)" opacity="${0.75*(1-G*0.6)}"/>`;
+  actors.filter(a=>a.y<fy).forEach(a=>s+=a.d);
+  s+=fire(t,fx,fy);
+  actors.filter(a=>a.y>=fy).forEach(a=>s+=a.d);
+
+  // night shade over the land, lifted by the glory light
+  s+=`<rect x="-400" y="430" width="2720" height="1000" fill="url(#nightShade)" opacity="${0.5*(1-G)}"/>`;
+  s+=`<rect x="-400" y="430" width="2720" height="1000" fill="#ffd77a" opacity="${0.14*G}"/>`;
+  // firelight on top of shade
+  s+=`<ellipse cx="${fx}" cy="${fy-30}" rx="260" ry="170" fill="url(#fireGlow)" opacity="${0.45*(1-G)}"/>`;
+
+  // ----- the angel -----
+  const aIn=ramp(t,T.angelIn[0],T.angelIn[1]);
+  const aOut=ramp(t,T.hostOut[0],T.hostOut[1]);
+  if(G>0.01){
+    const ax=900, ay=lerp(-80,560,aIn)-aOut*520+Math.sin(t*1.6)*8;
+    // rays
+    let rays=''; for(let i=0;i<18;i++){const a=i*20+t*6;rays+=`<path d="M0 0 L${Math.cos((a-3)*Math.PI/180)*1400} ${Math.sin((a-3)*Math.PI/180)*1400} L${Math.cos((a+3)*Math.PI/180)*1400} ${Math.sin((a+3)*Math.PI/180)*1400} Z" fill="#fff6cf"/>`;}
+    s+=`<g transform="translate(${ax},${ay-190})" opacity="${0.2*G}">${rays}</g>`;
+    s+=`<circle cx="${ax}" cy="${ay-190}" r="${300+20*Math.sin(t*2)}" fill="url(#halo)" opacity="${G}"/>`;
+    const gesture=ramp(t,T.b3[0]+0.3,T.b3[0]+1.0)*(1-ramp(t,T.b3[1]-0.6,T.b3[1]));
+    const open=ramp(t,T.b2[0],T.b2[0]+0.5);
+    s+=`<g opacity="${clamp(aIn*1.4)*(1-aOut)}">`+person({x:ax,y:ay,s:1.2,robe:'#fffaf0',robeDark:'#efe3c4',sash:'#e0b84a',belt:'#e0b84a',hair:'#f2c14e',
+      wings:true, phase:0, raiseL:lerp(20,70,open)+awe*40, raiseR:lerp(20,70,open)+gesture*30+awe*40,
+      look:[0,3], mouth:mouthAt('angel',t), smile:true, blink:blink(t,2.2)},t)+`</g>`;
+  }
+  // ----- heavenly host -----
+  const hostIn=t>T.host[0]-0.1&&t<T.hostOut[1]+0.1;
+  if(hostIn){
+    HOST.forEach(([x,y,s2],i)=>{
+      const a=ramp(t,T.host[0]+i*0.1,T.host[0]+i*0.1+0.7)*(1-ramp(t,T.hostOut[0]+i*0.05,T.hostOut[1]));
+      if(a<=0.01) return;
+      const yy=y+170*s2*1.0+Math.sin(t*1.8+i)*10-ramp(t,T.hostOut[0],T.hostOut[1])*200;
+      const sing=talking('host',t);
+      s+=`<g opacity="${a}"><circle cx="${x}" cy="${yy-210*s2}" r="${150*s2}" fill="url(#halo)"/>`+
+        person({x,y:yy+180*s2,s:s2,robe:'#fffaf0',robeDark:'#efe3c4',sash:'#e0b84a',belt:'#e0b84a',hair:i%3?'#f2c14e':'#c98a3c',wings:true,phase:i,
+          raiseL:110+Math.sin(t*2+i)*12, raiseR:110+Math.cos(t*2+i)*12, mouth:sing?0.3+0.7*Math.abs(Math.sin(t*6+i)):0, smile:!sing, blink:blink(t,i*0.37)},t)+`</g>`;
+    });
+  }
+
+  // speech bubbles (world space, anchored to speakers)
+  const heads={
+    s1:[620+walkU*760, 900-250-up], angel:[900, lerp(-80,560,aIn)-260],
+  };
+  BUBBLES.forEach(b=>{s+=bubble({...b,anchor:b.chorus?null:heads[b.who]},t,measure);});
+  s+='</g>'; // camera
+
+  // ----- screen-space overlays -----
+  s+=`<rect x="0" y="0" width="1920" height="1080" fill="url(#vig)"/>`;
+  // reference chip
+  s+=`<g opacity="${ramp(t,0.6,1.4)*(1-ramp(t,33.2,33.9))}"><rect x="48" y="44" width="250" height="64" rx="32" fill="#0b1330" opacity="0.62"/>`+
+     `<text x="173" y="77" text-anchor="middle" dominant-baseline="central" font-family='${FONT}' font-weight="700" font-size="32" fill="#ffe7a1">ಲೂಕ 2:8-15</text></g>`;
+  // lower-third caption
+  const cap=ramp(t,1.0,1.7)*(1-ramp(t,4.6,5.2));
+  if(cap>0) s+=`<g opacity="${cap}"><rect x="${960-340}" y="940" width="680" height="76" rx="38" fill="#0b1330" opacity="0.7"/>`+
+     `<text x="960" y="978" text-anchor="middle" dominant-baseline="central" font-family='${FONT}' font-weight="600" font-size="36" fill="#fff">ಬೆತ್ಲೆಹೇಮ್ ಹತ್ರದ ಹೊಲ · ರಾತ್ರಿ</text></g>`;
+  // fades
+  const black=Math.max(1-ramp(t,0,1.0), ramp(t,DURATION-1.0,DURATION));
+  if(black>0) s+=`<rect x="0" y="0" width="1920" height="1080" fill="#000" opacity="${black}"/>`;
+
+  document.getElementById('stage').innerHTML=s;
+}
+
+// boot: wait for fonts, then either play live (preview) or wait for the renderer
+window.DURATION=DURATION;
+window.ready=false;
+(async()=>{
+  measureCtx=document.createElement('canvas').getContext('2d');
+  await document.fonts.load(`600 40px ${FONT}`,'ಕನ್ನಡ');
+  await document.fonts.load(`700 44px ${FONT}`,'ಕನ್ನಡ');
+  await document.fonts.ready;
+  renderAt(0);
+  window.renderAt=renderAt;
+  window.ready=true;
+  if(!location.search.includes('render')){ // live preview in a normal browser
+    const t0=performance.now();
+    const loop=()=>{const t=((performance.now()-t0)/1000)%DURATION;renderAt(t);requestAnimationFrame(loop)};
+    loop();
+  }
+})();
+</script>
+</body>
+</html>
