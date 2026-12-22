@@ -1,72 +1,72 @@
-<div style="background-color:#FAF8F3; color:#17212B; font-size:30px; line-height:1.5; font-family:'Noto Sans',sans-serif; max-width:960px; margin:0 auto; padding:30px;">
+<div style="background-color:#FAF8F3; color:#17212B; font-size:17px; line-height:1.5; font-family:'Noto Sans',sans-serif; max-width:960px; margin:0 auto; padding:16px;">
 
-<h1 style="text-align:center; color:#153E75; font-size:52px; font-weight:bold;">SLA Sentinal</h1>
+<h1 style="text-align:center; color:#153E75; font-size:30px; font-weight:bold;">SLA Sentinal</h1>
 
-<h2 style="text-align:center; color:#176B63; font-size:42px; font-weight:bold;">The problems, the users and why it matters</h2>
+<h2 style="text-align:center; color:#176B63; font-size:24px; font-weight:bold;">The problems, the users and why it matters</h2>
 
-<hr style="border:0; border-top:2px solid #190be1; margin:28px 0;" />
+<hr style="border:0; border-top:2px solid #190be1; margin:20px 0;" />
 
-<h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">What problem does it solve?</h3>
+<h3 style="text-align:center; color:#7A3E65; font-size:21px; font-weight:bold;">What problem does it solve?</h3>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">Telecom companies sign contracts with businesses and promise:</p>
+<p style="font-size:17px; line-height:1.5; margin:0 0 1.2em 0;">Telecom companies sign contracts with businesses and promise:</p>
 
-<blockquote style="font-size:31px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:18px 22px; margin:0 0 1.4em 0;"><em>"If our services break, we will get them back up within X hours. Otherwise, we will pay a penalty based on the SLA signed with you."</em></blockquote>
+<blockquote style="font-size:18px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:12px 14px; margin:0 0 1.4em 0;"><em>"If our services break, we will get them back up within X hours. Otherwise, we will pay a penalty based on the SLA signed with you."</em></blockquote>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;">When many things break at once, the repair team decides what to fix first based on <strong>how technical and how severe the problem looks</strong>, not on <strong>how much it could cost the company in revenue</strong>.</p>
+<p style="font-size:17px; line-height:1.5; margin:0 0 1.2em 0;">When many things break at once, the repair team decides what to fix first based on <strong>how technical and how severe the problem looks</strong>, not on <strong>how much it could cost the company in revenue</strong>.</p>
 
-<ul style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0; padding-left:1.4em;">
+<ul style="font-size:17px; line-height:1.5; margin:0 0 1.2em 0; padding-left:1.4em;">
 <li style="margin:0 0 0.6em 0;"><strong style="color:#8A5A00;">Example 1: Small business, cut cable.</strong> It looks scary, but the shop has <strong>6 hours</strong> before the SLA is breached, and the breach might not cost the company much.</li>
 <li style="margin:0 0 0.6em 0;"><strong style="color:#8A5A00;">Example 2: Hospital, small hardware fault.</strong> It looks minor, but the SLA is breached in the next <strong>20 minutes</strong> and carries a <strong>hefty fine</strong> for the company.</li>
 </ul>
 
-<p style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0;"><strong>This is where our AI comes in.</strong> A normal queue would pick the high-severity incident first. <strong>SLA Sentinal</strong> puts the hardware fault first because it costs the company the most.</p>
+<p style="font-size:17px; line-height:1.5; margin:0 0 1.2em 0;"><strong>This is where our AI comes in.</strong> A normal queue would pick the high-severity incident first. <strong>SLA Sentinal</strong> puts the hardware fault first because it costs the company the most.</p>
 
-<h4 style="text-align:center; color:#8A5A00; font-size:33px; font-weight:bold;">What the app does</h4>
+<h4 style="text-align:center; color:#8A5A00; font-size:19px; font-weight:bold;">What the app does</h4>
 
-<ol style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0; padding-left:1.6em;">
+<ol style="font-size:17px; line-height:1.5; margin:0 0 1.2em 0; padding-left:1.6em;">
 <li style="margin:0 0 0.6em 0;"><strong>Predicts breaches</strong> before they happen.</li>
 <li style="margin:0 0 0.6em 0;"><strong>Prioritises</strong> the most urgent and costly issues by ranking them on a <strong>risk score</strong>.</li>
 <li style="margin:0 0 0.6em 0;"><strong>Assigns a crew member automatically</strong> so the issue gets fixed as early as possible.</li>
-<li style="margin:0 0 0.6em 0;"><strong>Keeps a human in charge.</strong> Any risky change needs a person to click <span style="background:#176B63; color:#FFFFFF; font-size:24px; font-weight:bold; padding:2px 12px; border-radius:6px;">Approve</span>.</li>
+<li style="margin:0 0 0.6em 0;"><strong>Keeps a human in charge.</strong> Any risky change needs a person to click <span style="background:#176B63; color:#FFFFFF; font-size:14px; font-weight:bold; padding:2px 12px; border-radius:6px;">Approve</span>.</li>
 <li style="margin:0 0 0.6em 0;"><strong>Shows the revenue saved</strong> for the company by the SLA Sentinal queue prioritisation.</li>
 </ol>
 
-<hr style="border:0; border-top:2px solid #190be1; margin:28px 0;" />
+<hr style="border:0; border-top:2px solid #190be1; margin:20px 0;" />
 
-<h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">Who will use this?</h3>
+<h3 style="text-align:center; color:#7A3E65; font-size:21px; font-weight:bold;">Who will use this?</h3>
 
-<table style="width:100%; border-collapse:collapse; font-size:28px; line-height:1.5; margin:0 0 1.4em 0; background:#FFFDF6;">
+<table style="width:100%; border-collapse:collapse; font-size:16px; line-height:1.5; margin:0 0 1.4em 0; background:#FFFDF6;">
 <thead>
 <tr>
-<th style="background:#153E75; color:#FFFFFF; text-align:left; padding:12px 16px; border:1px solid #E9E1CC;">User</th>
-<th style="background:#153E75; color:#FFFFFF; text-align:left; padding:12px 16px; border:1px solid #E9E1CC;">What they do with SLA Sentinal</th>
+<th style="background:#153E75; color:#FFFFFF; text-align:left; padding:8px 10px; border:1px solid #E9E1CC;">User</th>
+<th style="background:#153E75; color:#FFFFFF; text-align:left; padding:8px 10px; border:1px solid #E9E1CC;">What they do with SLA Sentinal</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="padding:12px 16px; border:1px solid #E9E1CC; font-weight:bold; color:#176B63;">Network Operations Engineers <em style="font-weight:normal; color:#B03A2E;">(main users)</em></td>
-<td style="padding:12px 16px; border:1px solid #E9E1CC;">Watch the live list, see what's urgent, and approve actions.</td>
+<td style="padding:8px 10px; border:1px solid #E9E1CC; font-weight:bold; color:#176B63;">Network Operations Engineers <em style="font-weight:normal; color:#B03A2E;">(main users)</em></td>
+<td style="padding:8px 10px; border:1px solid #E9E1CC;">Watch the live list, see what's urgent, and approve actions.</td>
 </tr>
 <tr>
-<td style="padding:12px 16px; border:1px solid #E9E1CC; font-weight:bold; color:#176B63;">Shift leads and managers</td>
-<td style="padding:12px 16px; border:1px solid #E9E1CC;">Check that crews are sent promptly to fix issues.</td>
+<td style="padding:8px 10px; border:1px solid #E9E1CC; font-weight:bold; color:#176B63;">Shift leads and managers</td>
+<td style="padding:8px 10px; border:1px solid #E9E1CC;">Check that crews are sent promptly to fix issues.</td>
 </tr>
 <tr>
-<td style="padding:12px 16px; border:1px solid #E9E1CC; font-weight:bold; color:#176B63;">Account managers</td>
-<td style="padding:12px 16px; border:1px solid #E9E1CC;">See which important customers are at risk and call them before the deadline.</td>
+<td style="padding:8px 10px; border:1px solid #E9E1CC; font-weight:bold; color:#176B63;">Account managers</td>
+<td style="padding:8px 10px; border:1px solid #E9E1CC;">See which important customers are at risk and call them before the deadline.</td>
 </tr>
 <tr>
-<td style="padding:12px 16px; border:1px solid #E9E1CC; font-weight:bold; color:#176B63;">Leadership</td>
-<td style="padding:12px 16px; border:1px solid #E9E1CC;">See how many fines and breaches the app prevents and how much money it saves.</td>
+<td style="padding:8px 10px; border:1px solid #E9E1CC; font-weight:bold; color:#176B63;">Leadership</td>
+<td style="padding:8px 10px; border:1px solid #E9E1CC;">See how many fines and breaches the app prevents and how much money it saves.</td>
 </tr>
 </tbody>
 </table>
 
-<hr style="border:0; border-top:2px solid #190be1; margin:28px 0;" />
+<hr style="border:0; border-top:2px solid #190be1; margin:20px 0;" />
 
-<h3 style="text-align:center; color:#7A3E65; font-size:36px; font-weight:bold;">Why does it matter today?</h3>
+<h3 style="text-align:center; color:#7A3E65; font-size:21px; font-weight:bold;">Why does it matter today?</h3>
 
-<ul style="font-size:30px; line-height:1.5; margin:0 0 1.2em 0; padding-left:1.4em;">
+<ul style="font-size:17px; line-height:1.5; margin:0 0 1.2em 0; padding-left:1.4em;">
 <li style="margin:0 0 0.6em 0;"><strong style="color:#8A5A00;">Everything depends on connectivity.</strong> Businesses stop when the network is down, and a few minutes of delay can cost far more than it used to.</li>
 <li style="margin:0 0 0.6em 0;"><strong style="color:#8A5A00;">Margins are under pressure.</strong> Telecom margins are tight, so revenue lost to SLA penalties hurts.</li>
 <li style="margin:0 0 0.6em 0;"><strong style="color:#8A5A00;">Trustworthy AI is expected.</strong> Companies want AI that explains itself, hides private data, and lets humans overrule it. SLA Sentinal is built this way, following <strong>Infosys's Responsible AI guidelines and guardrails</strong>.</li>
