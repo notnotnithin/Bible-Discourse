@@ -72,4 +72,35 @@
 <li style="margin:0 0 0.6em 0;"><strong style="color:#8A5A00;">Trustworthy AI is expected.</strong> Companies want AI that explains itself, hides private data, and lets humans overrule it. SLA Sentinal is built this way, following <strong>Infosys's Responsible AI guidelines and guardrails</strong>.</li>
 </ul>
 
+<hr style="border:0; border-top:2px solid #190be1; margin:20px 0;" />
+
+<h3 style="text-align:center; color:#7A3E65; font-size:21px; font-weight:bold;">How do the live incidents work?</h3>
+
+<p style="font-size:17px; line-height:1.5; margin:0 0 1.2em 0;">The live incidents are <strong>fake</strong>. A simple timer in the browser creates them, and nothing in the app is connected to a real network or monitoring system.</p>
+
+<h4 style="text-align:center; color:#8A5A00; font-size:19px; font-weight:bold;">The steps</h4>
+
+<ol style="font-size:17px; line-height:1.5; margin:0 0 1.2em 0; padding-left:1.6em;">
+<li style="margin:0 0 0.6em 0;"><strong>A timer in the browser.</strong> While the <span style="background:#176B63; color:#FFFFFF; font-size:14px; font-weight:bold; padding:2px 12px; border-radius:6px;">Live intake</span> switch in the top bar is on (it's on by default), the page asks the backend for one new incident every <strong>45 seconds</strong>.</li>
+<li style="margin:0 0 0.6em 0;"><strong>The backend invents the incident.</strong> The request goes to the <code style="background:#EFE9DA; color:#B03A2E; font-size:15px; padding:1px 6px; border-radius:4px;">POST /api/incidents/live</code> endpoint, and <code style="background:#EFE9DA; color:#B03A2E; font-size:15px; padding:1px 6px; border-radius:4px;">generate_live_incident</code> builds it from random choices:
+<ol type="a" style="font-size:17px; line-height:1.5; margin:0.4em 0 0.4em 0; padding-left:1.4em;">
+<li style="margin:0 0 0.4em 0;">A random customer from the <strong>25 fictional ones</strong>.</li>
+<li style="margin:0 0 0.4em 0;">A random severity. <strong>Sev2</strong> and <strong>Sev3</strong> are most common, and <strong>Sev1</strong> is rare.</li>
+<li style="margin:0 0 0.4em 0;">A random fault type, such as a fiber cut or a router failure.</li>
+<li style="margin:0 0 0.4em 0;">A short history and a problem description written from templates.</li>
+</ol>
+</li>
+<li style="margin:0 0 0.6em 0;"><strong>It is saved</strong> to the SQLite database.</li>
+<li style="margin:0 0 0.6em 0;"><strong>The AI handles it automatically:</strong>
+<ol type="a" style="font-size:17px; line-height:1.5; margin:0.4em 0 0.4em 0; padding-left:1.4em;">
+<li style="margin:0 0 0.4em 0;">The triage agent reads its description and gives it a priority.</li>
+<li style="margin:0 0 0.4em 0;">The scoring engine adds it to the ranked list.</li>
+<li style="margin:0 0 0.4em 0;">The dispatcher can assign a free crew.</li>
+<li style="margin:0 0 0.4em 0;">Finally, a toast pops up: <em>"New incident INC-xxx ingested"</em>.</li>
+</ol>
+</li>
+</ol>
+
+<blockquote style="font-size:18px; line-height:1.9; color:#000000; font-weight:500; background:#FFFDF6; border:1px solid #E9E1CC; border-left:6px solid #C9A227; padding:12px 14px; margin:0 0 1.4em 0;">This feed simulates tickets arriving from a real monitoring system. In production, an alarm or an incident management system would send these in place of the random generator.</blockquote>
+
 </div>
