@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<title>Luke 2:15-21 · The shepherds find the child</title>
+<style>
+  html,body{margin:0;padding:0;background:#000;overflow:hidden}
+  svg{display:block;width:1920px;height:1080px}
+</style>
+</head>
+<body>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080"></svg>
+<script>
+/* Luke 2:15-21 — the shepherds hurry to Bethlehem, find the sign, tell what they heard,
+   Mary ponders, the shepherds go back praising, and on the eighth day the child is named Jesus.
+   Same characters and drawing style as shepherds-angels.html (Luke 2:8-15).
+   Every frame is a pure function of time t (seconds): renderAt(t).
+   Open in a browser to preview; render.mjs drives it frame by frame to make the MP4. */
+
+const DURATION = 52;
+const FONT = '"Noto Sans Kannada", "Kannada Sangam MN", sans-serif';
+const INK = '#2a2320';
+
+// ---------- helpers ----------
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const lerp=(a,b,u)=>a+(b-a)*u;
+const sm=u=>{u=clamp(u);return u*u*(3-2*u)};
+const ramp=(t,a,b)=>sm((t-a)/(b-a));
+const lin=(t,a,b)=>clamp((t-a)/(b-a));
+const backOut=u=>{u=clamp(u);const c=1.9;return 1+(c+1)*Math.pow(u-1,3)+c*Math.pow(u-1,2)};
+const bump=(t,a,d)=>{const u=(t-a)/d;return u<0||u>1?0:Math.sin(Math.PI*u)};
+function rng(seed){return()=>{seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function keys(t,ks){
+  if(t<=ks[0][0]) return ks[0].slice(1);
+  for(let i=0;i<ks.length-1;i++){const A=ks[i],B=ks[i+1];
+    if(t<=B[0]){const u=sm((t-A[0])/(B[0]-A[0]));return A.slice(1).map((v,j)=>lerp(v,B[j+1],u));}}
+  return ks[ks.length-1].slice(1);
+}
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const blink=(t,seed)=>{const p=3.1+seed*0.9;const ph=(t+seed*1.7)%p;return ph<0.13?0.12:1};
+const ST=`stroke="${INK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"`;
+
+// ---------- timeline ----------
+const S1=[0,10.6], S2=[10.0,25.6], S3=[25.0,37.2], S4=[37.0,DURATION];
+const BUB={
+  a1:{t:[2.0,5.6], lines:['ಬೇಗ ಬನ್ನಿ!','ಗೋದಲಿಯಲ್ಲಿರೋ ಕೂಸನ್ನ ಹುಡುಕೋಣ!']},
+  a2:{t:[7.2,10.2], lines:['ಅಲ್ಲಿ ನೋಡಿ –','ದೀಪ ಉರೀತಿದೆ!']},
+  b1:{t:[18.0,21.6], lines:['ದೂತ ಹೇಳಿದ್ದು ಈ ಕೂಸಿನ ಬಗ್ಗೆನೇ –','ರಕ್ಷಕ, ಕ್ರಿಸ್ತನಾದ ಕರ್ತನು!']},
+  c1:{t:[26.9,29.5], lines:['ನಮ್ಮ ರಕ್ಷಕ ಹುಟ್ಟಿದ್ದಾನೆ!','ನಾವೇ ಕಣ್ಣಾರೆ ನೋಡಿದ್ವಿ!']},
+  c2:{t:[29.3,31.1], lines:['ಏನು?! ನಿಜವಾಗ್ಲೂ?!']},
+  c3:{t:[31.8,36.4], lines:['ದೇವರಿಗೆ ಮಹಿಮೆ!','ಹೇಳಿದ ಹಾಗೇ ಎಲ್ಲಾ ಕೇಳಿದ್ವಿ, ನೋಡಿದ್ವಿ!'], chorus:true},
+  d1:{t:[41.0,44.2], lines:['ಇವನ ಹೆಸರು ಯೇಸು']},
+};
+const on=(k,t)=>{const b=BUB[k];return t>b.t[0]+0.2&&t<b.t[1]-0.5};
+const mouth=(k,t,ph=0)=>on(k,t)?0.25+0.75*Math.abs(Math.sin(t*11.5+ph)):0;
+
+// ---------- static random scenery ----------
+const R=rng(11);
+const STARS=Array.from({length:190},()=>({x:-200+R()*3700,y:-80+R()*560,r:0.8+R()*2.1,p:R()*6.28,f:0.8+R()*2.2}));
+const HOUSES=[[-80,240,230,'#d6c29a'],[170,210,270,'#cdb68c'],[400,260,220,'#dcc9a2'],[690,220,290,'#c9b089'],[940,270,240,'#d8c49c'],
+  [1240,230,280,'#cfb98f'],[1500,250,230,'#dcc8a0'],[1780,220,270,'#ccb48b'],[2030,260,250,'#d9c59d'],[2320,230,220,'#cfb88e']];
+const GROUND=830;
+const WIN=[];
+HOUSES.forEach(([x,w,h],i)=>{[0.22,0.68].forEach((f,k)=>WIN.push({x:x+w*f,y:GROUND-h*0.66,lit:R()>0.55,p:R()*6,house:i}));});
+const COBBLE=Array.from({length:120},()=>({x:-200+R()*3600,y:GROUND+30+R()*240,r:14+R()*20}));
+const STRAW=Array.from({length:90},()=>({x:R()*1920,y:840+R()*230,a:-40+R()*80,l:18+R()*26}));
+const STONES=Array.from({length:40},()=>({x:R()*1920,y:R()*780,rx:40+R()*70,ry:26+R()*36}));
+
+// ---------- characters ----------
+const S1C={robe:'#a8744a',robeDark:'#7f5534',sash:'#b8463a',cloth:'#e2d6bc',band:'#8a3b2e',beard:'#5a3a22'};   // lead, staff L
+const S2C={robe:'#6f86a6',robeDark:'#516884',sash:null,cloth:'#c9b48d',band:'#3d5a80',beard:null};             // young
+const S3C={robe:'#8b8f5a',robeDark:'#6b6f42',sash:'#5e4a7a',cloth:'#efe9dc',band:'#5e4a7a',beard:'#e9e4da'};   // old, staff R
+const MARY={robe:'#3f6fb0',robeDark:'#2f5590',sash:null,cloth:'#eef2f8',band:'#3f6fb0',beard:null,belt:'#c9a227'};
+const JOSEPH={robe:'#8a6a45',robeDark:'#6b5034',sash:'#4f6b3a',cloth:'#d8c7a5',band:'#6b4a2b',beard:'#4a3020'};
+const TOWN1={robe:'#b5654a',robeDark:'#8e4a35',sash:null,cloth:'#e9dcc2',band:'#7a3b2a',beard:'#6a4a32'};
+const TOWN2={robe:'#7d5c8a',robeDark:'#5e4468',sash:null,cloth:'#f0e6d8',band:'#7d5c8a',beard:null};
+
+function arm(side,raise,o,hasStaff){
+  const sx=side*34, r=side<0?raise:-raise;
+  let s=`<g transform="translate(${sx},-166) rotate(${r})">`;
+  s+=`<rect x="-12" y="-8" width="24" height="86" rx="12" fill="${o.robe}" ${ST}/>`;
+  s+=`<rect x="-12" y="58" width="24" height="12" fill="${o.robeDark}" opacity="0.6"/>`;
+  s+=`<circle cx="0" cy="82" r="11" fill="#fff" ${ST}/>`;
+  if(hasStaff){
+    s+=`<g transform="translate(0,82) rotate(${-r})">`+
+       `<path d="M0 88 L0 -150 Q0 -186 26 -186 Q48 -186 48 -164" fill="none" stroke="${INK}" stroke-width="13"/>`+
+       `<path d="M0 88 L0 -150 Q0 -186 26 -186 Q48 -186 48 -164" fill="none" stroke="#8a5f36" stroke-width="6"/>`+
+       `<circle cx="0" cy="0" r="11" fill="#fff" ${ST}/></g>`;
+  }
+  return s+'</g>';
+}
+
+function baby(rot=0,glow=0){ // swaddled baby, centred on its body
+  let s=`<g transform="rotate(${rot})">`;
+  if(glow>0) s+=`<circle cx="-10" cy="-4" r="${90+10*glow}" fill="url(#halo)" opacity="${glow}"/>`;
+  s+=`<ellipse cx="8" cy="0" rx="52" ry="24" fill="#f6eedc" ${ST}/>`;
+  for(let i=0;i<4;i++){const x=-14+i*20;s+=`<path d="M${x} -22 Q${x+10} 0 ${x} 22" fill="none" stroke="#cdbb93" stroke-width="5"/>`;}
+  s+=`<circle cx="-44" cy="-4" r="20" fill="#fff" ${ST}/>`;
+  s+=`<path d="M-62 -10 Q-46 -30 -28 -14" fill="#f6eedc" ${ST}/>`;
+  s+=`<path d="M-52 -2 q4 3 8 0 M-40 -2 q4 3 8 0" fill="none" stroke="${INK}" stroke-width="2.6" stroke-linecap="round"/>`;
+  s+=`<path d="M-48 7 q4 3 8 0" fill="none" stroke="${INK}" stroke-width="2.4" stroke-linecap="round"/>`;
+  return s+'</g>';
+}
+
+function person(o,t){
+  const sc=o.s||1, jump=o.jump||0, lean=o.lean||0, K=(o.kneel||0)*62;
+  const step=o.walk||0;
+  const fx=o.walking?Math.sin(step)*16:0;
+  let g=`<ellipse cx="${o.x}" cy="${o.y+2}" rx="${(58+K*0.3)*sc}" ry="${12*sc}" fill="#000" opacity="${0.25*(1-clamp(jump/120))}"/>`;
+  g+=`<g transform="translate(${o.x},${o.y-jump}) scale(${(o.flip?-1:1)*sc},${sc}) rotate(${lean})">`;
+  if(K<30) g+=`<ellipse cx="${-18+fx}" cy="-4" rx="15" ry="8" fill="#5a3d26" ${ST}/><ellipse cx="${18-fx}" cy="-4" rx="15" ry="8" fill="#5a3d26" ${ST}/>`;
+  if(o.cloth) g+=`<path d="M-44 ${-214+K} Q-46 ${-266+K} 0 ${-262+K} Q46 ${-266+K} 44 ${-214+K} L50 ${-164+K} L-50 ${-164+K} Z" fill="${o.cloth}" ${ST}/>`;
+  const wb=54+K*0.35;
+  g+=`<path d="M-36 ${-176+K} Q0 ${-188+K} 36 ${-176+K} L${wb} -12 Q0 2 ${-wb} -12 Z" fill="${o.robe}" ${ST}/>`;
+  if(o.sash&&K<1) g+=`<path d="M-34 -174 L-10 -176 L44 -40 L50 -14 L30 -10 Z" fill="${o.sash}" ${ST}/>`;
+  g+=`<g transform="translate(0,${K})">`;
+  g+=`<path d="M-44 -100 Q0 -92 44 -100 L45 -88 Q0 -80 -45 -88 Z" fill="${o.belt||'#6b4a2b'}" ${ST}/>`;
+  g+=arm(-1,o.raiseL??10,o,o.staff==='L');
+  g+=arm(1,o.raiseR??10,o,o.staff==='R');
+  if(o.hold) g+=`<g transform="translate(4,-104) scale(1.12)">${baby(-12,o.holdGlow||0)}</g>`;
+  g+=`<circle cx="0" cy="-215" r="35" fill="#fff" ${ST}/>`;
+  if(o.beard) g+=`<path d="M-30 -206 Q-32 -168 0 -166 Q32 -168 30 -206 Q16 -192 0 -194 Q-16 -192 -30 -206 Z" fill="${o.beard}" ${ST}/>`;
+  if(o.cloth){
+    g+=`<path d="M-37 -220 Q-40 -258 0 -258 Q40 -258 37 -220 Q0 -232 -37 -220 Z" fill="${o.cloth}" ${ST}/>`;
+    g+=`<path d="M-37 -221 Q0 -233 37 -221" fill="none" stroke="${o.band}" stroke-width="7"/>`;
+  }
+  const [lx,ly]=o.look||[0,0], er=o.eyeR||4.4, bl=o.blink??1;
+  if(o.closed) g+=`<path d="M${lx-17} -211 q5 4 10 0 M${lx+7} -211 q5 4 10 0" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`;
+  else g+=`<g transform="translate(${lx},${ly})"><ellipse cx="-12" cy="-212" rx="${er}" ry="${er*bl}" fill="${INK}"/><ellipse cx="12" cy="-212" rx="${er}" ry="${er*bl}" fill="${INK}"/></g>`;
+  const m=o.mouth||0;
+  if(o.gasp) g+=`<ellipse cx="${lx}" cy="-193" rx="5" ry="7" fill="${INK}"/>`;
+  else if(m>0) g+=`<ellipse cx="${lx}" cy="-194" rx="6.5" ry="${1.5+5.5*m}" fill="${INK}"/>`;
+  else g+=`<path d="M${lx-6} -196 Q${lx} ${o.smile?-189:-193} ${lx+6} -196" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`;
+  return g+'</g></g>';
+}
+const headOf=(x,y,s=1,kneel=0,jump=0)=>[x,y-jump-(250-kneel*62)*s];
+
+function sheep(o,t){
+  const hop=o.hop||0;
+  let g=`<ellipse cx="${o.x}" cy="${o.y+2}" rx="${60*o.s}" ry="${10*o.s}" fill="#000" opacity="0.22"/>`;
+  g+=`<g transform="translate(${o.x},${o.y-hop}) scale(${o.s*o.dir},${o.s})">`;
+  const leg=(x,ph)=>`<rect x="${x-5}" y="-34" width="10" height="${34+(o.walking?Math.sin(t*12+ph)*3:0)}" rx="4" fill="#3b3633" ${ST}/>`;
+  g+=leg(-36,0)+leg(-16,1.6)+leg(16,3.1)+leg(36,4.7);
+  const C=[[-40,-62,26],[-15,-74,30],[15,-74,30],[40,-62,26],[0,-52,34],[-28,-44,22],[28,-44,22]];
+  g+=C.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${INK}" stroke="${INK}" stroke-width="8"/>`).join('');
+  g+=C.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#f4f0e6"/>`).join('');
+  const gr=o.graze||0;
+  g+=`<g transform="translate(56,-66) rotate(${gr*38})">`+
+     `<ellipse cx="2" cy="-12" rx="11" ry="5" transform="rotate(-25 2 -12)" fill="#3b3633" ${ST}/>`+
+     `<ellipse cx="16" cy="4" rx="21" ry="15" fill="#3b3633" ${ST}/>`+
+     `<circle cx="22" cy="-1" r="4.2" fill="#fff"/><circle cx="23" cy="-1" r="2.2" fill="${INK}"/></g>`;
+  return g+'</g>';
+}
+
+let measureCtx;
+function measure(text,fs,w=600){measureCtx.font=`${w} ${fs}px ${FONT}`;return measureCtx.measureText(text).width;}
+
+function bubble(b,t,cx,cy,anchor){
+  const [t0,t1]=b.t; if(t<t0||t>t1) return '';
+  const fs=b.chorus?44:40, lh=fs*1.55, padX=fs*0.9, padY=fs*0.55;
+  const w=Math.max(...b.lines.map(l=>measure(l,fs)))+padX*2, h=b.lines.length*lh+padY*2;
+  const sc=lerp(0.5,1,backOut((t-t0)/0.38)), op=Math.min(clamp((t-t0)/0.12),clamp((t1-t)/0.3));
+  const x0=cx-w/2, y0=cy-h/2;
+  const fill=b.chorus?'#fff6da':'#fffdf7', stroke=b.chorus?'#c9a227':INK, sw=b.chorus?6:4;
+  let tail='',tailCover='';
+  if(anchor){
+    const [ax,ay]=anchor; const below=ay>cy; const by=below?y0+h:y0;
+    const bx=clamp(lerp(cx,ax,0.55),x0+60,x0+w-60);
+    const tx=lerp(bx,ax,0.82), ty=lerp(by,ay,0.82);
+    tail=`<path d="M${bx-22} ${by} L${tx} ${ty} L${bx+22} ${by} Z" fill="${fill}" stroke="${stroke}" stroke-width="${sw}" stroke-linejoin="round"/>`;
+    const iy=below?by-sw:by+sw;
+    tailCover=`<path d="M${bx-19} ${iy} L${tx} ${ty-(below?4:-4)} L${bx+19} ${iy} Z" fill="${fill}"/>`;
+  }
+  let s=`<g opacity="${op}" transform="translate(${cx},${cy}) scale(${sc}) translate(${-cx},${-cy})">`;
+  s+=`<rect x="${x0+6}" y="${y0+8}" width="${w}" height="${h}" rx="30" fill="#000" opacity="0.18"/>`;
+  s+=tail+`<rect x="${x0}" y="${y0}" width="${w}" height="${h}" rx="30" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`+tailCover;
+  b.lines.forEach((l,i)=>{s+=`<text x="${cx}" y="${y0+padY+lh*(i+0.5)}" text-anchor="middle" dominant-baseline="central" font-family='${FONT}' font-weight="${b.chorus?700:600}" font-size="${fs}" fill="${b.chorus?'#7a4b00':'#1f2a3a'}">${esc(l)}</text>`;});
+  return s+'</g>';
+}
+
+function pill(text,cx,cy,op,fs=36,bg='#0b1330',col='#fff',w8=600){
+  if(op<=0.01) return '';
+  const w=measure(text,fs,w8)+fs*1.8, h=fs*2.1;
+  return `<g opacity="${op}"><rect x="${cx-w/2}" y="${cy-h/2}" width="${w}" height="${h}" rx="${h/2}" fill="${bg}" opacity="0.72"/>`+
+    `<text x="${cx}" y="${cy}" text-anchor="middle" dominant-baseline="central" font-family='${FONT}' font-weight="${w8}" font-size="${fs}" fill="${col}">${esc(text)}</text></g>`;
+}
+
+// ---------- shared defs ----------
+const DEFS=`<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1330"/><stop offset="0.6" stop-color="#1b2f58"/><stop offset="1" stop-color="#2c4a78"/></linearGradient>
+  <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5d96"/><stop offset="0.5" stop-color="#d48f9a"/><stop offset="0.85" stop-color="#ffc98a"/><stop offset="1" stop-color="#ffe2a8"/></linearGradient>
+  <linearGradient id="day" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc6ee"/><stop offset="0.7" stop-color="#cfe6f4"/><stop offset="1" stop-color="#f6ecd2"/></linearGradient>
+  <radialGradient id="halo"><stop offset="0" stop-color="#fffbe8" stop-opacity="1"/><stop offset="0.45" stop-color="#ffe9a3" stop-opacity="0.7"/><stop offset="1" stop-color="#ffd36b" stop-opacity="0"/></radialGradient>
+  <radialGradient id="lampGlow"><stop offset="0" stop-color="#ffd58a" stop-opacity="0.85"/><stop offset="0.5" stop-color="#f0a040" stop-opacity="0.3"/><stop offset="1" stop-color="#e08a20" stop-opacity="0"/></radialGradient>
+  <linearGradient id="stableIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd98f"/><stop offset="1" stop-color="#b06a2c"/></linearGradient>
+  <linearGradient id="nightShade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#081028" stop-opacity="0"/><stop offset="0.12" stop-color="#081028" stop-opacity="1"/></linearGradient>
+  <mask id="moonM"><circle cx="2900" cy="150" r="46" fill="#fff"/><circle cx="2922" cy="136" r="42" fill="#000"/></mask>
+  <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75"><stop offset="0.6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.55"/></radialGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>`;
+
+// ================= SCENE: the street (night, then dawn) =================
+function street(t, D, cam, actors, doors){
+  let s=`<g transform="translate(960,540) scale(${cam[0]}) translate(${-cam[1]},${-cam[2]})">`;
+  s+=`<rect x="-400" y="-300" width="4200" height="1700" fill="url(#sky)"/>`;
+  s+=`<rect x="-400" y="-300" width="4200" height="1700" fill="url(#dawn)" opacity="${D}"/>`;
+  STARS.forEach(st=>{const tw=0.55+0.45*Math.sin(t*st.f+st.p);s+=`<circle cx="${st.x}" cy="${st.y}" r="${st.r}" fill="#fff" opacity="${tw*(1-D)}"/>`;});
+  s+=`<circle cx="2900" cy="150" r="46" fill="#f6f0d8" mask="url(#moonM)" opacity="${1-D*0.9}"/>`;
+  // far hills
+  s+=`<path d="M-400 640 Q 300 540 900 600 Q 1500 650 2000 560 Q 2600 480 3200 560 Q 3500 600 3800 570 L3800 1400 L-400 1400 Z" fill="${D>0?'#4a5a7e':'#33496e'}" ${ST}/>`;
+  // houses
+  HOUSES.forEach(([x,w,h,col],i)=>{
+    s+=`<rect x="${x}" y="${GROUND-h}" width="${w}" height="${h}" fill="${col}" ${ST}/>`;
+    s+=`<rect x="${x-6}" y="${GROUND-h-10}" width="${w+12}" height="14" fill="#a8946f" ${ST}/>`;
+    const dx=x+w*0.45-28, op=doors[i]||0;
+    s+=`<rect x="${dx}" y="${GROUND-100}" width="56" height="100" rx="26" fill="#5a3d26" ${ST}/>`;
+    if(op>0) s+=`<rect x="${dx+4}" y="${GROUND-96}" width="48" height="96" rx="22" fill="#ffcf6a" opacity="${op}"/>`+
+      `<ellipse cx="${dx+28}" cy="${GROUND+20}" rx="${110*op}" ry="${30*op}" fill="#ffcf6a" opacity="${0.35*op}"/>`;
+  });
+  WIN.forEach(wd=>{
+    const lit=wd.lit?1:(wd.litAt!=null?ramp(t,wd.litAt,wd.litAt+0.5):0);
+    s+=`<rect x="${wd.x}" y="${wd.y}" width="30" height="38" rx="6" fill="#3a3040" ${ST}/>`;
+    if(lit>0) s+=`<rect x="${wd.x+3}" y="${wd.y+3}" width="24" height="32" rx="4" fill="#ffc94d" opacity="${lit*(0.8+0.2*Math.sin(t*2.3+wd.p))}"/>`;
+  });
+  // the stable with a lamp inside
+  s+=`<ellipse cx="2830" cy="760" rx="560" ry="300" fill="url(#lampGlow)" opacity="${0.9-D*0.4}"/>`;
+  s+=`<rect x="2650" y="600" width="340" height="230" fill="url(#stableIn)" ${ST}/>`;
+  s+=`<path d="M2740 830 L2760 790 L2900 790 L2920 830" fill="#8a5f36" ${ST}/><rect x="2750" y="770" width="160" height="26" rx="6" fill="#a8743f" ${ST}/>`;
+  s+=`<path d="M2760 772 q20 -16 40 0 q20 -18 40 0 q20 -16 40 0 q16 -14 30 0" fill="#e6c25c" ${ST}/>`;
+  s+=`<circle cx="2830" cy="650" r="9" fill="#fff3c4"/><circle cx="2830" cy="650" r="40" fill="url(#halo)"/>`;
+  s+=`<rect x="2632" y="590" width="26" height="240" fill="#7a5230" ${ST}/><rect x="2982" y="590" width="26" height="240" fill="#7a5230" ${ST}/>`;
+  s+=`<path d="M2590 610 L2820 520 L3060 600 L3060 625 L2820 545 L2590 635 Z" fill="#9a6a3a" ${ST}/>`;
+  s+=`<path d="M3010 830 Q3060 700 3140 690 Q3260 690 3320 830 Z" fill="#6b6253" ${ST}/>`;
+  // street
+  s+=`<rect x="-400" y="${GROUND}" width="4200" height="600" fill="#a88a5c" ${ST}/>`;
+  COBBLE.forEach(c=>s+=`<ellipse cx="${c.x}" cy="${c.y}" rx="${c.r}" ry="${c.r*0.45}" fill="#96784c" opacity="0.7"/>`);
+  // actors sorted by y
+  actors.sort((a,b)=>a.y-b.y).forEach(a=>s+=a.d);
+  // night shade
+  s+=`<rect x="-400" y="430" width="4200" height="1000" fill="url(#nightShade)" opacity="${0.42*(1-D)}"/>`;
+  s+=`<ellipse cx="2830" cy="800" rx="380" ry="200" fill="url(#lampGlow)" opacity="${0.5*(1-D)}"/>`;
+  return s;
+}
+
+function shepherds(t, X, dir, opts={}){ // lead at X, the others trail behind
+  const walking=opts.walking, praise=opts.praise||0, talkK=opts.talk;
+  const out=[], heads={};
+  const trail=dir>0?-1:1;
+  const defs=[[S1C,0,965,1.0,'L',0.1],[S2C,170,945,0.92,null,0.6],[S3C,330,985,1.02,'R',1.3]];
+  defs.forEach(([c,off,y,sc,staff,seed],i)=>{
+    const x=X+trail*off, w=t*8+i;
+    const bob=walking?Math.abs(Math.sin(w))*6:0;
+    const raise=10+praise*(95+Math.sin(t*3+i)*10);
+    const talkNow=i===0&&talkK&&on(talkK,t);
+    out.push({y,d:person({...c,x,y,s:sc,staff,flip:dir<0,walking,walk:w,lean:walking?3:0,jump:bob,
+      raiseL:raise+(opts.point&&i===0?0:0), raiseR:raise+(opts.point&&i===1?95:0),
+      mouth:talkNow?mouth(talkK,t,i):(praise>0.5?0.4+0.6*Math.abs(Math.sin(t*6+i)):0),
+      smile:true, look:opts.look||[dir*3,0], blink:blink(t,seed)},t)});
+    heads[i]=headOf(x,y,sc,0,bob);
+  });
+  // the two sheep that followed them from the field
+  [[X+trail*480,1000,0.85,0],[X+trail*600,975,0.75,1]].forEach(([x,y,s2,i])=>
+    out.push({y,d:sheep({x,y,s:s2,dir:dir,walking,hop:walking?Math.abs(Math.sin(t*9+i))*8:0},t)}));
+  return {out,heads};
+}
+
+function scene1(t){
+  const X=lerp(150,2450,lin(t,0.3,10.4));
+  const camX=clamp(X-200,960,2340);
+  const {out,heads}=shepherds(t,X,1,{walking:true,talk:'a1',point:t>BUB.a2.t[0]});
+  // shepherd 2 points and speaks a2
+  if(on('a2',t)) out.forEach(a=>{}); // pointing handled in shepherds()
+  let s=street(t,0,[1,camX,560],out,{});
+  s+=bubble(BUB.a1,t,heads[0][0]+40,heads[0][1]-150,heads[0]);
+  s+=bubble(BUB.a2,t,heads[1][0]+260,heads[1][1]-170,heads[1]);
+  s+='</g>';
+  return s;
+}
+
+// ================= SCENE: inside the stable =================
+function manger(){
+  let s='';
+  s+=`<path d="M960 905 L1010 790 M1240 905 L1190 790 M990 905 L1040 800 M1210 905 L1160 800" stroke="${INK}" stroke-width="20" stroke-linecap="round"/>`;
+  s+=`<path d="M960 905 L1010 790 M1240 905 L1190 790 M990 905 L1040 800 M1210 905 L1160 800" stroke="#8a5f36" stroke-width="12" stroke-linecap="round"/>`;
+  s+=`<path d="M950 770 L1250 770 L1225 835 L975 835 Z" fill="#a8743f" ${ST}/>`;
+  s+=`<path d="M968 800 L1232 800" stroke="#7a5230" stroke-width="4"/>`;
+  let straw='';for(let i=0;i<14;i++){const x=960+i*21;straw+=`M${x} 772 L${x+((i%3)-1)*12} ${746-(i%4)*5} `;}
+  s+=`<path d="${straw}" stroke="#e6c25c" stroke-width="7" stroke-linecap="round"/><path d="${straw}" stroke="${INK}" stroke-width="1.5" opacity="0.4"/>`;
+  return s;
+}
+
+function scene2(t){
+  const cam=keys(t,[[10,1.0,960,540],[21.4,1.0,960,540],[23.0,1.22,1230,560],[25.6,1.26,1230,560]]);
+  let s=`<g transform="translate(960,540) scale(${cam[0]}) translate(${-cam[1]},${-cam[2]})">`;
+  // walls, window, beams
+  s+=`<rect x="-200" y="-200" width="2400" height="1100" fill="#3b2a22"/>`;
+  STONES.forEach(st=>s+=`<ellipse cx="${st.x}" cy="${st.y}" rx="${st.rx}" ry="${st.ry}" fill="#4a3529" stroke="#2a1d17" stroke-width="4"/>`);
+  s+=`<rect x="260" y="170" width="280" height="190" rx="14" fill="#13214a" ${ST}/>`;
+  for(let i=0;i<14;i++){const x=275+((i*97)%250),y=185+((i*53)%160);s+=`<circle cx="${x}" cy="${y}" r="${1.4+(i%3)}" fill="#fff" opacity="${0.6+0.4*Math.sin(t*2+i)}"/>`;}
+  s+=`<path d="M260 265 L540 265 M400 170 L400 360" stroke="#5a3d26" stroke-width="10"/>`;
+  s+=`<rect x="-200" y="70" width="2400" height="46" fill="#7a5230" ${ST}/>`;
+  [90,1780].forEach(x=>s+=`<rect x="${x}" y="90" width="46" height="760" fill="#7a5230" ${ST}/>`);
+  // hay pile, lamp
+  s+=`<path d="M1600 840 Q1660 700 1780 690 Q1900 690 1960 840 Z" fill="#d9b04a" ${ST}/>`;
+  const fl=1+0.06*Math.sin(t*9);
+  s+=`<circle cx="1100" cy="520" r="${820*fl}" fill="url(#lampGlow)" opacity="0.75"/>`;
+  s+=`<path d="M1100 116 L1100 250" stroke="${INK}" stroke-width="4"/>`;
+  s+=`<path d="M1070 255 Q1100 240 1130 255 L1122 300 Q1100 312 1078 300 Z" fill="#8a6a2c" ${ST}/>`;
+  s+=`<path d="M1100 ${236-6*fl} Q1110 248 1100 254 Q1090 248 1100 ${236-6*fl}" fill="#ffd84a"/><circle cx="1100" cy="275" r="${70*fl}" fill="url(#halo)"/>`;
+  // floor
+  s+=`<rect x="-200" y="840" width="2400" height="400" fill="#c9a35a" ${ST}/>`;
+  STRAW.forEach(p=>s+=`<path d="M${p.x} ${p.y} l${Math.cos(p.a*Math.PI/180)*p.l} ${Math.sin(p.a*Math.PI/180)*p.l}" stroke="#e6c25c" stroke-width="5" stroke-linecap="round"/>`);
+
+  const arrive=t>13.4, see=ramp(t,13.4,14.0), kneel=ramp(t,16.0,16.9);
+  const ponder=ramp(t,21.8,22.6);
+  const actors=[];
+  // manger and child, with a soft glow once found
+  actors.push({y:905,d:`<circle cx="1090" cy="745" r="${170+10*Math.sin(t*2)}" fill="url(#halo)" opacity="${0.35+0.4*see}"/>`+manger()+`<g transform="translate(1105,748)">${baby(0,0)}</g>`});
+  // Mary kneeling beside the manger, Joseph standing behind
+  actors.push({y:900,d:person({...MARY,x:1360,y:900,s:0.95,flip:true,kneel:1,raiseL:-14,raiseR:-14+ponder*-10,
+    look:[-3,2],closed:ponder>0.5,smile:true,blink:blink(t,0.9)},t)});
+  actors.push({y:880,d:person({...JOSEPH,x:1580,y:880,s:1.0,flip:true,staff:'R',raiseL:12,raiseR:16,
+    look:[-4,1],smile:true,blink:blink(t,1.7)},t)});
+  // shepherds come in from the left, stop, then kneel
+  const enter=lin(t,10.4,13.4);
+  const SH=[[S1C,820,930,1.0,'L',0.1],[S2C,640,905,0.92,null,0.6],[S3C,450,950,1.02,'R',1.3]];
+  const heads={};
+  SH.forEach(([c,tx,y,sc,staff,seed],i)=>{
+    const x=lerp(tx-1150,tx,sm(enter*1.04-i*0.02)), walking=t>10.4&&!arrive, w=t*8+i;
+    const k=sm((kneel-i*0.12)/0.85);
+    const awe=see*(1-k);
+    const fold=-24*k;
+    const talkNow=i===0&&on('b1',t);
+    actors.push({y,d:person({...c,x,y,s:sc,staff:k>0.4?null:staff,walking,walk:w,lean:walking?3:0,jump:walking?Math.abs(Math.sin(w))*6:0,
+      kneel:k, raiseL:lerp(10,40,awe)+fold, raiseR:lerp(10,40,awe)+fold+(talkNow?50:0),
+      gasp:awe>0.5&&!talkNow, eyeR:awe>0.5?5.4:4.4, mouth:talkNow?mouth('b1',t):0, smile:k>0.5, look:[4,k>0.5?2:0], blink:blink(t,seed)},t)});
+    heads[i]=headOf(x,y,sc,k);
+  });
+  actors.push({y:985,d:sheep({x:lerp(-900,250,sm(enter)),y:985,s:0.82,dir:1,walking:t<13.4,graze:ramp(t,15,16)},t)});
+  actors.sort((a,b)=>a.y-b.y).forEach(a=>s+=a.d);
+
+  // Mary's heart glows while she ponders; thought cloud with what she heard
+  if(ponder>0){
+    const hx=1360-6, hy=900-118*0.95-(1-1)*0;
+    s+=`<circle cx="${hx}" cy="${hy+20}" r="${44+6*Math.sin(t*3)}" fill="url(#halo)" opacity="${ponder}"/>`;
+    const cx=1500, cy=470;
+    let c=`<g opacity="${ponder}">`;
+    [[1395,665,10],[1420,620,15],[1452,570,21]].forEach(([x,y,r])=>c+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#fffdf7" ${ST}/>`);
+    c+=`<path d="M${cx-190} ${cy+40} q-50 -60 20 -100 q20 -70 110 -50 q60 -50 130 0 q90 -10 90 70 q60 50 -10 100 q-20 60 -110 40 q-60 40 -130 0 q-90 20 -100 -60 Z" fill="#fffdf7" ${ST}/>`;
+    // three things she treasured: the angel, the shepherds' news, the King
+    const ic=(i)=>ramp(t,22.4+i*0.7,22.9+i*0.7);
+    c+=`<g opacity="${ic(0)}" transform="translate(${cx-120},${cy+10})"><path d="M-6 0 C-40 -30 -60 -10 -56 12 C-40 8 -24 14 -6 10 Z M6 0 C40 -30 60 -10 56 12 C40 8 24 14 6 10 Z" fill="#fff6da" stroke="#c9a227" stroke-width="3"/><circle cx="0" cy="-14" r="12" fill="#fff" ${ST}/><ellipse cx="0" cy="-32" rx="14" ry="4" fill="none" stroke="#e0b84a" stroke-width="4"/><path d="M-12 0 L12 0 L18 34 L-18 34 Z" fill="#fffaf0" ${ST}/></g>`;
+    c+=`<g opacity="${ic(1)}" transform="translate(${cx},${cy+6})"><path d="M0 -40 L11 -12 L41 -12 L17 6 L26 36 L0 18 L-26 36 L-17 6 L-41 -12 L-11 -12 Z" fill="#ffd84a" stroke="#c9a227" stroke-width="3"/></g>`;
+    c+=`<g opacity="${ic(2)}" transform="translate(${cx+120},${cy+10})"><path d="M-36 20 L-36 -14 L-18 4 L0 -26 L18 4 L36 -14 L36 20 Z" fill="#e0b84a" ${ST}/><circle cx="0" cy="-30" r="6" fill="#b8463a" ${ST}/></g>`;
+    s+=c+'</g>';
+  }
+  s+=bubble(BUB.b1,t,heads[0][0]+60,heads[0][1]-150,heads[0]);
+  s+='</g>';
+  // the sign checklist (screen space)
+  const sg=ramp(t,14.0,14.5)*(1-ramp(t,17.6,18.1));
+  if(sg>0){
+    s+=pill('ದೂತ ಹೇಳಿದ ಗುರುತು',960,380,sg,34,'#0b1330','#ffe7a1',700);
+    ['ಬಟ್ಟೆಯಲ್ಲಿ ಸುತ್ತಿದ ಕೂಸು','ಗೋದಲಿಯಲ್ಲಿ ಮಲಗಿದೆ'].forEach((txt,i)=>{
+      const a=ramp(t,14.6+i*0.9,15.0+i*0.9)*sg, cx=960+(i?300:-300), cy=475;
+      if(a<=0) return;
+      const w=measure(txt,34)+130;
+      const chk=ramp(t,15.0+i*0.9,15.4+i*0.9);
+      s+=`<g opacity="${a}"><rect x="${cx-w/2}" y="${cy-36}" width="${w}" height="72" rx="36" fill="#fffdf7" stroke="#c9a227" stroke-width="5"/>`+
+        `<circle cx="${cx-w/2+40}" cy="${cy}" r="22" fill="#2f8f5b"/>`+
+        `<path d="M${cx-w/2+29} ${cy} l8 9 l16 -18" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="40" stroke-dashoffset="${40*(1-chk)}"/>`+
+        `<text x="${cx+25}" y="${cy}" text-anchor="middle" dominant-baseline="central" font-family='${FONT}' font-weight="600" font-size="34" fill="#1f2a3a">${esc(txt)}</text></g>`;
+    });
+  }
+  return s;
+}
+
+// ================= SCENE: back through the waking town =================
+WIN.forEach(wd=>{ if(!wd.lit){ wd.litAt=30.8+(2400-wd.x)/2400*5.6+((wd.p*7)%1)*0.6; } });
+function walkX3(t){
+  if(t<26.9) return lerp(2760,2420,sm(lin(t,25.3,26.9)));
+  if(t<30.6) return 2420;
+  return lerp(2420,640,lin(t,30.6,37.2));
+}
+function scene3(t){
+  const D=lerp(0.12,1,ramp(t,25.2,37.2));
+  const X=walkX3(t), walking=(t>25.3&&t<26.9)||t>30.6;
+  const praise=ramp(t,31.4,32.2);
+  const camX=clamp(X+120,960,2340);
+  const {out,heads}=shepherds(t,X,-1,{walking,talk:'c1',praise});
+  // neighbour 1 opens his door and marvels
+  const d1=ramp(t,27.2,27.8), d2=ramp(t,34.4,35.0);
+  const amaze=ramp(t,29.2,29.6);
+  if(d1>0) out.push({y:836,d:`<g opacity="${d1}">`+person({...TOWN1,x:2165,y:836,s:0.86,raiseL:10+amaze*120,raiseR:10+amaze*120,
+    gasp:amaze>0.5&&!on('c2',t),mouth:mouth('c2',t),eyeR:amaze>0.5?5.6:4.4,look:[4,0],blink:blink(t,2.1)},t)+`</g>`});
+  if(d2>0) out.push({y:836,d:`<g opacity="${d2}">`+person({...TOWN2,x:265,y:836,s:0.84,raiseL:10+d2*70,raiseR:10+d2*110,
+    gasp:true,eyeR:5.4,look:[4,0],blink:blink(t,2.6)},t)+`</g>`});
+  let s=street(t,D,[1,camX,560],out,{8:d1,1:d2});
+  const tn=headOf(2165,836,0.86);
+  s+=bubble(BUB.c1,t,heads[0][0]-60,heads[0][1]-170,heads[0]);
+  s+=bubble(BUB.c2,t,tn[0]-40,tn[1]-130,tn);
+  s+='</g>';
+  s+=bubble(BUB.c3,t,960,150,null);
+  return s;
+}
+
+// ================= SCENE: the eighth day =================
+function scene4(t){
+  const cam=keys(t,[[37,1,960,540],[43.4,1,960,540],[45.8,1.7,880,750],[DURATION,1.76,880,760]]);
+  let s=`<g transform="translate(960,540) scale(${cam[0]}) translate(${-cam[1]},${-cam[2]})">`;
+  s+=`<rect x="-200" y="-200" width="2400" height="1300" fill="url(#day)"/>`;
+  s+=`<circle cx="1650" cy="150" r="70" fill="#fff4c4"/><circle cx="1650" cy="150" r="170" fill="url(#halo)" opacity="0.8"/>`;
+  s+=`<path d="M-200 560 Q 300 470 800 520 Q 1300 560 1700 480 Q 1950 440 2200 500 L2200 900 L-200 900 Z" fill="#9db07a" ${ST}/>`;
+  // courtyard wall with an arched doorway
+  s+=`<rect x="-200" y="470" width="2400" height="400" fill="#e8d8b4" ${ST}/>`;
+  for(let r=0;r<5;r++)for(let c=0;c<14;c++){const x=-200+c*180+(r%2)*90,y=480+r*78;s+=`<rect x="${x}" y="${y}" width="170" height="70" rx="8" fill="none" stroke="#cbb58b" stroke-width="3"/>`;}
+  s+=`<path d="M1430 870 L1430 640 Q1530 540 1630 640 L1630 870 Z" fill="#4a3529" ${ST}/>`;
+  s+=`<path d="M300 870 Q 290 720 340 640 M340 640 Q 300 600 270 590 M340 640 Q 380 590 430 585" fill="none" stroke="${INK}" stroke-width="24" stroke-linecap="round"/>`;
+  s+=`<path d="M300 870 Q 290 720 340 640 M340 640 Q 300 600 270 590 M340 640 Q 380 590 430 585" fill="none" stroke="#6b4a2b" stroke-width="15" stroke-linecap="round"/>`;
+  [[270,540,80],[360,500,90],[450,550,76],[210,590,60]].forEach(([x,y,r])=>s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="#5d7f43" ${ST}/>`);
+  s+=`<path d="M1730 870 Q1700 800 1740 760 L1820 760 Q1860 800 1830 870 Z" fill="#c0703f" ${ST}/>`;
+  s+=`<rect x="-200" y="860" width="2400" height="400" fill="#cdb282" ${ST}/>`;
+
+  const name=ramp(t,44.0,45.2);
+  s+=`<circle cx="840" cy="800" r="${320*name}" fill="url(#halo)" opacity="${0.5*name}"/>`;
+  // Mary holds the child; Joseph names him
+  s+=person({...MARY,x:840,y:930,s:1.0,raiseL:-2,raiseR:-18,hold:true,holdGlow:name,look:[2,3],smile:true,blink:blink(t,0.9)},t);
+  s+=person({...JOSEPH,x:1130,y:920,s:1.0,flip:true,staff:'R',raiseL:12+(on('d1',t)?40:0),raiseR:14,
+    mouth:mouth('d1',t),smile:true,look:[-4,1],blink:blink(t,1.7)},t);
+  const jh=headOf(1130,920,1);
+  s+=bubble(BUB.d1,t,jh[0]+140,jh[1]-150,jh);
+  s+='</g>';
+  return s;
+}
+
+// ================= compose =================
+function chipText(t){
+  if(t<10.3) return 'ಲೂಕ 2:15-16';
+  if(t<21.7) return 'ಲೂಕ 2:16-17';
+  if(t<25.3) return 'ಲೂಕ 2:19';
+  if(t<31.4) return 'ಲೂಕ 2:17-18';
+  if(t<37.0) return 'ಲೂಕ 2:20';
+  return 'ಲೂಕ 2:21';
+}
+const CAPS=[
+  [0.9,3.8,'ಬೆತ್ಲೆಹೇಮ್ · ಅದೇ ರಾತ್ರಿ'],
+  [4.4,7.0,'ಅವಸರದಿಂದ ಹೋದರು'],
+  [11.0,13.6,'ಮರಿಯಳನ್ನೂ ಯೋಸೇಫನನ್ನೂ ಕೂಸನ್ನೂ ಕಂಡರು'],
+  [22.0,25.3,'ಮರಿಯ ಈ ಮಾತುಗಳನ್ನೆಲ್ಲಾ ಹೃದಯದಲ್ಲಿಟ್ಟು ಯೋಚಿಸಿದಳು'],
+  [29.6,31.6,'ಕೇಳಿದವರೆಲ್ಲಾ ಆಶ್ಚರ್ಯಪಟ್ಟರು'],
+  [33.2,36.6,'ದೇವರನ್ನ ಕೊಂಡಾಡುತ್ತಾ ವಾಪಸ್ ಹೋದರು'],
+  [40.0,43.4,'ಸುನ್ನತಿ ಮಾಡಿ, ಹೆಸರಿಟ್ಟರು'],
+];
+
+function renderAt(t){
+  let s=DEFS;
+  const a1=1-ramp(t,S2[0],S2[0]+0.6), a2=ramp(t,S2[0],S2[0]+0.6)*(1-ramp(t,S3[0],S3[0]+0.6)),
+        a3=ramp(t,S3[0],S3[0]+0.6), a4=ramp(t,39.2,40.2);
+  if(t<S1[1]) s+=scene1(t);
+  if(t>S2[0]&&t<S2[1]) s+=`<g opacity="${ramp(t,S2[0],S2[0]+0.6)}">${scene2(t)}</g>`;
+  if(t>S3[0]&&t<S3[1]+0.3) s+=`<g opacity="${a3}">${scene3(t)}</g>`;
+  // night -> black -> "eight days later" -> day
+  const blackMid=ramp(t,36.6,37.2)*(1-ramp(t,39.2,40.2));
+  if(t>39.0) s+=`<g opacity="${a4}">${scene4(t)}</g>`;
+  if(blackMid>0) s+=`<rect x="0" y="0" width="1920" height="1080" fill="#000" opacity="${blackMid}"/>`;
+  const tc=ramp(t,37.3,37.9)*(1-ramp(t,39.0,39.5));
+  if(tc>0) s+=`<text x="960" y="540" text-anchor="middle" dominant-baseline="central" font-family='${FONT}' font-weight="700" font-size="78" fill="#ffe7a1" opacity="${tc}">ಎಂಟು ದಿನ ಆದ್ಮೇಲೆ…</text>`;
+
+  // the name
+  const nm=ramp(t,45.0,46.0);
+  if(nm>0){
+    const sc=lerp(0.6,1,backOut((t-45.0)/0.8));
+    s+=`<g opacity="${nm}" transform="translate(960,215) scale(${sc})">`+
+      `<text x="0" y="0" text-anchor="middle" dominant-baseline="central" font-family='${FONT}' font-weight="800" font-size="150" fill="#fff3c4" opacity="0.8" filter="url(#soft)">ಯೇಸು</text>`+
+      `<text x="0" y="0" text-anchor="middle" dominant-baseline="central" font-family='${FONT}' font-weight="800" font-size="150" fill="#b07a00" stroke="#fff6da" stroke-width="6" paint-order="stroke">ಯೇಸು</text></g>`;
+  }
+  s+=pill('ಹುಟ್ಟೋದಕ್ಕೂ ಮುಂಚೆನೇ ದೂತ ಹೇಳಿದ್ದ ಹೆಸರು',960,900,ramp(t,46.2,46.8)*(1-ramp(t,DURATION-1,DURATION)),36);
+  s+=pill('ತನ್ನ ಜನರನ್ನ ಪಾಪಗಳಿಂದ ರಕ್ಷಿಸುವವನು · ಮತ್ತಾಯ 1:21',960,990,ramp(t,47.8,48.4)*(1-ramp(t,DURATION-1,DURATION)),32,'#0b1330','#ffe7a1');
+
+  // overlays
+  s+=`<rect x="0" y="0" width="1920" height="1080" fill="url(#vig)"/>`;
+  const ct=chipText(t), cw=measure(ct,32,700)+72;
+  const chipOp=ramp(t,0.6,1.4)*(1-ramp(t,36.6,37.0)+ramp(t,39.6,40.2))*(1-ramp(t,DURATION-0.8,DURATION-0.2));
+  s+=`<g opacity="${chipOp}"><rect x="48" y="44" width="${cw}" height="64" rx="32" fill="#0b1330" opacity="0.62"/>`+
+     `<text x="${48+cw/2}" y="77" text-anchor="middle" dominant-baseline="central" font-family='${FONT}' font-weight="700" font-size="32" fill="#ffe7a1">${ct}</text></g>`;
+  CAPS.forEach(([a,b,txt])=>{const o=ramp(t,a,a+0.5)*(1-ramp(t,b-0.5,b));s+=pill(txt,960,978,o,36);});
+  const black=Math.max(1-ramp(t,0,1.0), ramp(t,DURATION-1.0,DURATION));
+  if(black>0) s+=`<rect x="0" y="0" width="1920" height="1080" fill="#000" opacity="${black}"/>`;
+  document.getElementById('stage').innerHTML=s;
+}
+
+window.DURATION=DURATION;
+window.ready=false;
+(async()=>{
+  measureCtx=document.createElement('canvas').getContext('2d');
+  await document.fonts.load(`600 40px ${FONT}`,'ಕನ್ನಡ');
+  await document.fonts.load(`700 44px ${FONT}`,'ಕನ್ನಡ');
+  await document.fonts.ready;
+  renderAt(0);
+  window.renderAt=renderAt;
+  window.ready=true;
+  if(!location.search.includes('render')){
+    const t0=performance.now();
+    const loop=()=>{const t=((performance.now()-t0)/1000)%DURATION;renderAt(t);requestAnimationFrame(loop)};
+    loop();
+  }
+})();
+</script>
+</body>
+</html>
